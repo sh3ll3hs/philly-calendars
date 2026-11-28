@@ -2933,12 +2933,6 @@
   "time": null,
   "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fwarrant-jim-thorpe-pennsylvania-03-06-2027%2Fevent%2F0200656CE5014AF4&amp;utm_medium=affiliate&amp;utm_source=jambase"
  },
- "518365": {
-  "checked": "2026-11-25",
-  "source": "http:403",
-  "time": null,
-  "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Flive-wire-the-ultimate-acdc-tribute-jim-thorpe-pennsylvania-03-13-2027%2Fevent%2F02006535DA21F0F1&amp;utm_medium=affiliate&amp;utm_source=jambase"
- },
  "518366": {
   "checked": "2026-11-25",
   "source": "http:403",
@@ -5399,12 +5393,6 @@
   "time": "20:00",
   "url": "https://www.etix.com/ticket/p/48628030/sue-foley-ga20-together-for-the-holidays-sellersville-sellersville-theater-1894%20"
  },
- "518944": {
-  "checked": "2026-11-19",
-  "source": "venue-site:Sellersville Theater (name match)",
-  "time": "15:00",
-  "url": "https://etix.prf.hn/click/camref:1101lGKCg/destination:https://www.etix.com/ticket/p/63697024/beatlemania-now-is-fab-forever3-pm-sellersville-sellersville-theater-1894"
- },
  "518945": {
   "checked": "2026-11-19",
   "source": "venue-site:Sellersville Theater (name match)",
@@ -5416,18 +5404,6 @@
   "source": "venue-site:Sellersville Theater (name match)",
   "time": "19:30",
   "url": "https://etix.prf.hn/click/camref:1101lGKCg/destination:https://www.etix.com/ticket/p/64887074/eddie-bruce-sings-songs-for-the-season-sellersville-sellersville-theater-1894"
- },
- "518947": {
-  "checked": "2026-11-19",
-  "source": "venue-site:Sellersville Theater (name match)",
-  "time": "19:30",
-  "url": "https://etix.prf.hn/click/camref:1101lGKCg/destination:https://www.etix.com/ticket/p/88022476/edgardo-cintron-the-inca-band-a-celebration-of-the-music-of-carlos-santana-sellersville-sellersville-theater-1894"
- },
- "518948": {
-  "checked": "2026-11-19",
-  "source": "venue-site:Sellersville Theater (name match)",
-  "time": "14:00",
-  "url": "https://etix.prf.hn/click/camref:1101lGKCg/destination:https://www.etix.com/ticket/p/57326283/nye-party-ftam-radio-60s-70s-1-hits2-pm-sellersville-sellersville-theater-1894"
  },
  "518949": {
   "checked": "2026-11-19",
