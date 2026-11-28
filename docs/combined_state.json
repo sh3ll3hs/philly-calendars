@@ -164,6 +164,18 @@
 "events": [],
 "fetched": "2026-11-23"
 },
+"https://statesidelive.com/Events-and-Entertainment/Events/Holiday-Movie": {
+"events": [],
+"fetched": "2026-11-28"
+},
+"https://statesidelive.com/Events-and-Entertainment/Events/Holiday-music-12-12": {
+"events": [],
+"fetched": "2026-11-28"
+},
+"https://statesidelive.com/Events-and-Entertainment/Events/Holiday-music-12-5": {
+"events": [],
+"fetched": "2026-11-28"
+},
 "https://statesidelive.com/Events-and-Entertainment/Events/Lunch-with-Santa-11-29": {
 "events": [],
 "fetched": "2026-11-23"
@@ -5811,7 +5823,7 @@
 "fetched": "2026-11-15"
 }
 },
-"last_run": "2026-11-28T08:02:15.767840+00:00",
+"last_run": "2026-11-28T19:11:23.799607+00:00",
 "sources": {
 "2ndstfestival": {
 "checked": "2026-11-28",
@@ -5925,7 +5937,7 @@
 },
 "chinatownpcdc": {
 "checked": "2026-11-28",
-"error": "blocked: BlockedError: 403 from chinatown-pcdc.org",
+"error": "",
 "events": 0
 },
 "circularphiladelphia": {
@@ -5951,7 +5963,7 @@
 "dice_theavelive": {
 "checked": "2026-11-28",
 "error": "",
-"events": 26
+"events": 25
 },
 "discoverypathways": {
 "checked": "2026-11-28",
@@ -6196,7 +6208,7 @@
 "hive76": {
 "checked": "2026-11-28",
 "error": "",
-"events": 7
+"events": 8
 },
 "icaphila": {
 "checked": "2026-11-28",
@@ -6315,8 +6327,8 @@
 },
 "mtairycdc": {
 "checked": "2026-11-28",
-"error": "blocked: BlockedError: 403 from mtairycdc.org",
-"events": 0
+"error": "",
+"events": 10
 },
 "muralarts": {
 "checked": "2026-11-28",
@@ -6421,7 +6433,7 @@
 "phillyorchards": {
 "checked": "2026-11-28",
 "error": "",
-"events": 0
+"events": 1
 },
 "phillyrollerderby": {
 "checked": "2026-11-28",
@@ -6521,7 +6533,7 @@
 "southstreetphilly": {
 "checked": "2026-11-28",
 "error": "",
-"events": 3
+"events": 2
 },
 "statesideliveofficial": {
 "checked": "2026-11-28",
@@ -6586,7 +6598,7 @@
 "velvetwhipphilly": {
 "checked": "2026-11-28",
 "error": "",
-"events": 19
+"events": 20
 },
 "voxpopuligallery": {
 "checked": "2026-11-28",

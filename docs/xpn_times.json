@@ -6586,5 +6586,11 @@
   "source": "jsonld",
   "time": "12:00",
   "url": "https://www.eventbrite.com/e/wxpn-free-at-noon-with-buddy-miller-tickets-2001076140604?aff=oddtdtcreator"
+ },
+ "520039": {
+  "checked": "2026-11-28",
+  "source": "jsonld",
+  "time": "15:00",
+  "url": "https://scottishriteauditorium.com/event/william-shatner-and-the-uckers/"
  }
 }
