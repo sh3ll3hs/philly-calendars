@@ -25,194 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:aedea75c4b05a5181a687a7c998c14ef6a3e3ed6@bartramsgarden.org
-DTSTAMP:20261128T201915Z
-DTSTART;TZID=America/New_York:20261114T093000
-DTEND;TZID=America/New_York:20261114T153000
-SUMMARY:Schuylkill Crossing Community Celebration Volunteering
-DESCRIPTION:Join us for the Schuylkill Crossing Community Celebration to he
- lp all participants and visitors feel safe and comfortable during the even
- t.\n\nMultiple shifts available:\n\n9:30am–12:30pm\n\n12:30–3:30pm\n\n
- Children and youth may volunteer alongside an accompanying adult.\n\nListi
- ng: https://www.bartramsgarden.org/event/schuylkill-crossing-volunteering/
-URL:https://www.bartramsgarden.org/event/schuylkill-crossing-volunteering/
-CATEGORIES:Free Community Events,Support Bartram's Garden,Volunteer
-END:VEVENT
-BEGIN:VEVENT
-UID:0b350584a417eade16064163bd53125c67cd689f@bartramsgarden.org
-DTSTAMP:20261128T201915Z
-DTSTART;TZID=America/New_York:20261114T100000
-DTEND;TZID=America/New_York:20261114T123000
-SUMMARY:Sankofa Community Farm Volunteer Day
-LOCATION:Sankofa Community Farm at Bartram’s Garden\, 5400 Lindbergh Blvd
- \, Philadelphia\, PA 19143
-DESCRIPTION:Volunteers will work alongside Farm staff to support seasonal p
- lantings\, harvesting\, weeding\, invasive species removal\, and orchard s
- upport. Please plan to meet at the Sankofa Community Farm at 9:30 AM\, whe
- re you’ll be provided with instructions and safety protocols for the da
- y. Out of respect and safety for our staff and others\, please arrive on t
- ime.\n\nPLEASE NOTE: Capacity is limited\, and we rely on everyone who sig
- ns up to show up. Please reserve a spot only if you can attend. All…\n\n
- Listing: https://www.bartramsgarden.org/event/sankofa-community-farm-volun
- teer-november-14/
-URL:https://www.bartramsgarden.org/event/sankofa-community-farm-volunteer-n
- ovember-14/
-CATEGORIES:Volunteer
-END:VEVENT
-BEGIN:VEVENT
-UID:32bc93a1a2ddbb4123c452cc15ea3e2263279a50@bartramsgarden.org
-DTSTAMP:20261128T201915Z
-DTSTART;TZID=America/New_York:20261114T100000
-DTEND;TZID=America/New_York:20261114T110000
-SUMMARY:Guided Swing Bridge Walk with WeWalkPHL
-DESCRIPTION:Take a stroll on the new Schuylkill Crossings swing bridge with
-  WeWalkPHL! This guided round-trip walk will follow the Bartram’s Mile s
- ection of the Schuylkill River Trail from Bartram’s Garden across the ne
- w bridge.\n\nThe walk is approximately 1.6 miles and will last roughly one
-  hour in duration\, though participants are welcome to move at their own p
- ace. Walk will take place entirely on the trail\, including some sections 
- of moderate incline.\n\nWalk will depart from the Bartram’s Garden Meado
- w.…\n\nListing: https://www.bartramsgarden.org/event/swing-bridge-openin
- g-weekend-guided-bridge-walk-with-wewalkphl/
-URL:https://www.bartramsgarden.org/event/swing-bridge-opening-weekend-guide
- d-bridge-walk-with-wewalkphl/
-CATEGORIES:---On the Trail,Free Community Events
-END:VEVENT
-BEGIN:VEVENT
-UID:1f9c754bbe33fe0d6cce2595dbfab96168547b04@bartramsgarden.org
-DTSTAMP:20261128T201915Z
-DTSTART;TZID=America/New_York:20261114T100000
-DTEND;TZID=America/New_York:20261114T140000
-SUMMARY:Schuylkill Crossing Community Celebration
-DESCRIPTION:Join Bartram’s Garden\, SRDC\, the Bicycle Coalition of Great
- er Philadelphia\, WeWalk PHL\, and the East Coast Greenway Alliance for a 
- day of celebratory opportunities to explore the Schuylkill Crossing swing 
- bridge!\n\nEnjoy music and refreshments throughout the day\, and check out
-  free guided walks and bike rides along the Bartram’s Mile section of th
- e Schuylkill River Trail. Keep going across the bridge to Grays Ferry Cres
- cent and beyond\, or return to the Garden to check out an art exhibition o
- r…\n\nListing: https://www.bartramsgarden.org/event/schuylkill-crossing-
- community-celebration/
-URL:https://www.bartramsgarden.org/event/schuylkill-crossing-community-cele
- bration/
-CATEGORIES:---On the Trail,Free Community Events
-END:VEVENT
-BEGIN:VEVENT
-UID:e12ec759145229c4a792395657536dab02f632f7@bartramsgarden.org
-DTSTAMP:20261128T201915Z
-DTSTART;TZID=America/New_York:20261114T110000
-DTEND;TZID=America/New_York:20261114T120000
-SUMMARY:Swing Bridge Opening Weekend: Guided Bridge Ride with Bicycle Coali
- tion
-DESCRIPTION:Take a spin on the new Schuylkill Crossings swing bridge with t
- he Bicycle Coalition of Greater Philadelphia! This guided round-trip bike 
- ride will follow the Bartram’s Mile section of the Schuylkill River Trai
- l from Bartram’s Garden across the new bridge.\n\nBring your own bike or
-  borrow one while supplies last (both adult and youth bikes available).\n\
- nThe ride is approximately 1.6 miles and will last roughly one hour in dur
- ation\, though participants are welcome to move at their own pace. Ride…
- \n\nListing: https://www.bartramsgarden.org/event/swing-bridge-opening-wee
- kend-guided-bridge-ride-with-bicycle-coalition/2026-11-14/1/
-URL:https://www.bartramsgarden.org/event/swing-bridge-opening-weekend-guide
- d-bridge-ride-with-bicycle-coalition/2026-11-14/1/
-CATEGORIES:---Biking,---On the Trail,Free Community Events,Special Tour
-END:VEVENT
-BEGIN:VEVENT
-UID:9d9f6cefb9fa29d962146f202529b7b62f2357c4@bartramsgarden.org
-DTSTAMP:20261128T201915Z
-DTSTART;TZID=America/New_York:20261114T120000
-DTEND;TZID=America/New_York:20261114T130000
-SUMMARY:Swing Bridge Opening Weekend: Guided Bridge Ride with Bicycle Coali
- tion
-DESCRIPTION:Take a spin on the new Schuylkill Crossings swing bridge with t
- he Bicycle Coalition of Greater Philadelphia! This guided round-trip bike 
- ride will follow the Bartram’s Mile section of the Schuylkill River Trai
- l from Bartram’s Garden across the new bridge.\n\nBring your own bike or
-  borrow one while supplies last (both adult and youth bikes available).\n\
- nThe ride is approximately 1.6 miles and will last roughly one hour in dur
- ation\, though participants are welcome to move at their own pace. Ride…
- \n\nListing: https://www.bartramsgarden.org/event/swing-bridge-opening-wee
- kend-guided-bridge-ride-with-bicycle-coalition/2026-11-14/2/
-URL:https://www.bartramsgarden.org/event/swing-bridge-opening-weekend-guide
- d-bridge-ride-with-bicycle-coalition/2026-11-14/2/
-CATEGORIES:---Biking,---On the Trail,Free Community Events,Special Tour
-END:VEVENT
-BEGIN:VEVENT
-UID:130d435761c30237104fd08fe3125d568270978f@bartramsgarden.org
-DTSTAMP:20261128T201915Z
-DTSTART;TZID=America/New_York:20261114T120000
-DTEND;TZID=America/New_York:20261114T123000
-SUMMARY:Indigenous Dance & Drumming Performance
-LOCATION:Upper Meadow
-DESCRIPTION:A cross-cultural collaboration at the Schuylkill Swing Bridge C
- rossing celebration between multiple Indigenous partners living in Philade
- lphia will celebrate the bridging of the two sides of the Schuylkill with 
- dance\, drumming\, and a blessing.\n\nListing: https://www.bartramsgarden.
- org/event/indigenous-dance-drumming-performance/
-URL:https://www.bartramsgarden.org/event/indigenous-dance-drumming-performa
- nce/
-CATEGORIES:---On the Trail,Arts & Performance
-END:VEVENT
-BEGIN:VEVENT
-UID:0baa2169e128d604931e331320190671dd0b602d@bartramsgarden.org
-DTSTAMP:20261128T201915Z
-DTSTART;TZID=America/New_York:20261114T130000
-DTEND;TZID=America/New_York:20261114T160000
-SUMMARY:Showing of ‘Nuevo Mundo’
-LOCATION:Bartram’s Garden Barn
-DESCRIPTION:Join us for this screening of the film Nuevo Mundo (1978\, unr
- ated\, duration: 1 hour\, 35 minutes)\, which tells the story of a priest 
- in 16th-century Mexico who converts the local population to Christianity b
- y making a statue of the Virgin Mary in the image of local indigenous wome
- n. This screening will be followed by an open discussion. While you’re h
- ere\, be sure to check out the Meeting of the Condor and the Eagle Indigen
- ous art exhibition. Open gallery hours are from 12–4pm.\n\nListing: http
- s://www.bartramsgarden.org/event/showing-of-nuevo-mundo/
-URL:https://www.bartramsgarden.org/event/showing-of-nuevo-mundo/
-CATEGORIES:Arts & Performance,Free Community Events
-END:VEVENT
-BEGIN:VEVENT
-UID:0a24394c00e8f9e2dff9824c28c76af6bbe63454@bartramsgarden.org
-DTSTAMP:20261128T201915Z
-DTSTART;TZID=America/New_York:20261114T130000
-DTEND;TZID=America/New_York:20261114T140000
-SUMMARY:Swing Bridge Opening Weekend: Guided Bridge Ride with Bicycle Coali
- tion
-DESCRIPTION:Take a spin on the new Schuylkill Crossings swing bridge with t
- he Bicycle Coalition of Greater Philadelphia! This guided round-trip bike 
- ride will follow the Bartram’s Mile section of the Schuylkill River Trai
- l from Bartram’s Garden across the new bridge.\n\nBring your own bike or
-  borrow one while supplies last (both adult and youth bikes available).\n\
- nThe ride is approximately 1.6 miles and will last roughly one hour in dur
- ation\, though participants are welcome to move at their own pace. Ride…
- \n\nListing: https://www.bartramsgarden.org/event/swing-bridge-opening-wee
- kend-guided-bridge-ride-with-bicycle-coalition/2026-11-14/3/
-URL:https://www.bartramsgarden.org/event/swing-bridge-opening-weekend-guide
- d-bridge-ride-with-bicycle-coalition/2026-11-14/3/
-CATEGORIES:---Biking,---On the Trail,Free Community Events,Special Tour
-END:VEVENT
-BEGIN:VEVENT
-UID:664f49729eed13de91a0b4df4c1a0b72a6fb0228@bartramsgarden.org
-DTSTAMP:20261128T201915Z
-DTSTART;TZID=America/New_York:20261114T133000
-DTEND;TZID=America/New_York:20261114T150000
-SUMMARY:Flow at Bartram’s Garden: Community Yoga in the Garden
-LOCATION:Coach House\, 5400 Lindbergh Blvd\, Philadelphia\, PA 19143
-DESCRIPTION:Flow at Bartram’s Garden is a community-centered outdoor yoga
-  series hosted by Healing the Hood Together (formerly Hood Healers PHL)\, 
- designed to create space for rest\, movement\, and reconnection with natur
- e. Each class invites participants of all levels to slow down\, breathe de
- eply\, and experience the healing power of movement in one of Philly’s m
- ost beautiful green spaces. This series centers accessibility\, community 
- care\, and wellness for the people — welcoming beginners\, families\, an
- d…\n\nListing: https://www.bartramsgarden.org/event/hthtflownov26/
-URL:https://www.bartramsgarden.org/event/hthtflownov26/
-CATEGORIES:---Yoga & Meditation,Arts & Performance,Classes & Workshops,Fami
- ly Activities,Free Community Events,Series
-END:VEVENT
-BEGIN:VEVENT
 UID:1a307a4389033facc13c4466b75d93366ba94123@bartramsgarden.org
-DTSTAMP:20261128T201915Z
+DTSTAMP:20261129T074242Z
 DTSTART;TZID=America/New_York:20261118T100000
 DTEND;TZID=America/New_York:20261118T113000
 SUMMARY:Little Explorers: What’s Buzzing and Blooming?
@@ -232,7 +46,7 @@ CATEGORIES:---Birding,---Little Explorers,Classes & Workshops,Eligible for
 END:VEVENT
 BEGIN:VEVENT
 UID:6f58840883e3cefe0fb9731c20714fd898e90fc8@bartramsgarden.org
-DTSTAMP:20261128T201915Z
+DTSTAMP:20261129T074242Z
 DTSTART;TZID=America/New_York:20261120T110000
 DTEND;TZID=America/New_York:20261120T160000
 SUMMARY:You Pick!
@@ -247,7 +61,7 @@ CATEGORIES:Family Activities,Sankofa Community Farm,Seasonal
 END:VEVENT
 BEGIN:VEVENT
 UID:058bc7dc88b0eae1d6923ec8d76626c7c444cb09@bartramsgarden.org
-DTSTAMP:20261128T201915Z
+DTSTAMP:20261129T074242Z
 DTSTART;TZID=America/New_York:20261121T093000
 DTEND;TZID=America/New_York:20261121T120000
 SUMMARY:Horticulture Volunteer Day
@@ -268,7 +82,7 @@ CATEGORIES:Volunteer
 END:VEVENT
 BEGIN:VEVENT
 UID:e1e5ffdcab847cf02c08ed4c58edd91ca157c71d@bartramsgarden.org
-DTSTAMP:20261128T201915Z
+DTSTAMP:20261129T074242Z
 DTSTART;TZID=America/New_York:20261121T120000
 DTEND;TZID=America/New_York:20261121T160000
 SUMMARY:Closing Reception
@@ -281,7 +95,7 @@ CATEGORIES:Arts & Performance,Free Community Events
 END:VEVENT
 BEGIN:VEVENT
 UID:b9da67f788b674bdb1026934801b779f64b66417@bartramsgarden.org
-DTSTAMP:20261128T201915Z
+DTSTAMP:20261129T074242Z
 DTSTART;TZID=America/New_York:20261205T110000
 DTEND;TZID=America/New_York:20261205T150000
 SUMMARY:Handmade Holidays

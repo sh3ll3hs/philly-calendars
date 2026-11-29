@@ -1,19 +1,5 @@
 [
  {
-  "venue": "Dawson Street Pub",
-  "title": "Cordelia Blue w/ Emily Claffy",
-  "subtitle": null,
-  "date": "2026-11-27",
-  "show_time": null,
-  "doors_time": null,
-  "set_times": [],
-  "url": "http://beta.dawsonstreetpub.com/index.php",
-  "ticket_url": null,
-  "price": null,
-  "source": "html",
-  "needs_manual": true
- },
- {
   "venue": "SOUTH Jazz Club",
   "title": "NICOLE HENRY",
   "subtitle": null,
@@ -68,66 +54,6 @@
   "price": null,
   "source": "html",
   "needs_manual": true
- },
- {
-  "venue": "Sellersville Theater",
-  "title": "The Duprees - Holiday & Hits",
-  "subtitle": null,
-  "date": "2026-11-28",
-  "show_time": "14:00",
-  "doors_time": "13:30",
-  "set_times": [],
-  "url": "https://www.st94.com/events/the-duprees-holiday-hits/",
-  "ticket_url": "https://www.etix.com/ticket/p/91707047/the-duprees-holiday-hits-sellersville-sellersville-theater-1894",
-  "price": "$45 to $76.5",
-  "source": "html",
-  "needs_manual": false,
-  "room": "Sellersville Theater 1894"
- },
- {
-  "venue": "Sellersville Theater",
-  "title": "Mikey Junior",
-  "subtitle": null,
-  "date": "2026-11-28",
-  "show_time": "20:00",
-  "doors_time": "19:30",
-  "set_times": [],
-  "url": "https://www.st94.com/events/mikey-junior-3/",
-  "ticket_url": "https://www.etix.com/ticket/p/65458983/mikey-junior-sellersville-sellersville-theater-1894",
-  "price": "$30 to $52",
-  "source": "html",
-  "needs_manual": false,
-  "room": "Sellersville Theater 1894"
- },
- {
-  "venue": "The Queen",
-  "title": "The Land of Ozz",
-  "subtitle": null,
-  "date": "2026-11-28",
-  "show_time": "20:00",
-  "doors_time": "19:00",
-  "set_times": [],
-  "url": "https://thequeenwilmington.com/events/the-land-of-ozz/",
-  "ticket_url": "https://www.ticketmaster.com/the-land-of-ozz-wilmington-delaware-11-28-2026/event/020064C59F7CD153",
-  "price": null,
-  "source": "html",
-  "needs_manual": false,
-  "room": "The Crown"
- },
- {
-  "venue": "Parx Casino",
-  "title": "Flip Like Wilson",
-  "subtitle": null,
-  "date": "2026-11-28",
-  "show_time": "21:00",
-  "doors_time": null,
-  "set_times": [],
-  "url": "https://www.parxcasino.com/bensalem/calendar",
-  "ticket_url": null,
-  "price": null,
-  "source": "json",
-  "needs_manual": false,
-  "room": "360"
  },
  {
   "venue": "SOUTH Jazz Club",
@@ -1122,21 +1048,6 @@
  },
  {
   "venue": "Parx Casino",
-  "title": "Get The Led Out",
-  "subtitle": null,
-  "date": "2026-12-17",
-  "show_time": "20:00",
-  "doors_time": null,
-  "set_times": [],
-  "url": "https://www.parxcasino.com/bensalem/calendar",
-  "ticket_url": null,
-  "price": null,
-  "source": "json",
-  "needs_manual": false,
-  "room": "Xcite Center"
- },
- {
-  "venue": "Parx Casino",
   "title": "Joe Conklin Holiday Special",
   "subtitle": "with The City Rhythm Orchestra",
   "date": "2026-12-17",
@@ -1149,6 +1060,21 @@
   "source": "json",
   "needs_manual": false,
   "room": "360"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Get The Led Out",
+  "subtitle": null,
+  "date": "2026-12-17",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
  },
  {
   "venue": "Sellersville Theater",
@@ -4046,21 +3972,6 @@
  },
  {
   "venue": "The Queen",
-  "title": "Damn The Torpedoes: Tom Petty Concert Experience",
-  "subtitle": null,
-  "date": "2027-03-13",
-  "show_time": "20:00",
-  "doors_time": "19:00",
-  "set_times": [],
-  "url": "https://thequeenwilmington.com/events/damn-the-torpedoes-tom-petty-concert-experience/",
-  "ticket_url": "https://www.ticketmaster.com/damn-the-torpedoes-tom-petty-concert-wilmington-delaware-03-13-2027/event/0200656392A537DE",
-  "price": null,
-  "source": "html",
-  "needs_manual": false,
-  "room": "The Crown"
- },
- {
-  "venue": "The Queen",
   "title": "Alaska Thunderf*ck: The Revolution Tour",
   "subtitle": null,
   "date": "2027-03-13",
@@ -4073,6 +3984,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "The Main Hall"
+ },
+ {
+  "venue": "The Queen",
+  "title": "Damn The Torpedoes: Tom Petty Concert Experience",
+  "subtitle": null,
+  "date": "2027-03-13",
+  "show_time": "20:00",
+  "doors_time": "19:00",
+  "set_times": [],
+  "url": "https://thequeenwilmington.com/events/damn-the-torpedoes-tom-petty-concert-experience/",
+  "ticket_url": "https://www.ticketmaster.com/damn-the-torpedoes-tom-petty-concert-wilmington-delaware-03-13-2027/event/0200656392A537DE",
+  "price": null,
+  "source": "html",
+  "needs_manual": false,
+  "room": "The Crown"
  },
  {
   "venue": "Sellersville Theater",
@@ -4433,6 +4359,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "The Main Hall"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Flight Entertainment & Parx Casino presents Q102 Legends of Freestyle Reunion Tour",
+  "subtitle": "featuring Lisa Lisa, TKA/K7, Rockell, 69 Boyz, Coro, Pretty Poison, Planet Patrol, Larger Than Life - Hosted by Buster of Q102",
+  "date": "2027-04-17",
+  "show_time": "19:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
  },
  {
   "venue": "The Queen",
