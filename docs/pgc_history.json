@@ -4629,6 +4629,26 @@
   "url": "https://phillygaycalendar.com/events/queer-open-jam/",
   "venue": "Val's Lesbian Bar"
  },
+ "47013-2026-12-04": {
+  "address": "1439 Chestnut St, Philadelphia, PA 19102",
+  "all_day": false,
+  "cats": [
+   "Fundraiser",
+   "Health & Wellness",
+   "Performance"
+  ],
+  "date": "2026-12-04",
+  "desc": "Save the DateIn the mid-1980s, a mysterious and deadly illness arrived. The world soon called it AIDS. In Philadelphia, despite the unknown risks of contagion, a number of healthcare providers jumped in to offer treatment and compassionate care.On December 4th,\u2026",
+  "end": "2026-12-04T21:00:00",
+  "id": 47013,
+  "performers": "",
+  "start": "2026-12-04T18:00:00",
+  "ticket": "https://wl.donorperfect.net/weblink/weblink.aspx?name=E357318&id=14",
+  "time": "1:00 PM \u2013 4:00 PM",
+  "title": "An Evening of Remembrance and Gratitude",
+  "url": "https://phillygaycalendar.com/events/an-evening-of-remembrance-and-gratitude/",
+  "venue": "W Hotel Philadelphia - Wet Deck"
+ },
  "47017-2026-12-01": {
   "address": "111 S. 38th St., Philadelphia, PA",
   "all_day": false,
@@ -4647,5 +4667,65 @@
   "title": "2026 Red Ribbon Awards Ceremony",
   "url": "https://phillygaycalendar.com/events/2026-red-ribbon-awards-ceremony/",
   "venue": "The Newman Center"
+ },
+ "47043-2026-12-01": {
+  "address": "710 S 5th St, Philadelphia, PA 19147",
+  "all_day": false,
+  "cats": [
+   "Arts & Theater",
+   "Festival",
+   "Film",
+   "Identity"
+  ],
+  "date": "2026-12-01",
+  "desc": "A special World AIDS Day after-hours film screening at Philly AIDS Thrift, presented in partnership with Visual AIDS for Day With(out) Art 2026. The program \"seeds in a dying colony\" features four newly commissioned short films by international artists exploring\u2026",
+  "end": "2026-12-01T19:30:00",
+  "id": 47043,
+  "performers": "Bruna Kury, Edgar Hudson, Matheus Mello, Micaela Cyrino, Sido Lansari",
+  "start": "2026-12-01T18:00:00",
+  "ticket": "https://www.instagram.com/p/DgQRgnVkwbe/",
+  "time": "1:00 PM \u2013 2:30 PM",
+  "title": "Day With(out) Art 2026: seeds in a dying colony",
+  "url": "https://phillygaycalendar.com/events/day-without-art-2026-seeds-in-a-dying-colony/",
+  "venue": "Philly AIDS Thrift"
+ },
+ "47051-2026-12-03": {
+  "address": "102 S 13th St, Philadelphia, PA 19107, USA",
+  "all_day": false,
+  "cats": [
+   "Arts & Theater",
+   "Christmas",
+   "Lesbian"
+  ],
+  "date": "2026-12-03",
+  "desc": "Come decorate for the holidays with Dykes Who Draw and The Little Gay Pub. Ornaments and materials are provided, and guests are welcome to bring their favorite drawing supplies. Sponsored by Hendrick's Gin.",
+  "end": "2026-12-03T20:30:00",
+  "id": 47051,
+  "performers": "",
+  "start": "2026-12-03T18:00:00",
+  "ticket": "https://www.instagram.com/p/DgRIEQlxsL_/",
+  "time": "1:00 PM \u2013 3:30 PM",
+  "title": "Crafty Queers Ornament Decorating",
+  "url": "https://phillygaycalendar.com/events/crafty-queers-ornament-decorating/",
+  "venue": "Little Gay Pub"
+ },
+ "47055-2026-12-06": {
+  "address": "605 S 3rd St, Philadelphia, PA 19147",
+  "all_day": false,
+  "cats": [
+   "Film",
+   "Lesbian"
+  ],
+  "date": "2026-12-06",
+  "desc": "The final installment of Three With Tilda. Derek Jarman's 1991 film Edward II, a highlight of Tilda Swinton's seven-year collaboration with Jarman, finds her as Isabella of France, spurned by the titular king. Jarman reinterprets Christopher Marlowe's early-1590s play with\u2026",
+  "end": "2026-12-06T22:30:00",
+  "id": 47055,
+  "performers": "",
+  "start": "2026-12-06T19:30:00",
+  "ticket": "https://www.instagram.com/p/DgQDpM4CPiy/",
+  "time": "2:30 PM \u2013 5:30 PM",
+  "title": "Edward II (South Philly Autonomous Cinema)",
+  "url": "https://phillygaycalendar.com/events/edward-ii-south-philly-autonomous-cinema/",
+  "venue": "Val's Lesbian Bar"
  }
 }
