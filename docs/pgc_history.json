@@ -4727,5 +4727,25 @@
   "title": "Edward II (South Philly Autonomous Cinema)",
   "url": "https://phillygaycalendar.com/events/edward-ii-south-philly-autonomous-cinema/",
   "venue": "Val's Lesbian Bar"
+ },
+ "47104-2026-12-03": {
+  "address": "1123 S Broad St, Philadelphia, PA 19147, USA",
+  "all_day": false,
+  "cats": [
+   "Comedy",
+   "Drag",
+   "Performance"
+  ],
+  "date": "2026-12-03",
+  "desc": "It's our breakout comedy club debut! Philly's Drag Queens of Comedy Show is coming to Claude's Comedy Club! Live singing parodies, stand up, lypsynch, and nonstop laughs with Philly's funniest ladies! Hosted by Brittany Lynn with Dan!, Gay Billy, and\u2026",
+  "end": "2026-12-03T21:30:00",
+  "id": 47104,
+  "performers": "Billy Cavallo, Brittany Lynn",
+  "start": "2026-12-03T19:30:00",
+  "ticket": "https://tickets.claudescomedy.com/e/drag-mafia-2026-12-03-claude-s-comedy-club-bar-philadelphia-49f167",
+  "time": "2:30 PM \u2013 4:30 PM",
+  "title": "Drag Queens of Comedy",
+  "url": "https://phillygaycalendar.com/events/drag-queens-of-comedy/",
+  "venue": "Claude's Comedy Club"
  }
 }

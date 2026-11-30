@@ -6712,5 +6712,77 @@
   "source": "blocked-site",
   "time": null,
   "url": "https://www.ticketmaster.com/mya-philadelphia-pennsylvania-02-25-2027/event/02006572E5C07518?_gl=1*132e3g4*_ga*MTkyNjcyMDMxNi4xNzgyMjQxMjU3*_ga_C1T806G4DF*czE3OTYwMDY3MzYkbzckZzEkdDE3OTYwMDgyMDUkajEkbDAkaDA."
+ },
+ "520296": {
+  "checked": "2026-11-30",
+  "source": "jsonld",
+  "time": "15:00",
+  "url": "https://events.humanitix.com/west-art-welcomes-goodnight-moonshine"
+ },
+ "520299": {
+  "checked": "2026-11-30",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://events.ticketleap.com/tickets/01232027"
+ },
+ "520302": {
+  "checked": "2026-11-30",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://events.ticketleap.com/tickets/kellycenter/bench-stealers-01222027"
+ },
+ "520304": {
+  "checked": "2026-11-30",
+  "source": "blocked-site",
+  "time": null,
+  "url": "https://www.instagram.com/p/Df-F9JslWAw/?img_index=1"
+ },
+ "520370": {
+  "checked": "2026-11-30",
+  "source": "no-time-found",
+  "time": null,
+  "url": "https://www.eventbrite.com/e/philly-story-fest-2026-tickets-2002478197193"
+ },
+ "520412": {
+  "checked": "2026-11-30",
+  "source": "venue-site:undergroundarts.org",
+  "time": "18:30",
+  "url": "https://www.tixr.com/groups/undergroundarts/events/underground-arts-subterranean-dissonance-fest-the-tony-danza-tapdance-extravaganza-cave-in-primitive-man-more-209344"
+ },
+ "520432": {
+  "checked": "2026-11-30",
+  "source": "blocked-site",
+  "time": null,
+  "url": "https://www.tixr.com/groups/wowphilly/events/wes-parker-215421"
+ },
+ "520434": {
+  "checked": "2026-11-30",
+  "source": "blocked-site",
+  "time": null,
+  "url": "https://www.tixr.com/groups/wowphilly/events/trophy-wife-214764"
+ },
+ "520438": {
+  "checked": "2026-11-30",
+  "source": "blocked-site",
+  "time": null,
+  "url": "https://www.livenation.com/venue/KovZpZAEAIEA/freedom-mortgage-pavilion-events"
+ },
+ "520440": {
+  "checked": "2026-11-30",
+  "source": "blocked-site",
+  "time": null,
+  "url": "https://www.livenation.com/venue/KovZpZAEAIEA/freedom-mortgage-pavilion-events"
+ },
+ "520442": {
+  "checked": "2026-11-30",
+  "source": "blocked-site",
+  "time": null,
+  "url": "https://www.livenation.com/venue/KovZpZAEAIEA/freedom-mortgage-pavilion-events"
+ },
+ "520452": {
+  "checked": "2026-11-30",
+  "source": "http:406",
+  "time": null,
+  "url": "https://www.xfinitymobilearena.com/events/detail/def-leppard-and-goo-goo-dolls"
  }
 }
