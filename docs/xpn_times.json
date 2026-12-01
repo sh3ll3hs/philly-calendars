@@ -317,12 +317,6 @@
   "time": "19:30",
   "url": "https://events.humanitix.com/shovels-and-rope-bare-bones"
  },
- "513817": {
-  "checked": "2026-11-08",
-  "source": "jsonld",
-  "time": "19:30",
-  "url": "https://tickets.citywinery.com/event/lena-l-presents-gift-a-curse-fzkxsi?_gl=1*2l6zkb*_gcl_au*NjkzMTYxMTQwLjE3OTAwNDAxODguLS4tLjE3OTAwNDAxODguMjA4MzQ4Mjg2OC4xNzkyNTA4NTU5LjE3OTI1MTIyMzc.*_ga*MTExNTcwNDMwOS4xNzgxOTIyMTQ4*_ga_4QGPZ6P9NP*czE3OTI1MDg1NTkkbzEyJGcxJHQxNzkyNTEyMjM5JGo0MCRsMCRoMTkwMTk3NjUxOQ.."
- },
  "513852": {
   "checked": "2026-11-08",
   "source": "show",
@@ -3743,12 +3737,6 @@
   "time": null,
   "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fron-gallo-heavy-meta-x-philadelphia-pennsylvania-05-14-2027%2Fevent%2F020065718DA44B91&amp;utm_medium=affiliate&amp;utm_source=jambase"
  },
- "518666": {
-  "checked": "2026-11-19",
-  "source": "venue-site:undergroundarts.org",
-  "time": "20:00",
-  "url": "https://www.tixr.com/groups/undergroundarts/events/underground-arts-toomanystrikers-211728?utm_campaign=jambase&amp;utm_source=jambase"
- },
  "518667": {
   "checked": "2026-11-19",
   "source": "venue-site:undergroundarts.org",
@@ -6306,7 +6294,7 @@
   "url": "https://www.ticketmaster.com/lukas-nelson-live-wilmington-delaware-12-06-2026/event/0200656DA8F5B4FA"
  },
  "519811": {
-  "checked": "2026-11-24",
+  "checked": "2026-12-01",
   "source": "no-time-found",
   "time": null,
   "url": "https://events.ticketleap.com/events/jhom-6/pbs-event-tom-hambridge-band"
