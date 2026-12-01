@@ -1,20 +1,5 @@
 [
  {
-  "venue": "Sellersville Theater",
-  "title": "Free Movie: Elf",
-  "subtitle": null,
-  "date": "2026-11-30",
-  "show_time": "19:30",
-  "doors_time": "19:00",
-  "set_times": [],
-  "url": "https://www.st94.com/events/free-movie-elf-4/",
-  "ticket_url": null,
-  "price": null,
-  "source": "html",
-  "needs_manual": false,
-  "room": "Sellersville Theater 1894"
- },
- {
   "venue": "Parx Casino",
   "title": "Sway Duo featuring Joanne Farrell",
   "subtitle": null,
@@ -197,21 +182,6 @@
  },
  {
   "venue": "The Queen",
-  "title": "A Flock of Seagulls",
-  "subtitle": null,
-  "date": "2026-12-04",
-  "show_time": "20:00",
-  "doors_time": "19:00",
-  "set_times": [],
-  "url": "https://thequeenwilmington.com/events/a-flock-of-seagulls/",
-  "ticket_url": "https://www.ticketmaster.com/a-flock-of-seagulls-wilmington-delaware-12-04-2026/event/0200653795C37BBA",
-  "price": null,
-  "source": "html",
-  "needs_manual": false,
-  "room": "The Main Hall"
- },
- {
-  "venue": "The Queen",
   "title": "Hometown Holiday Benefit",
   "subtitle": null,
   "date": "2026-12-04",
@@ -224,6 +194,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "The Crown"
+ },
+ {
+  "venue": "The Queen",
+  "title": "A Flock of Seagulls",
+  "subtitle": null,
+  "date": "2026-12-04",
+  "show_time": "20:00",
+  "doors_time": "19:00",
+  "set_times": [],
+  "url": "https://thequeenwilmington.com/events/a-flock-of-seagulls/",
+  "ticket_url": "https://www.ticketmaster.com/a-flock-of-seagulls-wilmington-delaware-12-04-2026/event/0200653795C37BBA",
+  "price": null,
+  "source": "html",
+  "needs_manual": false,
+  "room": "The Main Hall"
  },
  {
   "venue": "Parx Casino",
@@ -709,21 +694,6 @@
  },
  {
   "venue": "The Queen",
-  "title": "Zoso The Ultimate Led Zeppelin Experience",
-  "subtitle": null,
-  "date": "2026-12-12",
-  "show_time": "20:00",
-  "doors_time": "19:00",
-  "set_times": [],
-  "url": "https://thequeenwilmington.com/events/zoso-the-ultimate-led-zeppelin-experience/",
-  "ticket_url": "https://www.ticketmaster.com/zoso-the-ultimate-led-zeppelin-experience-wilmington-delaware-12-12-2026/event/0200651BB2BA1292",
-  "price": null,
-  "source": "html",
-  "needs_manual": false,
-  "room": "The Main Hall"
- },
- {
-  "venue": "The Queen",
   "title": "Runnin’ Late Holiday Show",
   "subtitle": null,
   "date": "2026-12-12",
@@ -736,6 +706,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "The Crown"
+ },
+ {
+  "venue": "The Queen",
+  "title": "Zoso The Ultimate Led Zeppelin Experience",
+  "subtitle": null,
+  "date": "2026-12-12",
+  "show_time": "20:00",
+  "doors_time": "19:00",
+  "set_times": [],
+  "url": "https://thequeenwilmington.com/events/zoso-the-ultimate-led-zeppelin-experience/",
+  "ticket_url": "https://www.ticketmaster.com/zoso-the-ultimate-led-zeppelin-experience-wilmington-delaware-12-12-2026/event/0200651BB2BA1292",
+  "price": null,
+  "source": "html",
+  "needs_manual": false,
+  "room": "The Main Hall"
  },
  {
   "venue": "Parx Casino",
@@ -1081,21 +1066,6 @@
  },
  {
   "venue": "The Queen",
-  "title": "Echoes – The American Pink Floyd",
-  "subtitle": null,
-  "date": "2026-12-18",
-  "show_time": "20:00",
-  "doors_time": "19:00",
-  "set_times": [],
-  "url": "https://thequeenwilmington.com/events/echoes/",
-  "ticket_url": "https://www.ticketmaster.com/echoes-the-american-pink-floyd-wilmington-delaware-12-18-2026/event/02006522BD186384",
-  "price": null,
-  "source": "html",
-  "needs_manual": false,
-  "room": "The Main Hall"
- },
- {
-  "venue": "The Queen",
   "title": "Better Off Dead",
   "subtitle": null,
   "date": "2026-12-18",
@@ -1108,6 +1078,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "The Crown"
+ },
+ {
+  "venue": "The Queen",
+  "title": "Echoes – The American Pink Floyd",
+  "subtitle": null,
+  "date": "2026-12-18",
+  "show_time": "20:00",
+  "doors_time": "19:00",
+  "set_times": [],
+  "url": "https://thequeenwilmington.com/events/echoes/",
+  "ticket_url": "https://www.ticketmaster.com/echoes-the-american-pink-floyd-wilmington-delaware-12-18-2026/event/02006522BD186384",
+  "price": null,
+  "source": "html",
+  "needs_manual": false,
+  "room": "The Main Hall"
  },
  {
   "venue": "Sellersville Theater",
@@ -2944,13 +2929,13 @@
  },
  {
   "venue": "Sellersville Theater",
-  "title": "Mariposas GalÃ¡cticas",
+  "title": "Mariposas Galácticas",
   "subtitle": null,
   "date": "2027-02-11",
   "show_time": "19:30",
   "doors_time": "19:00",
   "set_times": [],
-  "url": "https://www.st94.com/events/mariposas-galÃ¡cticas/",
+  "url": "https://www.st94.com/events/mariposas-galácticas/",
   "ticket_url": "https://www.etix.com/ticket/p/74007854/mariposas-gal%C3%A1cticas-sellersville-sellersville-theater-1894",
   "price": "$25 to $32",
   "source": "html",
@@ -2959,13 +2944,13 @@
  },
  {
   "venue": "Sellersville Theater",
-  "title": "LIVESTREAM: Mariposas GalÃ¡cticas",
+  "title": "LIVESTREAM: Mariposas Galácticas",
   "subtitle": null,
   "date": "2027-02-11",
   "show_time": "19:35",
   "doors_time": null,
   "set_times": [],
-  "url": "https://www.st94.com/events/livestream-mariposas-galÃ¡cticas/",
+  "url": "https://www.st94.com/events/livestream-mariposas-galácticas/",
   "ticket_url": "https://www.etix.com/ticket/p/32099183/livestreammariposas-gal%C3%A1cticas-sellersville-sellersville-theater-1894",
   "price": "$10 to $13.5",
   "source": "html",
@@ -4409,5 +4394,20 @@
   "source": "html",
   "needs_manual": false,
   "room": "TD Pavilion"
+ },
+ {
+  "venue": "Sellersville Theater",
+  "title": "Free Movie: Elf",
+  "subtitle": null,
+  "date": "2027-11-30",
+  "show_time": "19:30",
+  "doors_time": "19:00",
+  "set_times": [],
+  "url": "https://www.st94.com/events/free-movie-elf-4/",
+  "ticket_url": null,
+  "price": null,
+  "source": "html",
+  "needs_manual": false,
+  "room": "Sellersville Theater 1894"
  }
 ]
