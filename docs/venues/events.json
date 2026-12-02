@@ -1,5 +1,19 @@
 [
  {
+  "venue": "Dawson Street Pub",
+  "title": "Quizzo",
+  "subtitle": null,
+  "date": "2026-12-01",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "http://beta.dawsonstreetpub.com/index.php",
+  "ticket_url": null,
+  "price": null,
+  "source": "html",
+  "needs_manual": false
+ },
+ {
   "venue": "Parx Casino",
   "title": "Sway Duo featuring Joanne Farrell",
   "subtitle": null,
@@ -28,6 +42,20 @@
   "source": "html",
   "needs_manual": false,
   "room": "Sellersville Theater 1894"
+ },
+ {
+  "venue": "Dawson Street Pub",
+  "title": "Stone & Coronado Brewing Tap Take Over",
+  "subtitle": null,
+  "date": "2026-12-03",
+  "show_time": null,
+  "doors_time": null,
+  "set_times": [],
+  "url": "http://beta.dawsonstreetpub.com/index.php",
+  "ticket_url": null,
+  "price": null,
+  "source": "html",
+  "needs_manual": true
  },
  {
   "venue": "Parx Casino",
@@ -106,7 +134,7 @@
  },
  {
   "venue": "Dawson Street Pub",
-  "title": "Dan Kauffman w/TBA",
+  "title": "Lost Dog Tony",
   "subtitle": null,
   "date": "2026-12-04",
   "show_time": null,
@@ -422,6 +450,20 @@
   "source": "html",
   "needs_manual": false,
   "room": "Sellersville Theater 1894"
+ },
+ {
+  "venue": "Dawson Street Pub",
+  "title": "Founders Beer & Cheese Pairing",
+  "subtitle": null,
+  "date": "2026-12-07",
+  "show_time": "18:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "http://beta.dawsonstreetpub.com/index.php",
+  "ticket_url": null,
+  "price": null,
+  "source": "html",
+  "needs_manual": false
  },
  {
   "venue": "Sellersville Theater",
@@ -872,21 +914,6 @@
   "room": "Sellersville Theater 1894"
  },
  {
-  "venue": "The Queen",
-  "title": "Paranormal Tour of The Queen",
-  "subtitle": null,
-  "date": "2026-12-15",
-  "show_time": "20:00",
-  "doors_time": null,
-  "set_times": [],
-  "url": "https://thequeenwilmington.com/events/paranormal-tour-of-the-queen/",
-  "ticket_url": "https://www.ticketmaster.com/paranormal-tour-of-the-queen-wilmington-delaware-12-15-2026/event/0200656BA2AFBCA5",
-  "price": null,
-  "source": "html",
-  "needs_manual": false,
-  "room": "The Crown"
- },
- {
   "venue": "Parx Casino",
   "title": "Sway Duo featuring Joanne Farrell",
   "subtitle": null,
@@ -915,6 +942,20 @@
   "source": "html",
   "needs_manual": false,
   "room": "Sellersville Theater 1894"
+ },
+ {
+  "venue": "Dawson Street Pub",
+  "title": "Alternative Record Party",
+  "subtitle": null,
+  "date": "2026-12-17",
+  "show_time": null,
+  "doors_time": null,
+  "set_times": [],
+  "url": "http://beta.dawsonstreetpub.com/index.php",
+  "ticket_url": null,
+  "price": null,
+  "source": "html",
+  "needs_manual": true
  },
  {
   "venue": "Parx Casino",
@@ -1344,6 +1385,21 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "The Queen",
+  "title": "A Very Asbury Park Christmas",
+  "subtitle": null,
+  "date": "2026-12-20",
+  "show_time": "20:00",
+  "doors_time": "19:00",
+  "set_times": [],
+  "url": "https://thequeenwilmington.com/events/a-very-asbury-park-christmas/",
+  "ticket_url": "https://www.ticketmaster.com/a-very-asbury-park-christmas-wilmington-delaware-12-20-2026/event/020065819D605B9F",
+  "price": null,
+  "source": "html",
+  "needs_manual": false,
+  "room": "The Main Hall"
+ },
+ {
   "venue": "Sellersville Theater",
   "title": "Free Movie: It's A Wonderful Life",
   "subtitle": null,
@@ -1449,6 +1505,20 @@
   "price": null,
   "source": "html",
   "needs_manual": false
+ },
+ {
+  "venue": "Dawson Street Pub",
+  "title": "Billy Penn Band",
+  "subtitle": null,
+  "date": "2026-12-26",
+  "show_time": null,
+  "doors_time": null,
+  "set_times": [],
+  "url": "http://beta.dawsonstreetpub.com/index.php",
+  "ticket_url": null,
+  "price": null,
+  "source": "html",
+  "needs_manual": true
  },
  {
   "venue": "SOUTH Jazz Club",
@@ -2673,6 +2743,21 @@
   "room": "Liberty Bell Gastropub"
  },
  {
+  "venue": "Sellersville Theater",
+  "title": "Iron Comedy Competition - The Comedy Triathlon",
+  "subtitle": null,
+  "date": "2027-02-04",
+  "show_time": "19:30",
+  "doors_time": "19:00",
+  "set_times": [],
+  "url": "https://www.st94.com/events/iron-comedy-competition-the-comedy-triathlon-2/",
+  "ticket_url": "https://www.etix.com/ticket/p/81587508/iron-comedy-competition-the-comedy-triathlon-sellersville-sellersville-theater-1894",
+  "price": "$19.5 to $36.5",
+  "source": "html",
+  "needs_manual": false,
+  "room": "Sellersville Theater 1894"
+ },
+ {
   "venue": "Parx Casino",
   "title": "360 Country Night!",
   "subtitle": "Country Line Dancing Lessons with DJ Dave Kim & musical performance by Karly C & The Rebel Y'all Band",
@@ -2929,13 +3014,13 @@
  },
  {
   "venue": "Sellersville Theater",
-  "title": "Mariposas Galácticas",
+  "title": "Mariposas GalÃ¡cticas",
   "subtitle": null,
   "date": "2027-02-11",
   "show_time": "19:30",
   "doors_time": "19:00",
   "set_times": [],
-  "url": "https://www.st94.com/events/mariposas-galácticas/",
+  "url": "https://www.st94.com/events/mariposas-galÃ¡cticas/",
   "ticket_url": "https://www.etix.com/ticket/p/74007854/mariposas-gal%C3%A1cticas-sellersville-sellersville-theater-1894",
   "price": "$25 to $32",
   "source": "html",
@@ -2944,13 +3029,13 @@
  },
  {
   "venue": "Sellersville Theater",
-  "title": "LIVESTREAM: Mariposas Galácticas",
+  "title": "LIVESTREAM: Mariposas GalÃ¡cticas",
   "subtitle": null,
   "date": "2027-02-11",
   "show_time": "19:35",
   "doors_time": null,
   "set_times": [],
-  "url": "https://www.st94.com/events/livestream-mariposas-galácticas/",
+  "url": "https://www.st94.com/events/livestream-mariposas-galÃ¡cticas/",
   "ticket_url": "https://www.etix.com/ticket/p/32099183/livestreammariposas-gal%C3%A1cticas-sellersville-sellersville-theater-1894",
   "price": "$10 to $13.5",
   "source": "html",
@@ -3317,6 +3402,36 @@
  },
  {
   "venue": "Sellersville Theater",
+  "title": "\"From Seeds to Songs\" with Tom Hampton: Live Performance & Book Reading",
+  "subtitle": null,
+  "date": "2027-02-21",
+  "show_time": "14:00",
+  "doors_time": "13:30",
+  "set_times": [],
+  "url": "https://www.st94.com/events/from-seeds-to-songs-with-tom-hampton-live-performance-book-reading/",
+  "ticket_url": "https://www.etix.com/ticket/p/31210699/from-seeds-to-songswith-tom-hamptonlive-performance-book-reading-sellersville-sellersville-theater-1894",
+  "price": "$25 to $37",
+  "source": "html",
+  "needs_manual": false,
+  "room": "Sellersville Theater 1894"
+ },
+ {
+  "venue": "Sellersville Theater",
+  "title": "LIVESTREAM: \"From Seeds to Songs\" with Tom Hampton: Live Performance & Book Reading",
+  "subtitle": null,
+  "date": "2027-02-21",
+  "show_time": "14:05",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.st94.com/events/livestream-from-seeds-to-songs-with-tom-hampton-live-performance-book-reading/",
+  "ticket_url": "https://www.etix.com/ticket/p/64260168/livestreamfrom-seeds-to-songswith-tom-hamptonlive-performance-book-reading-sellersville-sellersville-theater-1894",
+  "price": "$10 to $13.5",
+  "source": "html",
+  "needs_manual": false,
+  "room": "Sellersville Theater 1894"
+ },
+ {
+  "venue": "Sellersville Theater",
   "title": "Altan",
   "subtitle": null,
   "date": "2027-02-21",
@@ -3348,7 +3463,7 @@
  {
   "venue": "The Queen",
   "title": "WXPN welcomes Lucinda Williams and her band",
-  "subtitle": null,
+  "subtitle": "with DANNY REIDY BAND",
   "date": "2027-02-23",
   "show_time": "19:00",
   "doors_time": "18:00",
@@ -3781,6 +3896,21 @@
   "room": "Liberty Bell Gastropub"
  },
  {
+  "venue": "Sellersville Theater",
+  "title": "Ana Popovic",
+  "subtitle": null,
+  "date": "2027-03-11",
+  "show_time": "20:00",
+  "doors_time": "19:30",
+  "set_times": [],
+  "url": "https://www.st94.com/events/ana-popovic-5/",
+  "ticket_url": "https://www.etix.com/ticket/p/63347640/ana-popovic-sellersville-sellersville-theater-1894",
+  "price": "$35 to $72",
+  "source": "html",
+  "needs_manual": false,
+  "room": "Sellersville Theater 1894"
+ },
+ {
   "venue": "Parx Casino",
   "title": "Blackberry Smoke",
   "subtitle": "All Over The Road Tour 2027",
@@ -3854,6 +3984,21 @@
   "source": "json",
   "needs_manual": false,
   "room": "Xcite Center"
+ },
+ {
+  "venue": "Sellersville Theater",
+  "title": "Retro Americana: Where Folk Meets Country by Swearingen & Kelli",
+  "subtitle": null,
+  "date": "2027-03-13",
+  "show_time": "20:00",
+  "doors_time": "19:30",
+  "set_times": [],
+  "url": "https://www.st94.com/events/retro-americana-where-folk-meets-country-by-swearingen-kelli/",
+  "ticket_url": "https://www.etix.com/ticket/p/90801160/retro-americanawhere-folk-meets-country-by-swearingen-kelli-sellersville-sellersville-theater-1894",
+  "price": "$29.5 to $52",
+  "source": "html",
+  "needs_manual": false,
+  "room": "Sellersville Theater 1894"
  },
  {
   "venue": "The Queen",
@@ -4202,6 +4347,21 @@
  },
  {
   "venue": "Parx Casino",
+  "title": "Tracy Morgan",
+  "subtitle": null,
+  "date": "2027-04-02",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
+ },
+ {
+  "venue": "Parx Casino",
   "title": "Cooper Alan",
   "subtitle": null,
   "date": "2027-04-03",
@@ -4244,6 +4404,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "The Crown"
+ },
+ {
+  "venue": "Sellersville Theater",
+  "title": "Live Dead & Brothers: An All-Star Celebration of Grateful Dead & Allman Brothers",
+  "subtitle": null,
+  "date": "2027-04-14",
+  "show_time": "20:00",
+  "doors_time": "19:30",
+  "set_times": [],
+  "url": "https://www.st94.com/events/live-dead-brothers-an-all-star-celebration-of-grateful-dead-allman-brothers-2/",
+  "ticket_url": "https://www.etix.com/ticket/p/83939099/live-dead-brothersan-allstar-celebration-of-grateful-dead-allman-brothers-sellersville-sellersville-theater-1894",
+  "price": null,
+  "source": "html",
+  "needs_manual": false,
+  "room": "Sellersville Theater 1894"
  },
  {
   "venue": "Sellersville Theater",
@@ -4291,6 +4466,21 @@
   "room": "Xcite Center"
  },
  {
+  "venue": "Sellersville Theater",
+  "title": "Jethro Tull's Martin Barre - Plugged In and Ready (3 PM)",
+  "subtitle": null,
+  "date": "2027-04-18",
+  "show_time": "15:00",
+  "doors_time": "14:30",
+  "set_times": [],
+  "url": "https://www.st94.com/events/jethro-tulls-martin-barre-plugged-in-and-ready-3-pm/",
+  "ticket_url": "https://www.etix.com/ticket/p/58226452/jethro-tulls-martin-barre-plugged-in-and-ready-3-pm-sellersville-sellersville-theater-1894",
+  "price": "$55 to $102",
+  "source": "html",
+  "needs_manual": false,
+  "room": "Sellersville Theater 1894"
+ },
+ {
   "venue": "The Queen",
   "title": "From Ashes to New – Reflections Tour 2027",
   "subtitle": null,
@@ -4307,15 +4497,15 @@
  },
  {
   "venue": "Sellersville Theater",
-  "title": "Jethro Tull's Martin Barre - The 2027 Plugged In and Ready Tour (8 PM)",
+  "title": "Jethro Tull's Martin Barre - Plugged In and Ready (8 PM)",
   "subtitle": null,
   "date": "2027-04-18",
   "show_time": "20:00",
   "doors_time": "19:30",
   "set_times": [],
   "url": "https://www.st94.com/events/jethro-tulls-martin-barre-the-2027-plugged-in-and-ready-tour-8-pm/",
-  "ticket_url": "https://www.etix.com/ticket/p/67613658/jethro-tulls-martin-barre-the-2027-plugged-in-and-ready-tour-8-pm-sellersville-sellersville-theater-1894",
-  "price": null,
+  "ticket_url": "https://www.etix.com/ticket/p/67613658/jethro-tulls-martin-barre-plugged-in-and-ready-8-pm-sellersville-sellersville-theater-1894",
+  "price": "$55 to $102",
   "source": "html",
   "needs_manual": false,
   "room": "Sellersville Theater 1894"
@@ -4334,6 +4524,36 @@
   "source": "html",
   "needs_manual": false,
   "room": "Skyline Stage"
+ },
+ {
+  "venue": "The Queen",
+  "title": "An Evening with Adam Weiner in The Crown",
+  "subtitle": null,
+  "date": "2027-04-29",
+  "show_time": "20:00",
+  "doors_time": "19:00",
+  "set_times": [],
+  "url": "https://thequeenwilmington.com/events/an-evening-with-adam-weiner-in-the-crown/",
+  "ticket_url": "https://www.ticketmaster.com/an-evening-with-adam-weiner-in-wilmington-delaware-04-29-2027/event/0200657879702750",
+  "price": null,
+  "source": "html",
+  "needs_manual": false,
+  "room": "The Crown"
+ },
+ {
+  "venue": "The Queen",
+  "title": "Low Cut Connie & Friends in The Main Hall",
+  "subtitle": null,
+  "date": "2027-04-30",
+  "show_time": "20:00",
+  "doors_time": "19:00",
+  "set_times": [],
+  "url": "https://thequeenwilmington.com/events/low-cut-connie-friends-in-the-main-hall/",
+  "ticket_url": "https://www.ticketmaster.com/low-cut-connie-friends-in-the-wilmington-delaware-04-30-2027/event/020065787F6B2BDD",
+  "price": null,
+  "source": "html",
+  "needs_manual": false,
+  "room": "The Main Hall"
  },
  {
   "venue": "Highmark Mann",
@@ -4394,20 +4614,5 @@
   "source": "html",
   "needs_manual": false,
   "room": "TD Pavilion"
- },
- {
-  "venue": "Sellersville Theater",
-  "title": "Free Movie: Elf",
-  "subtitle": null,
-  "date": "2027-11-30",
-  "show_time": "19:30",
-  "doors_time": "19:00",
-  "set_times": [],
-  "url": "https://www.st94.com/events/free-movie-elf-4/",
-  "ticket_url": null,
-  "price": null,
-  "source": "html",
-  "needs_manual": false,
-  "room": "Sellersville Theater 1894"
  }
 ]

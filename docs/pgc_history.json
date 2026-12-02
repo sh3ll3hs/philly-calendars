@@ -593,6 +593,24 @@
   "url": "https://phillygaycalendar.com/events/takin-it-back-tuesdays/",
   "venue": "Bar X"
  },
+ "42646-2026-12-08": {
+  "address": "255 S Camac St, Philadelphia, PA 19107, USA",
+  "all_day": false,
+  "cats": [
+   "Dance Party"
+  ],
+  "date": "2026-12-08",
+  "desc": "Start Your September with a BANG!Get ready to turn up the heat at X Bar every Tuesday night! Whether you\u2019re looking to unwind after a long day or kick off your night right, Takin' It Back Tuesdays is the perfect\u2026",
+  "end": "2026-12-08T20:30:00",
+  "id": 42646,
+  "performers": "",
+  "start": "2026-12-08T18:00:00",
+  "ticket": "https://www.instagram.com/p/DcrKrDFsMcW/",
+  "time": "1:00 PM \u2013 3:30 PM",
+  "title": "Takin\u2019 It Back Tuesdays",
+  "url": "https://phillygaycalendar.com/events/takin-it-back-tuesdays/",
+  "venue": "Bar X"
+ },
  "43257-2026-10-31": {
   "address": "",
   "all_day": false,
@@ -1145,6 +1163,26 @@
   "start": "2026-10-27T18:00:00",
   "ticket": "https://www.waygay.org/calendar",
   "time": "2:00 PM \u2013 4:00 PM",
+  "title": "Gender-Affirming Voice Workshop with Wes Harris",
+  "url": "https://phillygaycalendar.com/events/gender-affirming-voice-workshop-with-wes-harris/",
+  "venue": "Church of St Luke and the Epiphany"
+ },
+ "44545-2026-12-08": {
+  "address": "330 South 13th Street, Philadelphia, PA, USA",
+  "all_day": false,
+  "cats": [
+   "Sober",
+   "Talks & Workshops",
+   "Trans"
+  ],
+  "date": "2026-12-08",
+  "desc": "Join us for a free Gender Affirming Voice Workshop with Wes Harris of Philadelphia Voice Studio on Tuesday, December 8th from 6-8pm! Wes Harris (he/they) is a music educator and voice coach who specializes in gender-affirming voice and communication. He\u2026",
+  "end": "2026-12-08T20:00:00",
+  "id": 44545,
+  "performers": "Wes Harris",
+  "start": "2026-12-08T18:00:00",
+  "ticket": "https://www.waygay.org/calendar",
+  "time": "1:00 PM \u2013 3:00 PM",
   "title": "Gender-Affirming Voice Workshop with Wes Harris",
   "url": "https://phillygaycalendar.com/events/gender-affirming-voice-workshop-with-wes-harris/",
   "venue": "Church of St Luke and the Epiphany"
@@ -2376,7 +2414,8 @@
   "all_day": false,
   "cats": [
    "Celebrity",
-   "Community"
+   "Community",
+   "Sober"
   ],
   "date": "2026-12-01",
   "desc": "Join the Celebration of LGBTQ+ Excellence On December 1st, join us for a momentous occasion as we gather to honor the 3rd Annual LGBTQ+ Hall of Fame! This event is a heartfelt celebration of the individuals who have made a\u2026",
@@ -3499,6 +3538,27 @@
   "url": "https://phillygaycalendar.com/events/nut-cracker-a-fabrika-holiday-special/",
   "venue": "Fabrika"
  },
+ "46207-2026-12-08": {
+  "address": "1936 N Front St, Philadelphia, PA, 19122",
+  "all_day": false,
+  "cats": [
+   "Bears",
+   "Christmas",
+   "Happy Hour",
+   "Lesbian"
+  ],
+  "date": "2026-12-08",
+  "desc": "\u2728 Don we now our gay apparel. Or whatever you wore to work. Fishtown Queer Social is back at Starbolt for a little holiday mingling, and our final outing of the year! * \ud83d\udccd Starbolt * \ud83d\uddd3\ufe0f Tuesday, December 8\u2026",
+  "end": "2026-12-08T21:00:00",
+  "id": 46207,
+  "performers": "",
+  "start": "2026-12-08T18:00:00",
+  "ticket": "https://svygv3.short.gy/FQStarboltPGC",
+  "time": "1:00 PM \u2013 4:00 PM",
+  "title": "Fishtown Queer Social",
+  "url": "https://phillygaycalendar.com/events/fishtown-queer-social-3/",
+  "venue": "Star|Bolt"
+ },
  "46209-2026-11-14": {
   "address": "254, South 12th Street, Philadelphia, PA",
   "all_day": false,
@@ -3622,7 +3682,8 @@
   "all_day": false,
   "cats": [
    "Celebrity",
-   "Comedy"
+   "Comedy",
+   "Sober"
   ],
   "date": "2026-12-04",
   "desc": "Hot & Healed Comedy Tour 2026 with Jonathan Van Ness, the Emmy-winning star of Netflix\u2019s Queer Eye, podcast host of Getting Curious and best-selling author. 21 and over. Doors 7 PM, show 8 PM.",
@@ -3983,7 +4044,7 @@
   "desc": "Every city has an official history, and Philadelphia\u2019s gets told often: the bell, the hall, the founders. Underneath it runs another story, just as old. It lives in neighborhoods and churches, in classrooms and kitchens and movements, and so much\u2026",
   "end": "2026-12-05T16:30:00",
   "id": 46608,
-  "performers": "",
+  "performers": "Anna Crusis Feminist Choir",
   "start": "2026-12-05T15:00:00",
   "ticket": "https://www.tickettailor.com/events/annacrusisfeministchoir/2483914",
   "time": "10:00 AM \u2013 11:30 AM",
@@ -4131,7 +4192,8 @@
   "cats": [
    "Arts & Theater",
    "Fundraiser",
-   "Performance"
+   "Performance",
+   "Sober"
   ],
   "date": "2026-12-06",
   "desc": "A cabaret concert of original songs by Tom Wilson Weinberg, including material from his LPs Gay Name Game and All-American Boy, with Simone Allender and John Whyte. It looks back at the Gay Liberation Movement before the AIDS crisis, with\u2026",
@@ -4418,6 +4480,7 @@
   "cats": [
    "Community",
    "Lesbian",
+   "Sober",
    "Sports"
   ],
   "date": "2026-12-01",
@@ -4437,6 +4500,7 @@
   "all_day": false,
   "cats": [
    "Health & Wellness",
+   "Sober",
    "Talks & Workshops"
   ],
   "date": "2026-12-03",
@@ -4511,34 +4575,14 @@
   "url": "https://phillygaycalendar.com/events/black-friday-sale/",
   "venue": "Philly AIDS Thrift"
  },
- "46910-2026-12-05": {
-  "address": "254, South 12th Street, Philadelphia, PA",
-  "all_day": false,
-  "cats": [
-   "Dance Party",
-   "Drag",
-   "Performance"
-  ],
-  "date": "2026-12-05",
-  "desc": "The Queer Factory presents MY HOUSE: The Birth Of The Queer Factory, a 2 hour live concert featuring Pup Beta (Saint Beta & The Epiphany Midatlantic Tour), Icon Ebony Fierce, DJ Delish and Nika. Made from pressure and fire, here\u2026",
-  "end": "2026-12-05T22:00:00",
-  "id": 46910,
-  "performers": "DDA, DJ Delish, Icon Ebony Fierce, Nika, Pup Beta",
-  "start": "2026-12-05T19:00:00",
-  "ticket": "https://www.instagram.com/p/DfqaTq0hpRW/",
-  "time": "2:00 PM \u2013 5:00 PM",
-  "title": "MY HOUSE: The Birth Of The Queer Factory",
-  "url": "https://phillygaycalendar.com/events/my-house-the-birth-of-the-queer-factory/",
-  "venue": "254"
- },
  "46949-2026-12-06": {
   "address": "1315 Walnut Street, Philadelphia, PA",
   "all_day": false,
   "cats": [
    "Christmas",
    "Community",
-   "Sports",
-   "Trans"
+   "Sober",
+   "Sports"
   ],
   "date": "2026-12-06",
   "desc": "They're back, and just in time for the holidays. Free Affirming Portraits returns to give trans and nonbinary folks a chance to be photographed in a space built around respect, joy, and self-expression. Whether you want a festive holiday card\u2026",
@@ -4577,7 +4621,8 @@
   "address": "32 North 3rd Street, Philadelphia, PA",
   "all_day": false,
   "cats": [
-   "Arts & Theater"
+   "Arts & Theater",
+   "Sober"
   ],
   "date": "2026-12-04",
   "desc": "The Jane Gallery is delighted to present a special exhibition featuring the work of students and instructors from the Realist Art League Philadelphia, celebrating the enduring practice of observational art and the artists dedicated to its study. The Jane Gallery's\u2026",
@@ -4654,7 +4699,8 @@
   "all_day": false,
   "cats": [
    "Fundraiser",
-   "Health & Wellness"
+   "Health & Wellness",
+   "Sober"
   ],
   "date": "2026-12-01",
   "desc": "Each year the Penn CFAR Community Advisory Board holds the Red Ribbon Awards in commemoration of World AIDS Day. The awards honor people in the Philadelphia community who carry on the work of HIV activism, advocacy, care and education.Join us\u2026",
@@ -4681,7 +4727,7 @@
   "desc": "A special World AIDS Day after-hours film screening at Philly AIDS Thrift, presented in partnership with Visual AIDS for Day With(out) Art 2026. The program \"seeds in a dying colony\" features four newly commissioned short films by international artists exploring\u2026",
   "end": "2026-12-01T19:30:00",
   "id": 47043,
-  "performers": "Bruna Kury, Edgar Hudson, Matheus Mello, Micaela Cyrino, Sido Lansari",
+  "performers": "",
   "start": "2026-12-01T18:00:00",
   "ticket": "https://www.instagram.com/p/DgQRgnVkwbe/",
   "time": "1:00 PM \u2013 2:30 PM",
@@ -4695,7 +4741,8 @@
   "cats": [
    "Arts & Theater",
    "Christmas",
-   "Lesbian"
+   "Lesbian",
+   "Sober"
   ],
   "date": "2026-12-03",
   "desc": "Come decorate for the holidays with Dykes Who Draw and The Little Gay Pub. Ornaments and materials are provided, and guests are welcome to bring their favorite drawing supplies. Sponsored by Hendrick's Gin.",
@@ -4747,5 +4794,167 @@
   "title": "Drag Queens of Comedy",
   "url": "https://phillygaycalendar.com/events/drag-queens-of-comedy/",
   "venue": "Claude's Comedy Club"
+ },
+ "47108-2026-12-06": {
+  "address": "1320 Chancellor St, Philadelphia, PA 19107, USA",
+  "all_day": false,
+  "cats": [
+   "Celebrity",
+   "Drag"
+  ],
+  "date": "2026-12-06",
+  "desc": "It's ShowTime, Philadelphia, and the stage is about to get fierce. Every Sunday, Franky Bradley's turns into the home of Philly's premier drag show. It features the best of Philadelphia and beyond, and this week's lineup is stacked with Drag\u2026",
+  "end": "2026-12-06T22:00:00",
+  "id": 47108,
+  "performers": "Crystal Envy, Drootrax, Eric Jaffe, Laganja Estranja, Lord Dionysus, Sapphira Cristal",
+  "start": "2026-12-06T20:00:00",
+  "ticket": "https://www.instagram.com/p/DgYSO3kS31e/",
+  "time": "3:00 PM",
+  "title": "ShowTime: Philly\u2019s Premier Drag Show with Laganja Estranja and Crystal Envy",
+  "url": "https://phillygaycalendar.com/events/showtime-phillys-premier-drag-show-with-laganja-estranja-and-crystal-envy/",
+  "venue": "Franky Bradley's"
+ },
+ "47111-2026-12-05": {
+  "address": "254, South 12th Street, Philadelphia, PA",
+  "all_day": false,
+  "cats": [
+   "Arts & Theater",
+   "People of Color",
+   "Trans"
+  ],
+  "date": "2026-12-05",
+  "desc": "The Queer Factory Productions Presents: My House: The Birth Of The Queer Factory 2 Hour Live Concert! Starring, DDA (@ddamusicworld), Pup Beta (@puobeta.new), Icon Ebony Fierce (@iconebonyfierce_), DJ Delish (@djdeliiish), and Nika (@nika_floof) A story about how the birth of\u2026",
+  "end": "2026-12-05T22:00:00",
+  "id": 47111,
+  "performers": "DDA, DJ Delish, Icon Ebony Fierce, Nika, Pup Beta, UMAMI Collective",
+  "start": "2026-12-05T19:00:00",
+  "ticket": "https://tickets.taverngroupevents.com/dda-music-7c126e6e",
+  "time": "2:00 PM \u2013 5:00 PM",
+  "title": "My House: The Birth of The Queer Factory",
+  "url": "https://phillygaycalendar.com/events/my-house-the-birth-of-the-queer-factory/",
+  "venue": "254"
+ },
+ "47113-2026-12-01": {
+  "address": "Newark, NJ",
+  "all_day": false,
+  "cats": [
+   "Drag",
+   "Health & Wellness",
+   "Performance",
+   "Sober"
+  ],
+  "date": "2026-12-01",
+  "desc": "Essex County World AIDS Day event: Rethink. Rebuild. Rise. Remember, educate, connect and empower with health resources, panel discussions, community stories, cultural performances, and awards and recognition, plus testing and prevention information. Natalie Carrera, Ms Gay New Jersey 2026, performs\u2026",
+  "end": "2026-12-01T19:00:00",
+  "id": 47113,
+  "performers": "Natalie Carrera",
+  "start": "2026-12-01T13:00:00",
+  "ticket": "https://www.instagram.com/p/DgX7VwWxWZa/",
+  "time": "8:00 AM \u2013 2:00 PM",
+  "title": "World AIDS Day 2026: Rethink. Rebuild. Rise.",
+  "url": "https://phillygaycalendar.com/events/world-aids-day-2026-rethink-rebuild-rise/",
+  "venue": "Newark Symphony Hall - Terrace Ballroom"
+ },
+ "47118-2026-12-03": {
+  "address": "4000 Spruce St, Philadelphia, PA 19104",
+  "all_day": false,
+  "cats": [
+   "Dance Party",
+   "Happy Hour",
+   "People of Color"
+  ],
+  "date": "2026-12-03",
+  "desc": "An LGBT+ pre game party from HQ to kick the weekend off on a Thursday. Happy hour runs 5-6PM. Food and drinks, including the best margaritas in the city, and music to get the party started. A new lit vibe\u2026",
+  "end": "2026-12-03T22:00:00",
+  "id": 47118,
+  "performers": "",
+  "start": "2026-12-03T17:00:00",
+  "ticket": "https://www.instagram.com/p/DgYKRiQvkOa/",
+  "time": "12:00 PM \u2013 5:00 PM",
+  "title": "HQ Pre Game Party",
+  "url": "https://phillygaycalendar.com/events/hq-pre-game-party-2/",
+  "venue": "Copabanana University City"
+ },
+ "47123-2026-12-04": {
+  "address": "345 S 12th St, Philadelphia, PA 19107, USA",
+  "all_day": false,
+  "cats": [
+   "Arts & Theater",
+   "Performance",
+   "Sober"
+  ],
+  "date": "2026-12-04",
+  "desc": "Launch of Dear Dear by Reuben Gelley Newman. An evening of queer poetry featuring Mike Bagwell, Paul Buchanan, Sophia DuRose, and Merci Lyons-Cox. Come celebrate with us.",
+  "end": "2026-12-04T21:00:00",
+  "id": 47123,
+  "performers": "Merci Lyons-Cox, Mike Bagwell, Paul Buchanan, Sophia DuRose",
+  "start": "2026-12-04T18:00:00",
+  "ticket": "https://www.instagram.com/p/DgYGICaqmdG/",
+  "time": "1:00 PM \u2013 4:00 PM",
+  "title": "Dear Dear in Philly",
+  "url": "https://phillygaycalendar.com/events/dear-dear-in-philly/",
+  "venue": "Philly AIDS Thrift at GIovanni's Room"
+ },
+ "47125-2026-12-05": {
+  "address": "444 N 3rd St, Philadelphia, PA 19123, USA",
+  "all_day": false,
+  "cats": [
+   "Arts & Theater",
+   "Drag",
+   "Performance",
+   "Sober"
+  ],
+  "date": "2026-12-05",
+  "desc": "Renowned mezzo-soprano and the Bearded Ladies' favorite Father Figure Stephanie Blythe brings her outrageous alter ego to the Hairport. Sip on a mouthwatering musical cocktail that includes Puccini, Freddie Mercury and everything in between. Hosted by Jarbeaux.",
+  "end": "2026-12-05T23:00:00",
+  "id": 47125,
+  "performers": "Jarbeaux, Stephanie Blythe",
+  "start": "2026-12-05T20:00:00",
+  "ticket": "https://www.instagram.com/p/DgYODaay-i3/",
+  "time": "3:00 PM \u2013 6:00 PM",
+  "title": "Blythely Oratonio: I Am My Own Daddy",
+  "url": "https://phillygaycalendar.com/events/blythely-oratonio-i-am-my-own-daddy/",
+  "venue": "The Hairport"
+ },
+ "47130-2026-12-05": {
+  "address": "193-197 East Lancaster Avenue, Wayne, PA 19087",
+  "all_day": false,
+  "cats": [
+   "Christmas",
+   "Comedy",
+   "Dance Party",
+   "Drag"
+  ],
+  "date": "2026-12-05",
+  "desc": "An afternoon of Drag Bingo, wine, bites, lots of laughs, dancing and super fun prizes, hosted by Ophelia Bawdy. Funny and festive drag performances kick off the holiday season. Ugly holiday sweaters are highly encouraged.",
+  "end": "2026-12-05T14:00:00",
+  "id": 47130,
+  "performers": "Ophelia Bawdy",
+  "start": "2026-12-05T12:00:00",
+  "ticket": "https://www.instagram.com/p/DgUxUxjR7tM/",
+  "time": "7:00 AM \u2013 9:00 AM",
+  "title": "Drag Bingo: Ugly Sweater Party",
+  "url": "https://phillygaycalendar.com/events/drag-bingo-ugly-sweater-party/",
+  "venue": "Nature's Vin"
+ },
+ "47194-2026-12-05": {
+  "address": "1500 Arch Street, Philadelphia, PA 19102",
+  "all_day": false,
+  "cats": [
+   "Arts & Theater",
+   "Christmas",
+   "Performance"
+  ],
+  "date": "2026-12-05",
+  "desc": "Aiden James, a nationally touring artist based in Philadelphia, performs a free, roughly hour-long solo set (voice and guitar) at Christmas Village in LOVE Park at 8 p.m. Saturday, Dec. 5, during the market's German-American Weekend. The set includes his\u2026",
+  "end": "2026-12-05T21:00:00",
+  "id": 47194,
+  "performers": "Aiden James",
+  "start": "2026-12-05T20:00:00",
+  "ticket": "https://www.instagram.com/reel/DgaxlqvJo4f/",
+  "time": "3:00 PM \u2013 4:00 PM",
+  "title": "Aiden James: Free Acoustic Set",
+  "url": "https://phillygaycalendar.com/events/aiden-james-free-acoustic-set/",
+  "venue": "Christmas Village in LOVE Park"
  }
 }
