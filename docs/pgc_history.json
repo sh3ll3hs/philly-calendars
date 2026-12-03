@@ -53,6 +53,24 @@
   "url": "https://phillygaycalendar.com/events/strip-thursdays-all-male-revue/",
   "venue": "Bar X"
  },
+ "29449-2026-12-10": {
+  "address": "255 S Camac St, Philadelphia, PA 19107, USA",
+  "all_day": false,
+  "cats": [
+   "Performance"
+  ],
+  "date": "2026-12-10",
+  "desc": "Thursday nights at Bar X turn up the heat, and it starts early. 9:00 PM: All American Boys Real Men of Philly Male Revue presents a warm-up you don\u2019t want to miss, featuring your fav jocks. Get there early, grab\u2026",
+  "end": "2026-12-10T23:55:00",
+  "id": 29449,
+  "performers": "",
+  "start": "2026-12-10T21:00:00",
+  "ticket": "",
+  "time": "4:00 PM \u2013 6:55 PM",
+  "title": "Men of Philly Male Revue",
+  "url": "https://phillygaycalendar.com/events/strip-thursdays-all-male-revue/",
+  "venue": "Bar X"
+ },
  "30290-2026-10-31": {
   "address": "1 Boathouse Row, Philadelphia, PA 19130",
   "all_day": false,
@@ -600,7 +618,7 @@
    "Dance Party"
   ],
   "date": "2026-12-08",
-  "desc": "Start Your September with a BANG!Get ready to turn up the heat at X Bar every Tuesday night! Whether you\u2019re looking to unwind after a long day or kick off your night right, Takin' It Back Tuesdays is the perfect\u2026",
+  "desc": "Get ready to turn up the heat at Bar X every Tuesday night! Whether you\u2019re looking to unwind after a long day or kick off your night right, Takin' It Back Tuesdays is the perfect place to be. This weekly\u2026",
   "end": "2026-12-08T20:30:00",
   "id": 42646,
   "performers": "",
@@ -4575,6 +4593,26 @@
   "url": "https://phillygaycalendar.com/events/a-december-to-remember-a-holiday-drag-show/",
   "venue": "QXT's"
  },
+ "46835-2026-12-10": {
+  "address": "1320 Chancellor St, Philadelphia, PA 19107, USA",
+  "all_day": false,
+  "cats": [
+   "Celebrity",
+   "Drag",
+   "Performance"
+  ],
+  "date": "2026-12-10",
+  "desc": "A night of drag celebrating Bjork's iconic songbook in the B West concert hall. Hosted by Wet Betty and Mino, with performances by Icon Ebony Fierce, Diva Baby, Ronnie Marie, Onyx Ivy and Arugala, and music by DJ Chiara Fang.\u2026",
+  "end": "2026-12-10T23:00:00",
+  "id": 46835,
+  "performers": "Arugala, Diva Baby, DJ Chiara Fang, Icon Ebony Fierce, Mino, Onyx Ivy, Ronnie Marie, Wet Betty",
+  "start": "2026-12-10T20:00:00",
+  "ticket": "https://www.instagram.com/p/DfzvPosBTu6/",
+  "time": "3:00 PM \u2013 6:00 PM",
+  "title": "It\u2019s oh so Quiet: A Bjork Tribute Show",
+  "url": "https://phillygaycalendar.com/events/its-oh-so-quiet-a-bjork-tribute-show/",
+  "venue": "Franky Bradley's"
+ },
  "46887-2026-12-09": {
   "address": "225 US-202, Basking Ridge, NJ 07920, USA",
   "all_day": false,
@@ -5075,5 +5113,44 @@
   "title": "Aiden James: Free Acoustic Set",
   "url": "https://phillygaycalendar.com/events/aiden-james-free-acoustic-set/",
   "venue": "Christmas Village in LOVE Park"
+ },
+ "47223-2026-12-03": {
+  "address": "435 Spring Garden St, Philadelphia, PA 19123, USA",
+  "all_day": false,
+  "cats": [
+   "Burlesque",
+   "Comedy",
+   "Drag"
+  ],
+  "date": "2026-12-03",
+  "desc": "Let\u2019s go out this eve for pleasure, the night is still young\u2026 She\u2019s making a list, and looking for somebody who can read her hand writing so someone can check it twice. Lamia is coming uptown for the night of\u2026",
+  "end": "2026-12-03T22:00:00",
+  "id": 47223,
+  "performers": "Dentana, Icon Ebony Fierce, Lamia, Vudu Thee Dahl",
+  "start": "2026-12-03T19:00:00",
+  "ticket": "https://slayherkrampuslauf.eventbrite.com",
+  "time": "2:00 PM \u2013 5:00 PM",
+  "title": "Slayher: Philly\u2019s Only All Heavy Metal Drag Show",
+  "url": "https://phillygaycalendar.com/events/slayher-phillys-only-all-heavy-metal-drag-show-10/",
+  "venue": "Silk City Diner"
+ },
+ "47226-2026-12-08": {
+  "address": "102 S 13th St, Philadelphia, PA 19107, USA",
+  "all_day": false,
+  "cats": [
+   "Bears",
+   "Trivia"
+  ],
+  "date": "2026-12-08",
+  "desc": "Desperate Housewives Trivia is a trivia night at Little Gay Pub in Philadelphia, hosted by Bravo Stone Manor and Bravo While Baked.Bravo Stone Manor and Bravo While Baked run the night. The questions are themed on Desperate Housewives. Doors open\u2026",
+  "end": "2026-12-08T21:30:00",
+  "id": 47226,
+  "performers": "Bravo Stone Manor, Bravo While Baked",
+  "start": "2026-12-08T19:30:00",
+  "ticket": "https://www.instagram.com/p/DgbHbWlBAcc/",
+  "time": "2:30 PM",
+  "title": "Desperate Housewives Trivia",
+  "url": "https://phillygaycalendar.com/events/desperate-housewives-trivia/",
+  "venue": "Little Gay Pub"
  }
 }

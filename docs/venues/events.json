@@ -1,50 +1,6 @@
 [
  {
   "venue": "Dawson Street Pub",
-  "title": "Quizzo",
-  "subtitle": null,
-  "date": "2026-12-01",
-  "show_time": "20:00",
-  "doors_time": null,
-  "set_times": [],
-  "url": "http://beta.dawsonstreetpub.com/index.php",
-  "ticket_url": null,
-  "price": null,
-  "source": "html",
-  "needs_manual": false
- },
- {
-  "venue": "Parx Casino",
-  "title": "Sway Duo featuring Joanne Farrell",
-  "subtitle": null,
-  "date": "2026-12-02",
-  "show_time": "17:00",
-  "doors_time": null,
-  "set_times": [],
-  "url": "https://www.parxcasino.com/bensalem/calendar",
-  "ticket_url": null,
-  "price": null,
-  "source": "json",
-  "needs_manual": false,
-  "room": "Liberty Bell Gastropub"
- },
- {
-  "venue": "Sellersville Theater",
-  "title": "WXPN Welcomes The War And Treaty",
-  "subtitle": null,
-  "date": "2026-12-02",
-  "show_time": "19:30",
-  "doors_time": "19:00",
-  "set_times": [],
-  "url": "https://www.st94.com/events/wxpn-welcomes-the-war-and-treaty/",
-  "ticket_url": "https://www.etix.com/ticket/p/62298760/wxpn-welcomes-the-war-and-treaty-sellersville-sellersville-theater-1894",
-  "price": "$65 to $92",
-  "source": "html",
-  "needs_manual": false,
-  "room": "Sellersville Theater 1894"
- },
- {
-  "venue": "Dawson Street Pub",
   "title": "Stone & Coronado Brewing Tap Take Over",
   "subtitle": null,
   "date": "2026-12-03",
@@ -616,6 +572,20 @@
   "source": "html",
   "needs_manual": false,
   "room": "Sellersville Theater 1894"
+ },
+ {
+  "venue": "Dawson Street Pub",
+  "title": "Bodega Groove Project, Jeremy Hollis",
+  "subtitle": null,
+  "date": "2026-12-11",
+  "show_time": null,
+  "doors_time": null,
+  "set_times": [],
+  "url": "http://beta.dawsonstreetpub.com/index.php",
+  "ticket_url": null,
+  "price": null,
+  "source": "html",
+  "needs_manual": true
  },
  {
   "venue": "SOUTH Jazz Club",
@@ -1473,6 +1443,21 @@
   "source": "json",
   "needs_manual": false,
   "room": "360"
+ },
+ {
+  "venue": "The Queen",
+  "title": "Lyric Drive & Friends",
+  "subtitle": "with Special Guests Phil Young and Dave Mauk",
+  "date": "2026-12-23",
+  "show_time": "20:00",
+  "doors_time": "19:00",
+  "set_times": [],
+  "url": "https://thequeenwilmington.com/events/lyric-drive-friends/",
+  "ticket_url": "https://www.ticketmaster.com/lyric-drive-friends-wilmington-delaware-12-23-2026/event/0200658292926086",
+  "price": null,
+  "source": "html",
+  "needs_manual": false,
+  "room": "The Crown"
  },
  {
   "venue": "Sellersville Theater",
@@ -4569,6 +4554,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "TD Pavilion"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Andrew Dice Clay",
+  "subtitle": null,
+  "date": "2027-05-22",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
  },
  {
   "venue": "Highmark Mann",

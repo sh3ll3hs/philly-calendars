@@ -1,7 +1,4 @@
 venue,title,subtitle,date,show_time,doors_time,set_times,url,ticket_url,price,source,needs_manual,room
-Dawson Street Pub,Quizzo,,2026-12-01,20:00,,,http://beta.dawsonstreetpub.com/index.php,,,html,False,
-Parx Casino,Sway Duo featuring Joanne Farrell,,2026-12-02,17:00,,,https://www.parxcasino.com/bensalem/calendar,,,json,False,Liberty Bell Gastropub
-Sellersville Theater,WXPN Welcomes The War And Treaty,,2026-12-02,19:30,19:00,,https://www.st94.com/events/wxpn-welcomes-the-war-and-treaty/,https://www.etix.com/ticket/p/62298760/wxpn-welcomes-the-war-and-treaty-sellersville-sellersville-theater-1894,$65 to $92,html,False,Sellersville Theater 1894
 Dawson Street Pub,Stone & Coronado Brewing Tap Take Over,,2026-12-03,,,,http://beta.dawsonstreetpub.com/index.php,,,html,True,
 Parx Casino,The Quixote Project Duo,,2026-12-03,17:30,,,https://www.parxcasino.com/bensalem/calendar,,,json,False,Liberty Bell Gastropub
 Sellersville Theater,Hark! An Irish Christmas with RUNA,,2026-12-03,19:30,19:00,,https://www.st94.com/events/hark-an-irish-christmas-with-runa-2/,https://www.etix.com/ticket/p/36755353/harkan-irish-christmas-with-runa-sellersville-sellersville-theater-1894,$29.5 to $66.5,html,False,Sellersville Theater 1894
@@ -40,6 +37,7 @@ Parx Casino,The Quixote Project Duo,,2026-12-10,17:30,,,https://www.parxcasino.c
 SOUTH Jazz Club,Jazmin Ghent presented by Unscripted Jazz,,2026-12-10,18:30,,18:30 21:00,https://www.southjazzkitchen.com/event/jazmin-ghent-presented-by-unscripted-jazz-december-10-630pm-900pm/,,,html,False,
 Parx Casino,Rumba 106.1 presents 360 Latin Night!,"Latin Dance Lessons with Rogerson St. Jean ""Oneof Akind"" & musical performance by Grupo Hipnosis",2026-12-10,20:00,,,https://www.parxcasino.com/bensalem/calendar,,,json,False,360
 Sellersville Theater,"Beyond Purple - The Best of Deep Purple, Whitesnake, Rainbow & Dio",,2026-12-10,20:00,19:30,,https://www.st94.com/events/beyond-purple-the-best-of-deep-purple-whitesnake-rainbow-dio-2/,https://www.etix.com/ticket/p/42942761/beyond-purple-the-best-of-deep-purplewhitesnakerainbow-dio-sellersville-sellersville-theater-1894,$29.5 to $52,html,False,Sellersville Theater 1894
+Dawson Street Pub,"Bodega Groove Project, Jeremy Hollis",,2026-12-11,,,,http://beta.dawsonstreetpub.com/index.php,,,html,True,
 SOUTH Jazz Club,Sounds of April & Randall: The Feeling of the Holidays,,2026-12-11,,,,https://www.southjazzkitchen.com/event/sounds-of-april-randall-the-feeling-of-the-holidays-december-11-12-13-showtimes-vary-by-day/,,,html,True,
 Sellersville Theater,WXPN Welcomes Squirrel Nut Zippers present Christmas Caravan,,2026-12-11,20:00,19:30,,https://www.st94.com/events/squirrel-nut-zippers-present-christmas-caravan/,https://www.etix.com/ticket/p/40500213/wxpn-welcomes-squirrel-nut-zippers-present-christmas-caravan-sellersville-sellersville-theater-1894,$69.5 to $116.5,html,False,Sellersville Theater 1894
 The Queen,Rocks This Way with Remedy,,2026-12-11,20:00,,,https://thequeenwilmington.com/events/rocks-this-way-with-remedy/,https://www.ticketmaster.com/rocks-this-way-with-remedy-wilmington-delaware-12-11-2026/event/020064FA7482396E,,html,False,The Crown
@@ -98,6 +96,7 @@ Sellersville Theater,An Evening of Charlie Brown Jazz with the Eric Mintel Quart
 Parx Casino,Sway Duo featuring Joanne Farrell,,2026-12-23,17:00,,,https://www.parxcasino.com/bensalem/calendar,,,json,False,Liberty Bell Gastropub
 Sellersville Theater,Songs For The Season sung by Eddie Bruce ft. Sue Matsuki,,2026-12-23,19:30,19:00,,https://www.st94.com/events/eddie-bruce-sings-songs-for-the-season/,https://www.etix.com/ticket/p/64887074/songs-for-the-season-sung-by-eddie-bruce-ftsue-matsuki-sellersville-sellersville-theater-1894,$35 to $62,html,False,Sellersville Theater 1894
 Parx Casino,Kyla Nicole Healey,Holiday Show,2026-12-23,20:00,,,https://www.parxcasino.com/bensalem/calendar,,,json,False,360
+The Queen,Lyric Drive & Friends,with Special Guests Phil Young and Dave Mauk,2026-12-23,20:00,19:00,,https://thequeenwilmington.com/events/lyric-drive-friends/,https://www.ticketmaster.com/lyric-drive-friends-wilmington-delaware-12-23-2026/event/0200658292926086,,html,False,The Crown
 Sellersville Theater,Christmas Eve Luncheon,,2026-12-24,11:00,,,https://www.st94.com/events/christmas-eve-luncheon-4/,https://www.etix.com/ticket/p/42986076/christmas-eve-luncheon-sellersville-the-washington-house,,html,False,The Washington House
 SOUTH Jazz Club,Maya Belardo & V Shayne Frederick: Home for the Holidays,,2026-12-24,18:30,,18:30 21:00,https://www.southjazzkitchen.com/event/maya-belardo-v-shayne-frederick-home-for-the-holidays-dec-24-630pm-900pm/,,,html,False,
 Dawson Street Pub,Billy Penn Band,,2026-12-26,,,,http://beta.dawsonstreetpub.com/index.php,,,html,True,
@@ -305,6 +304,7 @@ Highmark Mann,Fontaines DC,,2027-04-24,19:00,18:00,,https://highmarkmann.org/eve
 The Queen,An Evening with Adam Weiner in The Crown,,2027-04-29,20:00,19:00,,https://thequeenwilmington.com/events/an-evening-with-adam-weiner-in-the-crown/,https://www.ticketmaster.com/an-evening-with-adam-weiner-in-wilmington-delaware-04-29-2027/event/0200657879702750,,html,False,The Crown
 The Queen,Low Cut Connie & Friends in The Main Hall,,2027-04-30,20:00,19:00,,https://thequeenwilmington.com/events/low-cut-connie-friends-in-the-main-hall/,https://www.ticketmaster.com/low-cut-connie-friends-in-the-wilmington-delaware-04-30-2027/event/020065787F6B2BDD,,html,False,The Main Hall
 Highmark Mann,Kings of Leon,,2027-05-12,19:00,17:30,,https://highmarkmann.org/events/2027-05-12/kings-leon,https://www.ticketmaster.com/event/02006562C8EA8A0F,,html,False,TD Pavilion
+Parx Casino,Andrew Dice Clay,,2027-05-22,20:00,,,https://www.parxcasino.com/bensalem/calendar,,,json,False,Xcite Center
 Highmark Mann,Two Friends,,2027-06-04,19:00,18:00,,https://highmarkmann.org/events/2027-06-04/two-friends,https://www.ticketmaster.com/event/020065648A7736A2,,html,False,TD Pavilion
 Highmark Mann,Matchbox Twenty,,2027-07-17,19:30,18:00,,https://highmarkmann.org/events/2027-07-17/matchbox-twenty,https://www.ticketmaster.com/event/02006541CDABDF32,,html,False,TD Pavilion
 Highmark Mann,Leon Bridges,,2027-07-28,19:30,18:00,,https://highmarkmann.org/events/2027-07-28/leon-bridges,https://www.ticketmaster.com/event/0200653EAA31A9CF,,html,False,TD Pavilion

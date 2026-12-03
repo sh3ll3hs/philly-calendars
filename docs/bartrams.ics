@@ -25,28 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1a307a4389033facc13c4466b75d93366ba94123@bartramsgarden.org
-DTSTAMP:20261202T092749Z
-DTSTART;TZID=America/New_York:20261118T100000
-DTEND;TZID=America/New_York:20261118T113000
-SUMMARY:Little Explorers: What’s Buzzing and Blooming?
-LOCATION:Bartram’s Garden Courtyard\, Coach House and Barn\, 5400 Lindber
- gh Blvd.\, Philadelphia\, PA 19143
-DESCRIPTION:Who knows what we’ll find in the Garden?  Come with us to ex
- plore!\n\nABOUT LITTLE EXPLORERS:\n\nEvery first and third Wednesday of th
- e month\, March through November\, 10-11:30am. Join us for exploration\, a
-  garden walk\, and stories! Please feel free to bring a snack.\n\nDesigned
-  for toddlers and preschoolers\, ages 2-4. One adult chaperone is required
-  for every two children.\n\nFor more information\, email Leslie Gale\, lga
- le@bartramsgarden.org.\n\nListing: https://www.bartramsgarden.org/event/20
- 26little-explorers-buzz-11/
-URL:https://www.bartramsgarden.org/event/2026little-explorers-buzz-11/
-CATEGORIES:---Birding,---Little Explorers,Classes & Workshops,Eligible for 
- SW/ACCESS Discount,Family Activities,Series
-END:VEVENT
-BEGIN:VEVENT
 UID:6f58840883e3cefe0fb9731c20714fd898e90fc8@bartramsgarden.org
-DTSTAMP:20261202T092749Z
+DTSTAMP:20261203T074357Z
 DTSTART;TZID=America/New_York:20261120T110000
 DTEND;TZID=America/New_York:20261120T160000
 SUMMARY:You Pick!
@@ -61,7 +41,7 @@ CATEGORIES:Family Activities,Sankofa Community Farm,Seasonal
 END:VEVENT
 BEGIN:VEVENT
 UID:058bc7dc88b0eae1d6923ec8d76626c7c444cb09@bartramsgarden.org
-DTSTAMP:20261202T092749Z
+DTSTAMP:20261203T074357Z
 DTSTART;TZID=America/New_York:20261121T093000
 DTEND;TZID=America/New_York:20261121T120000
 SUMMARY:Horticulture Volunteer Day
@@ -82,7 +62,7 @@ CATEGORIES:Volunteer
 END:VEVENT
 BEGIN:VEVENT
 UID:e1e5ffdcab847cf02c08ed4c58edd91ca157c71d@bartramsgarden.org
-DTSTAMP:20261202T092749Z
+DTSTAMP:20261203T074357Z
 DTSTART;TZID=America/New_York:20261121T120000
 DTEND;TZID=America/New_York:20261121T160000
 SUMMARY:Closing Reception
@@ -95,7 +75,7 @@ CATEGORIES:Arts & Performance,Free Community Events
 END:VEVENT
 BEGIN:VEVENT
 UID:b9da67f788b674bdb1026934801b779f64b66417@bartramsgarden.org
-DTSTAMP:20261202T092749Z
+DTSTAMP:20261203T074357Z
 DTSTART;TZID=America/New_York:20261205T110000
 DTEND;TZID=America/New_York:20261205T150000
 SUMMARY:Handmade Holidays
