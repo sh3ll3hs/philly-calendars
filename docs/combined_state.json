@@ -4516,7 +4516,7 @@
 "fetched": "2026-12-04"
 }
 },
-"last_run": "2026-12-04T08:14:21.063169+00:00",
+"last_run": "2026-12-04T19:31:28.201112+00:00",
 "sources": {
 "2ndstfestival": {
 "checked": "2026-12-04",
@@ -4561,7 +4561,7 @@
 "barnes": {
 "checked": "2026-12-04",
 "error": "",
-"events": 43
+"events": 42
 },
 "beautyiscultureevents": {
 "checked": "2026-12-04",
@@ -4621,7 +4621,7 @@
 "chestnuthill_pa": {
 "checked": "2026-12-04",
 "error": "",
-"events": 29
+"events": 27
 },
 "chicksphilly": {
 "checked": "2026-12-04",
@@ -4681,7 +4681,7 @@
 "eastpassyunk": {
 "checked": "2026-12-04",
 "error": "",
-"events": 12
+"events": 13
 },
 "ebennettart": {
 "checked": "2026-12-04",
@@ -4696,7 +4696,7 @@
 "ellieandbird": {
 "checked": "2026-12-04",
 "error": "",
-"events": 14
+"events": 15
 },
 "esperanza_us": {
 "checked": "2026-12-04",
@@ -4906,7 +4906,7 @@
 "icaphila": {
 "checked": "2026-12-04",
 "error": "",
-"events": 4
+"events": 3
 },
 "inliquidart": {
 "checked": "2026-12-04",
@@ -4966,7 +4966,7 @@
 "luma_indyhallevents": {
 "checked": "2026-12-04",
 "error": "",
-"events": 26
+"events": 24
 },
 "luma_phillyrb": {
 "checked": "2026-12-04",
@@ -5001,7 +5001,7 @@
 "milkboy": {
 "checked": "2026-12-04",
 "error": "",
-"events": 49
+"events": 50
 },
 "misaludwellness": {
 "checked": "2026-12-04",
@@ -5086,7 +5086,7 @@
 "pennmuseum": {
 "checked": "2026-12-04",
 "error": "",
-"events": 13
+"events": 14
 },
 "philaathenaeum": {
 "checked": "2026-12-04",
@@ -5106,7 +5106,7 @@
 "philly700": {
 "checked": "2026-12-04",
 "error": "",
-"events": 10
+"events": 13
 },
 "phillygoatproject": {
 "checked": "2026-12-04",
@@ -5121,7 +5121,7 @@
 "phillyjazzscene": {
 "checked": "2026-12-04",
 "error": "",
-"events": 242
+"events": 256
 },
 "phillyorchards": {
 "checked": "2026-12-04",
@@ -5181,7 +5181,7 @@
 "riverfrontnorth": {
 "checked": "2026-12-04",
 "error": "",
-"events": 0
+"events": 1
 },
 "saintlazarusbar": {
 "checked": "2026-12-04",
@@ -5201,7 +5201,7 @@
 "schuylkillcenter": {
 "checked": "2026-12-04",
 "error": "",
-"events": 27
+"events": 51
 },
 "sciencehistory": {
 "checked": "2026-12-04",
