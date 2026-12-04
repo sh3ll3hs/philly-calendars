@@ -11,23 +11,11 @@
   "time": "20:00",
   "url": "https://www.tixr.com/groups/undergroundarts/events/anna-von-hausswolff-179765"
  },
- "494117": {
-  "checked": "2026-11-08",
-  "source": "jsonld",
-  "time": "20:00",
-  "url": "https://undergroundarts.org/events/search/temples/"
- },
  "507819": {
   "checked": "2026-11-15",
   "source": "doors+1h",
   "time": "19:30",
   "url": "https://www.keswicktheatre.com/events/detail/1607349"
- },
- "509989": {
-  "checked": "2026-11-08",
-  "source": "venue-site:ardmoremusichall.com",
-  "time": "20:00",
-  "url": "https://www.tixr.com/groups/ardmoremusichall/events/daniel-donato-s-cosmic-country-197478"
  },
  "509993": {
   "checked": "2026-11-08",
@@ -563,23 +551,11 @@
   "time": "20:00",
   "url": "https://www.st94.com/events/bruce-in-the-usa-the-worlds-1-tribute-to-bruce-springsteen-the-e-street-band-9/"
  },
- "514551": {
-  "checked": "2026-11-08",
-  "source": "jsonld",
-  "time": "19:00",
-  "url": "https://kennettflash.org/event/john-flynns-annual-holiday-concert-to-benefit-camp-dreamcatcher-3/kennett-flash/kennett-square-pennsylvania/"
- },
  "514569": {
   "checked": "2026-11-29",
   "source": "no-time-found",
   "time": null,
   "url": "https://www.ensembleartsphilly.org/tickets-and-events/philadelphia-orchestra/2026-27-season/yo-yo-ma-and-emanuel-ax"
- },
- "514619": {
-  "checked": "2026-11-08",
-  "source": "jsonld",
-  "time": "19:30",
-  "url": "https://outpostintheburbs.thundertix.com/events/272520"
  },
  "514653": {
   "checked": "2026-11-08",
@@ -622,18 +598,6 @@
   "source": "evening-time-near-date",
   "time": "20:00",
   "url": "https://newhopewinery.com/event/dar-williams/"
- },
- "514778": {
-  "checked": "2026-11-08",
-  "source": "jsonld",
-  "time": "19:00",
-  "url": "https://www.ticketweb.com/event/war-on-women-make-war-nikki-lopez-philly-tickets/14320544"
- },
- "514816": {
-  "checked": "2026-11-08",
-  "source": "venue-site:Parx Casino",
-  "time": "17:00",
-  "url": "https://www.parxcasino.com/bensalem/calendar"
  },
  "514836": {
   "checked": "2026-11-08",
@@ -695,12 +659,6 @@
   "time": "20:00",
   "url": "https://dice.fm/event/v3xr37-marta-snchez-17th-dec-solar-myth-philadelphia-tickets?pid=efdf5368&amp;_branch_match_id=1427047065559758097&amp;utm_medium=partners_api&amp;_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Q8zMDFJTjMxNjAwsbAvyEyxTU1LSTM1NrNQqytKTUstKsrMS49PKsovL04tsg1OTEssygQAzw0IbUgAAAA%3D"
  },
- "515478": {
-  "checked": "2026-11-08",
-  "source": "venue-site:SOUTH Jazz Club",
-  "time": "18:00",
-  "url": "https://www.southjazzkitchen.com/event/jj-sansaverino-christmas-concert-presented-by-unscripted-jazz/"
- },
  "515481": {
   "checked": "2026-11-08",
   "source": "evening-time-near-date",
@@ -760,18 +718,6 @@
   "source": "venue-site:themetphilly.com",
   "time": "20:00",
   "url": "https://www.ticketmaster.com/dalvin-la-melodia-philadelphia-pennsylvania-12-10-2026/event/02006548E78F2B12?_gl=1*xtmvmd*_ga*MzQwNDg2Mjg0LjE3ODU0Mjg1NTc.*_ga_C1T806G4DF*czE3OTA1NDgxNjckbzMkZzEkdDE3OTA1NDgxOTQkajMzJGwwJGgw"
- },
- "515584": {
-  "checked": "2026-11-08",
-  "source": "venue-site:The Queen",
-  "time": "20:00",
-  "url": "https://www.ticketmaster.com/elizabeth-cook-wilmington-delaware-12-03-2026/event/02006551AC5E6A35"
- },
- "515621": {
-  "checked": "2026-11-29",
-  "source": "no-time-found",
-  "time": null,
-  "url": "https://www.timerestaurant.net/copy-of-music-events"
  },
  "515623": {
   "checked": "2026-11-29",
@@ -916,12 +862,6 @@
   "source": "jsonld",
   "time": "21:30",
   "url": "https://www.secondhandranch.com/eventcalendar/the-cosmic-honkytonk"
- },
- "516283": {
-  "checked": "2026-11-08",
-  "source": "blocked-site",
-  "time": null,
-  "url": "https://www.tixr.com/groups/wowphilly/events/chris-farren-208499"
  },
  "516308": {
   "checked": "2026-11-08",
@@ -1408,18 +1348,6 @@
   "source": "venue-site:brooklynbowl.com",
   "time": "20:00",
   "url": "https://www.ticketmaster.com/penelope-road-philadelphia-pennsylvania-02-09-2027/event/0200655912285853?_gl=1*10loafv*_ga*MTg1NDMyMTQzNC4xNzg0MDQwMTUx*_ga_C1T806G4DF*czE3OTM0ODAzODQkbzEkZzAkdDE3OTM0ODA3MTYkajE2JGwwJGgw"
- },
- "516857": {
-  "checked": "2026-11-10",
-  "source": "jsonld",
-  "time": "19:30",
-  "url": "https://www.chrisjazzcafe.com/events/143850"
- },
- "516859": {
-  "checked": "2026-11-10",
-  "source": "jsonld",
-  "time": "22:30",
-  "url": "https://www.chrisjazzcafe.com/shows/391951"
  },
  "516861": {
   "checked": "2026-11-10",
@@ -2387,12 +2315,6 @@
   "time": "14:00",
   "url": "https://amtshows.com/?utm_source=jambase"
  },
- "518243": {
-  "checked": "2026-11-18",
-  "source": "jsonld",
-  "time": "20:00",
-  "url": "https://r5productions.com/event/la-s\u00e9curit\u00e9/philamoca/philadelphia-pennsylvania/"
- },
  "518245": {
   "checked": "2026-11-18",
   "source": "jsonld",
@@ -2837,12 +2759,6 @@
   "time": null,
   "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fmarc-anthony-the-last-dance-reading-pennsylvania-04-10-2027%2Fevent%2F0200654FBC8EBAFE&amp;utm_medium=affiliate&amp;utm_source=jambase"
  },
- "518427": {
-  "checked": "2026-12-02",
-  "source": "http:202",
-  "time": null,
-  "url": "https://etix.prf.hn/click/camref:1101lGKCg/destination:https://www.etix.com/ticket/p/55489437/emo-night-philly-karaoke-philadelphia-kung-fu-necktie-kfn?utm_source=jambase"
- },
  "518428": {
   "checked": "2026-12-02",
   "source": "http:202",
@@ -3209,12 +3125,6 @@
   "time": null,
   "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fscott-bradlees-postmodern-jukebox-the-future-wilkes-barre-pennsylvania-04-02-2027%2Fevent%2F0200655695BB78A1&amp;utm_medium=affiliate&amp;utm_source=jambase"
  },
- "518570": {
-  "checked": "2026-11-19",
-  "source": "venue-site:thefillmorephilly.com (name match)",
-  "time": "20:00",
-  "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fdaily-bread-vanishing-point-tour-philadelphia-pennsylvania-12-03-2026%2Fevent%2F02006507D6635910%3Futm_content%3Dhotevent&amp;utm_medium=affiliate&amp;utm_source=jambase"
- },
  "518571": {
   "checked": "2026-11-19",
   "source": "venue-site:thefillmorephilly.com (name match)",
@@ -3370,12 +3280,6 @@
   "source": "blocked-site",
   "time": null,
   "url": "https://www.ticketmaster.com/wxpn-welcomes-nathaniel-rateliff-endless-horizon-philadelphia-pennsylvania-04-07-2027/event/02006569CBBDB0A6"
- },
- "518618": {
-  "checked": "2026-11-19",
-  "source": "venue-site:thefillmorephilly.com (name match)",
-  "time": "20:00",
-  "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Ftakuya-nakamura-philadelphia-pennsylvania-12-03-2026%2Fevent%2F02006524BC18F036%3Futm_content%3Dhotevent&amp;utm_medium=affiliate&amp;utm_source=jambase"
  },
  "518619": {
   "checked": "2026-11-19",
@@ -4001,12 +3905,6 @@
   "time": "20:00",
   "url": "https://www.axs.com/events/1655897/shygirl-tickets?cid=usaffjambase"
  },
- "518730": {
-  "checked": "2026-11-19",
-  "source": "venue-site:milkboyphilly.com (name match)",
-  "time": "19:00",
-  "url": "https://www.tixr.com/groups/milkboy/events/noshows-belle-blue-212324?utm_campaign=jambase&amp;utm_source=jambase"
- },
  "518731": {
   "checked": "2026-11-19",
   "source": "venue-site:milkboyphilly.com",
@@ -4559,12 +4457,6 @@
   "time": null,
   "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fyuri-lucero-entre-amigas-tour-newark-new-jersey-05-09-2027%2Fevent%2F0200650EB920AAA7&amp;utm_medium=affiliate&amp;utm_source=jambase"
  },
- "518836": {
-  "checked": "2026-11-19",
-  "source": "blocked-site",
-  "time": null,
-  "url": "https://www.axs.com/events/1597309/brian-fallon-the-painkillers-tickets?cid=usaffjambase&amp;utm_source=jambase"
- },
  "518837": {
   "checked": "2026-11-19",
   "source": "blocked-site",
@@ -4931,12 +4823,6 @@
   "time": "20:00",
   "url": "https://etix.prf.hn/click/camref:1101lGKCg/destination:https://www.etix.com/ticket/p/32691375/dirty-projectors-solowith-otto-benson-philadelphia-philadelphia-ethical-society"
  },
- "518915": {
-  "checked": "2026-12-03",
-  "source": "http:202",
-  "time": null,
-  "url": "https://etix.prf.hn/click/camref:1101lGKCg/destination:https://www.etix.com/ticket/p/66362547/keep-flying-stroudsburg-sherman-showcase?utm_source=jambase"
- },
  "518916": {
   "checked": "2026-12-03",
   "source": "http:202",
@@ -4984,12 +4870,6 @@
   "source": "jsonld",
   "time": "18:00",
   "url": "https://link.dice.fm/t77c61c2abd1?utm_source=jambase"
- },
- "518932": {
-  "checked": "2026-11-19",
-  "source": "venue-site:Sellersville Theater (name match)",
-  "time": "19:30",
-  "url": "https://etix.prf.hn/click/camref:1101lGKCg/destination:https://www.etix.com/ticket/p/36755353/harkan-irish-christmas-with-runa-sellersville-sellersville-theater-1894?utm_source=jambase"
  },
  "518933": {
   "checked": "2026-12-03",
@@ -5134,12 +5014,6 @@
   "source": "venue-site:Sellersville Theater (name match)",
   "time": "20:00",
   "url": "https://etix.prf.hn/click/camref:1101lGKCg/destination:https://www.etix.com/ticket/p/65319428/robert-jon-the-wreck-sellersville-sellersville-theater-1894?utm_source=jambase"
- },
- "518965": {
-  "checked": "2026-11-19",
-  "source": "venue-site:118northwayne.com",
-  "time": "20:00",
-  "url": "https://www.tixr.com/groups/118north/events/four-lean-hounds-grateful-dead-tribute-204883?utm_campaign=jambase&amp;utm_source=jambase"
  },
  "518966": {
   "checked": "2026-11-19",
@@ -5753,12 +5627,6 @@
   "time": null,
   "url": "https://www.tixr.com/groups/themillrockdale/events/kids-cupid-dance-party-212924?utm_campaign=jambase&amp;utm_source=jambase"
  },
- "519137": {
-  "checked": "2026-11-20",
-  "source": "venue-site:Parx Casino (name match)",
-  "time": "20:00",
-  "url": "https://www.axs.com/events/1541836/rick-springfield-21-event-tickets?cid=usaffjambase&amp;utm_source=jambase"
- },
  "519138": {
   "checked": "2026-11-20",
   "source": "venue-site:Parx Casino (name match)",
@@ -5915,12 +5783,6 @@
   "time": "19:00",
   "url": "https://www.ensembleartsphilly.org/tickets-and-events/philadelphia-orchestra/2026-27-season/samara-joy-with-the-philadelphia-orchestra"
  },
- "519376": {
-  "checked": "2026-11-21",
-  "source": "jsonld",
-  "time": "19:00",
-  "url": "https://kungfunecktie.com/event/jr-everhart-keenan-omeara-grace-gardner/kung-fu-necktie/philadelphia-pennsylvania/"
- },
  "519378": {
   "checked": "2026-11-21",
   "source": "jsonld",
@@ -5968,12 +5830,6 @@
   "source": "jsonld",
   "time": "19:00",
   "url": "https://kungfunecktie.com/event/trey-magnifique-chaki-the-funk-wizard/kung-fu-necktie/philadelphia-pennsylvania/"
- },
- "519425": {
-  "checked": "2026-11-23",
-  "source": "venue-site:milkboyphilly.com",
-  "time": "19:00",
-  "url": "https://www.tixr.com/groups/milkboy/events/belle-blue-noshows-212324"
  },
  "519438": {
   "checked": "2026-11-23",
@@ -6173,12 +6029,6 @@
   "time": "20:00",
   "url": "https://www.ticketmaster.com/lukas-nelson-live-wilmington-delaware-12-06-2026/event/0200656DA8F5B4FA"
  },
- "519811": {
-  "checked": "2026-12-01",
-  "source": "no-time-found",
-  "time": null,
-  "url": "https://events.ticketleap.com/events/jhom-6/pbs-event-tom-hambridge-band"
- },
  "519971": {
   "checked": "2026-11-27",
   "source": "jsonld",
@@ -6304,12 +6154,6 @@
   "source": "no-time-found",
   "time": null,
   "url": "https://www.southjazzkitchen.com/event/nasir-dickerson-presents-a-kwanzaa-celebration-experience-bridging-the-black-diaspora-discipline-and-jazz-expression-dec-26-27-showtimes-vary-by-day/"
- },
- "520096": {
-  "checked": "2026-11-29",
-  "source": "jsonld",
-  "time": "19:00",
-  "url": "https://events.humanitix.com/indie-everywhere-sponsored-by-rmg-touring"
  },
  "520108": {
   "checked": "2026-11-29",
@@ -6605,12 +6449,6 @@
   "time": null,
   "url": "https://www.instagram.com/p/Df-F9JslWAw/?img_index=1"
  },
- "520370": {
-  "checked": "2026-11-30",
-  "source": "no-time-found",
-  "time": null,
-  "url": "https://www.eventbrite.com/e/philly-story-fest-2026-tickets-2002478197193"
- },
  "520412": {
   "checked": "2026-11-30",
   "source": "venue-site:undergroundarts.org",
@@ -6748,5 +6586,65 @@
   "source": "venue-site:johnnybrendas.com",
   "time": "20:00",
   "url": "https://www.etix.com/ticket/p/48102558/keaton-thandi-philadelphia-johnny-brendas"
+ },
+ "520766": {
+  "checked": "2026-12-04",
+  "source": "jsonld",
+  "time": "20:00",
+  "url": "https://dice.fm/partner/tickets/event/w83pvr-wxpn-welcomes-snail-mail-solo-11th-feb-arden-gild-hall-wilmington-tickets?lng=en-US"
+ },
+ "520773": {
+  "checked": "2026-12-04",
+  "source": "http:403",
+  "time": null,
+  "url": "https://ra.co/events/2593902"
+ },
+ "520775": {
+  "checked": "2026-12-04",
+  "source": "blocked-site",
+  "time": null,
+  "url": "https://www.tixr.com/groups/themillrockdale/events/nerve-center-underwing-seeing-snakes-god-called-in-sick-212900"
+ },
+ "520777": {
+  "checked": "2026-12-04",
+  "source": "blocked-site",
+  "time": null,
+  "url": "https://www.tixr.com/groups/themillrockdale/events/alright-junior-the-man-and-the-machine-paths-2-glory-211558"
+ },
+ "520779": {
+  "checked": "2026-12-04",
+  "source": "blocked-site",
+  "time": null,
+  "url": "https://www.tixr.com/groups/themillrockdale/events/the-honey-badgers-couldn-t-be-happiers-strays-misfits-210745"
+ },
+ "520781": {
+  "checked": "2026-12-04",
+  "source": "blocked-site",
+  "time": null,
+  "url": "https://www.tixr.com/groups/themillrockdale/events/anthony-winters-flavor-wave-ryan-sab-205763"
+ },
+ "520783": {
+  "checked": "2026-12-04",
+  "source": "show",
+  "time": "15:00",
+  "url": "https://www.st94.com/events/jethro-tulls-martin-barre-plugged-in-and-ready-3-pm/"
+ },
+ "520785": {
+  "checked": "2026-12-04",
+  "source": "show",
+  "time": "20:00",
+  "url": "https://www.st94.com/events/jethro-tulls-martin-barre-the-2027-plugged-in-and-ready-tour-8-pm/"
+ },
+ "520787": {
+  "checked": "2026-12-04",
+  "source": "show",
+  "time": "20:00",
+  "url": "https://www.st94.com/events/ana-popovic-5/"
+ },
+ "520789": {
+  "checked": "2026-12-04",
+  "source": "show",
+  "time": "14:00",
+  "url": "https://www.st94.com/events/from-seeds-to-songs-with-tom-hampton-live-performance-book-reading/"
  }
 }
