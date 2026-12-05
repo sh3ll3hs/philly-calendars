@@ -4537,7 +4537,7 @@
 "fetched": "2026-12-04"
 }
 },
-"last_run": "2026-12-05T08:11:20.281401+00:00",
+"last_run": "2026-12-05T19:13:34.122515+00:00",
 "sources": {
 "2ndstfestival": {
 "checked": "2026-12-05",
@@ -4922,12 +4922,12 @@
 "hive76": {
 "checked": "2026-12-05",
 "error": "",
-"events": 7
+"events": 8
 },
 "icaphila": {
 "checked": "2026-12-05",
 "error": "",
-"events": 3
+"events": 2
 },
 "inliquidart": {
 "checked": "2026-12-05",
@@ -5097,7 +5097,7 @@
 "pageburnersbookstore": {
 "checked": "2026-12-05",
 "error": "",
-"events": 2
+"events": 1
 },
 "parksontap": {
 "checked": "2026-12-05",
@@ -5107,7 +5107,7 @@
 "pennmuseum": {
 "checked": "2026-12-05",
 "error": "",
-"events": 14
+"events": 13
 },
 "philaathenaeum": {
 "checked": "2026-12-05",
@@ -5132,7 +5132,7 @@
 "phillygoatproject": {
 "checked": "2026-12-05",
 "error": "",
-"events": 3
+"events": 4
 },
 "phillyistheculture": {
 "checked": "2026-12-05",
@@ -5142,7 +5142,7 @@
 "phillyjazzscene": {
 "checked": "2026-12-05",
 "error": "",
-"events": 244
+"events": 245
 },
 "phillyorchards": {
 "checked": "2026-12-05",
@@ -5332,7 +5332,7 @@
 "westphillytoollibrary": {
 "checked": "2026-12-05",
 "error": "",
-"events": 37
+"events": 35
 },
 "woodenshoebooks": {
 "checked": "2026-12-05",
