@@ -25,42 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:058bc7dc88b0eae1d6923ec8d76626c7c444cb09@bartramsgarden.org
-DTSTAMP:20261205T204204Z
-DTSTART;TZID=America/New_York:20261121T093000
-DTEND;TZID=America/New_York:20261121T120000
-SUMMARY:Horticulture Volunteer Day
-LOCATION:Bartram’s Garden\, 5400 Lindbergh Blvd.\, Philadelphia\, PA 1914
- 3
-DESCRIPTION:Volunteers will support seasonal plantings\, weeding\, and inva
- sive species removal. Please plan to meet at the Welcome Center promptly a
- t 9:30 AM. Staff will separate groups and provide instructions and safety 
- protocols for the day. Out of respect and safety for our staff and others\
- , please arrive on time.\n\nPLEASE NOTE: Capacity is limited\, and we rely
-  on everyone who signs up to show up. Please reserve a spot only if you ca
- n attend. All participants must be pre-registered using link below. Each
- …\n\nListing: https://www.bartramsgarden.org/event/horticulture-voluntee
- r-november-21/
-URL:https://www.bartramsgarden.org/event/horticulture-volunteer-november-21
- /
-CATEGORIES:Volunteer
-END:VEVENT
-BEGIN:VEVENT
-UID:e1e5ffdcab847cf02c08ed4c58edd91ca157c71d@bartramsgarden.org
-DTSTAMP:20261205T204204Z
-DTSTART;TZID=America/New_York:20261121T120000
-DTEND;TZID=America/New_York:20261121T160000
-SUMMARY:Closing Reception
-LOCATION:Bartram’s Garden Barn
-DESCRIPTION:Join us and Ollin Yoliztli Calmecac  for the closing reception
-  of the Meeting of the Condor and the Eagle Indigenous art exhibition.\n\n
- Listing: https://www.bartramsgarden.org/event/closingreceptionmotce/
-URL:https://www.bartramsgarden.org/event/closingreceptionmotce/
-CATEGORIES:Arts & Performance,Free Community Events
-END:VEVENT
-BEGIN:VEVENT
 UID:b9da67f788b674bdb1026934801b779f64b66417@bartramsgarden.org
-DTSTAMP:20261205T204204Z
+DTSTAMP:20261206T074844Z
 DTSTART;TZID=America/New_York:20261205T110000
 DTEND;TZID=America/New_York:20261205T150000
 SUMMARY:Handmade Holidays

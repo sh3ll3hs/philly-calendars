@@ -17,12 +17,6 @@
   "time": "19:30",
   "url": "https://www.keswicktheatre.com/events/detail/1607349"
  },
- "509995": {
-  "checked": "2026-11-08",
-  "source": "venue-site:ardmoremusichall.com",
-  "time": "20:00",
-  "url": "https://www.tixr.com/groups/ardmoremusichall/events/daniel-donato-s-cosmic-country-197478"
- },
  "509997": {
   "checked": "2026-11-08",
   "source": "venue-site:r5productions.com",
@@ -426,13 +420,13 @@
   "url": "https://thecolonialtheatre.com/events/live-music/anthony-green-east-coast-winters-26/?doing_wp_cron=1792523337.1411190032958984375000"
  },
  "514027": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "source": "http:200",
   "time": null,
   "url": "http://www.dawsonstreetpub.com"
  },
  "514029": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "source": "http:200",
   "time": null,
   "url": "http://www.dawsonstreetpub.com"
@@ -546,7 +540,7 @@
   "url": "https://www.st94.com/events/bruce-in-the-usa-the-worlds-1-tribute-to-bruce-springsteen-the-e-street-band-9/"
  },
  "514569": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "source": "no-time-found",
   "time": null,
   "url": "https://www.ensembleartsphilly.org/tickets-and-events/philadelphia-orchestra/2026-27-season/yo-yo-ma-and-emanuel-ax"
@@ -593,12 +587,6 @@
   "time": "20:00",
   "url": "https://newhopewinery.com/event/dar-williams/"
  },
- "514838": {
-  "checked": "2026-11-08",
-  "source": "jsonld",
-  "time": "15:00",
-  "url": "https://scottishriteauditorium.com/event/will-downing/"
- },
  "514874": {
   "checked": "2026-11-08",
   "source": "show",
@@ -641,23 +629,11 @@
   "time": "20:00",
   "url": "https://dice.fm/event/v3xr37-marta-snchez-17th-dec-solar-myth-philadelphia-tickets?pid=efdf5368&amp;_branch_match_id=1427047065559758097&amp;utm_medium=partners_api&amp;_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Q8zMDFJTjMxNjAwsbAvyEyxTU1LSTM1NrNQqytKTUstKsrMS49PKsovL04tsg1OTEssygQAzw0IbUgAAAA%3D"
  },
- "515483": {
-  "checked": "2026-11-08",
-  "source": "show",
-  "time": "19:00",
-  "url": "https://www.southjazzkitchen.com/event/tammy-mccann-merry-christmas-baby-december-4-5-6-showtimes-vary-by-day/"
- },
  "515485": {
   "checked": "2026-11-08",
   "source": "show",
   "time": "19:00",
   "url": "https://www.southjazzkitchen.com/event/tammy-mccann-merry-christmas-baby-december-4-5-6-showtimes-vary-by-day/"
- },
- "515510": {
-  "checked": "2026-11-08",
-  "source": "venue-site:thefillmorephilly.com",
-  "time": "20:00",
-  "url": "https://www.ticketmaster.com/syd-beard-tour-philadelphia-pennsylvania-12-05-2026/event/0200652BEEEE44E6?_gl=1*18y9vaq*_ga*Mjk2MzgzMTU2LjE3ODUzNzkxMDI.*_ga_C1T806G4DF*czE3OTM0NzQ4MDMkbzckZzAkdDE3OTM0NzQ4MDMkajYwJGwwJGgw"
  },
  "515512": {
   "checked": "2026-11-08",
@@ -671,41 +647,23 @@
   "time": "19:00",
   "url": "https://www.ticketmaster.com/reconnect-2026-the-starting-line-with-philadelphia-pennsylvania-12-19-2026/event/02006538D1AD613C?_gl=1*1g07unj*_ga*Mjk2MzgzMTU2LjE3ODUzNzkxMDI.*_ga_C1T806G4DF*czE3OTM0NzQ4MDMkbzckZzAkdDE3OTM0NzQ4MDMkajYwJGwwJGgw"
  },
- "515552": {
-  "checked": "2026-11-08",
-  "source": "venue-site:thefillmorephilly.com",
-  "time": "20:00",
-  "url": "https://www.ticketmaster.com/jalen-ngonda-doctrine-of-love-tour-philadelphia-pennsylvania-12-05-2026/event/020064C20B963620?_gl=1*114x870*_ga*Mjk2MzgzMTU2LjE3ODUzNzkxMDI.*_ga_C1T806G4DF*czE3OTM0NzQ4MDMkbzckZzEkdDE3OTM0NzYzMDUkajYwJGwwJGgw"
- },
  "515562": {
   "checked": "2026-11-08",
   "source": "venue-site:themetphilly.com",
   "time": "20:00",
   "url": "https://www.ticketmaster.com/dalvin-la-melodia-philadelphia-pennsylvania-12-10-2026/event/02006548E78F2B12?_gl=1*xtmvmd*_ga*MzQwNDg2Mjg0LjE3ODU0Mjg1NTc.*_ga_C1T806G4DF*czE3OTA1NDgxNjckbzMkZzEkdDE3OTA1NDgxOTQkajMzJGwwJGgw"
  },
- "515623": {
-  "checked": "2026-11-29",
-  "source": "no-time-found",
-  "time": null,
-  "url": "https://www.timerestaurant.net/copy-of-music-events"
- },
  "515625": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "source": "no-time-found",
   "time": null,
   "url": "https://www.timerestaurant.net/copy-of-music-events"
  },
  "515627": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "source": "no-time-found",
   "time": null,
   "url": "https://www.timerestaurant.net/copy-of-music-events"
- },
- "515777": {
-  "checked": "2026-11-08",
-  "source": "venue-site:tlaphilly.com",
-  "time": "20:00",
-  "url": "https://www.ticketmaster.com/grayscale-philadelphia-pennsylvania-12-05-2026/event/0200652BC455697B?_gl=1*1hfmfbo*_ga*MTkyNjcyMDMxNi4xNzgyMjQxMjU3*_ga_C1T806G4DF*czE3OTA2OTg2MDckbzUkZzAkdDE3OTA2OTg2MTgkajQ5JGwwJGgw"
  },
  "515859": {
   "checked": "2026-11-08",
@@ -786,13 +744,13 @@
   "url": "https://amtshows.com/show/donny-osmond-2027/"
  },
  "515887": {
-  "checked": "2026-11-29",
-  "source": "no-time-found",
-  "time": null,
+  "checked": "2026-12-06",
+  "source": "evening-time-near-date",
+  "time": "19:00",
   "url": "https://folkclub.org/"
  },
  "515890": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "source": "no-time-found",
   "time": null,
   "url": "https://folkclub.org/"
@@ -892,18 +850,6 @@
   "source": "blocked-site",
   "time": null,
   "url": "https://www.tixr.com/groups/themillrockdale/events/obsolescence-choke-out-lost-continent-make-it-count-dishpit-noom-202159"
- },
- "516481": {
-  "checked": "2026-11-08",
-  "source": "venue-site:118northwayne.com",
-  "time": "15:00",
-  "url": "https://www.tixr.com/groups/118north/events/s-carey-solo-with-strings-200055"
- },
- "516483": {
-  "checked": "2026-11-08",
-  "source": "venue-site:118northwayne.com",
-  "time": "20:00",
-  "url": "https://www.tixr.com/groups/118north/events/kid-davis-the-bullets-pawnshop-roses-205358"
  },
  "516485": {
   "checked": "2026-11-08",
@@ -1056,7 +1002,7 @@
   "url": "https://dice.fm/partner/tickets/event/v3536l-hot-freaks-5th-feb-ukie-club-philadelphia-tickets?dice_id=10595515&amp;dice_channel=web&amp;dice_tags=organic&amp;dice_campaign=DICE&amp;dice_feature=mio_marketing&amp;_branch_match_id=1427047065559758097&amp;utm_source=web&amp;utm_campaign=DICE&amp;utm_medium=mio_marketing&amp;_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1S8ysDBNNDM2sUxNNbevK0pNSy0qysxLj08qyi8vTi2yDU5MSyzKBAASXopHOwAAAA%3D%3D&amp;lng=en-US"
  },
  "516555": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "source": "no-time-found",
   "time": null,
   "url": "https://www.ensembleartsphilly.org/tickets-and-events/resident-companies/philadelphia-chamber-music-society/brooklyn-rider"
@@ -1276,12 +1222,6 @@
   "source": "venue-site:brooklynbowl.com",
   "time": "20:00",
   "url": "https://www.ticketmaster.com/penelope-road-philadelphia-pennsylvania-02-09-2027/event/0200655912285853?_gl=1*10loafv*_ga*MTg1NDMyMTQzNC4xNzg0MDQwMTUx*_ga_C1T806G4DF*czE3OTM0ODAzODQkbzEkZzAkdDE3OTM0ODA3MTYkajE2JGwwJGgw"
- },
- "516863": {
-  "checked": "2026-11-10",
-  "source": "jsonld",
-  "time": "19:30",
-  "url": "https://www.chrisjazzcafe.com/events/141913"
  },
  "516865": {
   "checked": "2026-11-10",
@@ -1722,7 +1662,7 @@
   "url": "https://thecolonialtheatre.com/events/live-music/emmaline-be-my-valentine-tour/"
  },
  "517739": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "source": "http:200",
   "time": null,
   "url": "http://www.dawsonstreetpub.com"
@@ -1734,19 +1674,19 @@
   "url": "http://www.dawsonstreetpub.com"
  },
  "517746": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "source": "http:200",
   "time": null,
   "url": "http://www.dawsonstreetpub.com"
  },
  "517748": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "source": "http:200",
   "time": null,
   "url": "http://www.dawsonstreetpub.com"
  },
  "517750": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "source": "http:200",
   "time": null,
   "url": "http://www.dawsonstreetpub.com"
@@ -1774,12 +1714,6 @@
   "source": "blocked-site",
   "time": null,
   "url": "https://www.ticketmaster.com/event/02006569CD80B556"
- },
- "517787": {
-  "checked": "2026-11-16",
-  "source": "jsonld",
-  "time": "19:30",
-  "url": "https://events.ticketleap.com/tickets/kellycenter/12052026"
  },
  "517789": {
   "checked": "2026-11-16",
@@ -1835,12 +1769,6 @@
   "time": "20:00",
   "url": "https://www.st94.com/events/matt-nathanson-to-the-point-solo-tour-2027-3/"
  },
- "517838": {
-  "checked": "2026-11-16",
-  "source": "jsonld",
-  "time": "15:00",
-  "url": "https://www.eventbrite.com/e/live-at-cako-w-john-davis-peter-peter-hughes-william-h-travis-and-more-tickets-2002912367809?utm_source=ig&amp;utm_medium=social&amp;utm_content=link_in_bio&amp;fbclid=PAZnRzaAVhgzFleHRuA2FlbQIxMQBwZG9mAmZkaWQWUSA0WyOyKjOcSUveRaK47xvE6EJ1CnNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp7IDE1WARTKfT6gRN4BY2s1oehvv8k1PN4YTJlESCO3JQ9joXtwyxfeUBVjm_aem_B4BBPSqOFLvfCGdbzh06BA"
- },
  "517841": {
   "checked": "2026-11-16",
   "source": "show",
@@ -1877,12 +1805,6 @@
   "time": "20:00",
   "url": "https://www.thenewtowntheatre.com/events/2027/steve-forbert"
  },
- "517954": {
-  "checked": "2026-11-18",
-  "source": "venue-site:118northwayne.com",
-  "time": "20:00",
-  "url": "https://www.tixr.com/groups/118north/events/kid-davis-the-bullets-pawnshop-roses-205358"
- },
  "517956": {
   "checked": "2026-11-18",
   "source": "venue-site:johnnybrendas.com",
@@ -1918,12 +1840,6 @@
   "source": "venue-site:118northwayne.com",
   "time": "15:00",
   "url": "https://www.tixr.com/groups/118north/events/bill-payne-of-little-feat-a-performance-discussion-signing-for-his-memoir-carnival-ghosts-214560"
- },
- "518153": {
-  "checked": "2026-12-02",
-  "source": "http:530",
-  "time": null,
-  "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fdevon-gabriella-nikki-lopez-philly-tickets%2F14404594&amp;utm_medium=affiliate&amp;utm_source=jambase"
  },
  "518154": {
   "checked": "2026-12-02",
@@ -1979,23 +1895,11 @@
   "time": null,
   "url": "https://ticketmaster.evyy.net/c/252938/264167/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fbabes-in-canyon-smokey-brights-nikki-lopez-philly-tickets%2F14416604&amp;utm_medium=affiliate"
  },
- "518193": {
-  "checked": "2026-12-02",
-  "source": "http:202",
-  "time": null,
-  "url": "https://etix.prf.hn/click/camref:1101lGKCg/destination:https://www.etix.com/ticket/p/52725376/jessica-lynns-a-very-merry-classic-christmas-stroudsburg-sherman-theater?utm_source=jambase"
- },
  "518196": {
   "checked": "2026-12-02",
   "source": "http:202",
   "time": null,
   "url": "https://etix.prf.hn/click/camref:1101lGKCg/destination:https://www.etix.com/ticket/p/89835706/greensky-bluegrass-stroudsburg-sherman-theater?utm_source=jambase"
- },
- "518204": {
-  "checked": "2026-12-02",
-  "source": "no-time-found",
-  "time": null,
-  "url": "https://skypac.org/?utm_source=jambase"
  },
  "518205": {
   "checked": "2026-12-02",
@@ -2105,12 +2009,6 @@
   "time": "20:00",
   "url": "https://www.axs.com/events/1645221/bunt-tickets?cid=usaffjambase"
  },
- "518229": {
-  "checked": "2026-12-02",
-  "source": "no-time-found",
-  "time": null,
-  "url": "https://theticketing.co/e/firesidegrassplayers?utm_medium=referral&amp;utm_campaign=jambase_integration&amp;utm_source=jambase"
- },
  "518230": {
   "checked": "2026-12-02",
   "source": "no-time-found",
@@ -2189,18 +2087,6 @@
   "time": "14:00",
   "url": "https://amtshows.com/?utm_source=jambase"
  },
- "518245": {
-  "checked": "2026-11-18",
-  "source": "jsonld",
-  "time": "20:00",
-  "url": "https://r5productions.com/event/lily-seabird/soloveev/philadelphia-pennsylvania/"
- },
- "518248": {
-  "checked": "2026-11-18",
-  "source": "jsonld",
-  "time": "20:00",
-  "url": "https://r5productions.com/event/porcelain/philamoca/philadelphia-pennsylvania/"
- },
  "518251": {
   "checked": "2026-11-18",
   "source": "jsonld",
@@ -2224,12 +2110,6 @@
   "source": "show",
   "time": "13:00",
   "url": "https://r5productions.com/event/first-day-back-2/the-rotunda/"
- },
- "518270": {
-  "checked": "2026-11-18",
-  "source": "venue-site:aeg:Union Transfer",
-  "time": "20:00",
-  "url": "https://www.axs.com/events/1558295/venna-21-event-tickets?skin=uniontransfer&amp;_gl=1*jm92j1*_gcl_au*MjE0NTc4MDg4NC4xNzkyNTMzNDkz"
  },
  "518275": {
   "checked": "2026-11-18",
@@ -2728,12 +2608,6 @@
   "source": "no-time-found",
   "time": null,
   "url": "https://www.thegrandwilmington.org/productions/9595-ani-difranco/"
- },
- "518483": {
-  "checked": "2026-11-19",
-  "source": "jsonld",
-  "time": "20:30",
-  "url": "https://johnnybrendas.com/event/edo/johnny-brendas/philadelphia-pennsylvania/"
  },
  "518485": {
   "checked": "2026-11-19",
@@ -3749,12 +3623,6 @@
   "time": "20:00",
   "url": "https://www.axs.com/events/1655897/shygirl-tickets?cid=usaffjambase"
  },
- "518732": {
-  "checked": "2026-11-19",
-  "source": "venue-site:milkboyphilly.com",
-  "time": "19:30",
-  "url": "https://www.tixr.com/groups/milkboy/events/dead-wrong-2nd-annual-holiday-show-211019?utm_campaign=jambase&amp;utm_source=jambase"
- },
  "518733": {
   "checked": "2026-11-19",
   "source": "venue-site:milkboyphilly.com",
@@ -4006,12 +3874,6 @@
   "source": "http:403",
   "time": null,
   "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fleonid-friends-hershey-pennsylvania-05-17-2027%2Fevent%2F02006503DE09FA10&amp;utm_medium=affiliate&amp;utm_source=jambase"
- },
- "518779": {
-  "checked": "2026-11-19",
-  "source": "jsonld",
-  "time": "20:00",
-  "url": "https://www.eventbrite.com/e/2002563442163?aff=ebdijbjambase&amp;utm_source=jambase"
  },
  "518780": {
   "checked": "2026-11-19",
@@ -4282,12 +4144,6 @@
   "source": "http:403",
   "time": null,
   "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fyuri-lucero-entre-amigas-tour-newark-new-jersey-05-09-2027%2Fevent%2F0200650EB920AAA7&amp;utm_medium=affiliate&amp;utm_source=jambase"
- },
- "518837": {
-  "checked": "2026-11-19",
-  "source": "blocked-site",
-  "time": null,
-  "url": "https://www.axs.com/events/1511125/streetlight-manifesto-tickets?cid=usaffjambase&amp;utm_source=jambase"
  },
  "518838": {
   "checked": "2026-11-19",
@@ -4582,12 +4438,6 @@
   "source": "http:403",
   "time": null,
   "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fmatthew-west-jesus-is-king-tour-reading-pennsylvania-04-30-2027%2Fevent%2F02006539C75C1628&amp;utm_medium=affiliate&amp;utm_source=jambase"
- },
- "518905": {
-  "checked": "2026-12-03",
-  "source": "http:403",
-  "time": null,
-  "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fthe-amish-outlaws-lititz-pennsylvania-12-05-2026%2Fevent%2F020064D6161668F4%3Futm_content%3Dhotevent&amp;utm_medium=affiliate&amp;utm_source=jambase"
  },
  "518906": {
   "checked": "2026-12-03",
@@ -5261,12 +5111,6 @@
   "time": "19:30",
   "url": "https://link.dice.fm/x36d588ae43a?utm_source=jambase"
  },
- "519051": {
-  "checked": "2026-11-19",
-  "source": "jsonld",
-  "time": "19:00",
-  "url": "https://link.dice.fm/S4a773b6d347?utm_source=jambase"
- },
  "519052": {
   "checked": "2026-11-19",
   "source": "jsonld",
@@ -5537,12 +5381,6 @@
   "time": "20:00",
   "url": "https://johnnybrendas.com/event/moonroof-3/johnny-brendas/philadelphia-pennsylvania/"
  },
- "519324": {
-  "checked": "2026-11-21",
-  "source": "jsonld",
-  "time": "20:00",
-  "url": "https://kennettflash.org/event/goodnight-moonshine-featuring-molly-of-red-molly-2/kennett-flash/kennett-square-pennsylvania/"
- },
  "519327": {
   "checked": "2026-11-21",
   "source": "jsonld",
@@ -5566,12 +5404,6 @@
   "source": "evening-time-on-event-page",
   "time": "19:00",
   "url": "https://www.ensembleartsphilly.org/tickets-and-events/philadelphia-orchestra/2026-27-season/samara-joy-with-the-philadelphia-orchestra"
- },
- "519378": {
-  "checked": "2026-11-21",
-  "source": "jsonld",
-  "time": "19:00",
-  "url": "https://kungfunecktie.com/event/the-donuts-jojo-and-the-grease-speeding-arrow/kung-fu-necktie/philadelphia-pennsylvania/"
  },
  "519380": {
   "checked": "2026-11-21",
@@ -5633,12 +5465,6 @@
   "time": "20:00",
   "url": "https://newhopewinery.com/event/mary-fahl-former-lead-singer-of-october-project/"
  },
- "519460": {
-  "checked": "2026-11-30",
-  "source": "http:530",
-  "time": null,
-  "url": "https://www.ticketweb.com/event/static-brian-capital-punishment-sappers-nikki-lopez-philly-tickets/14433994"
- },
  "519462": {
   "checked": "2026-11-30",
   "source": "http:530",
@@ -5686,18 +5512,6 @@
   "source": "http:530",
   "time": null,
   "url": "https://www.ticketweb.com/event/never-easy-wayside-postdrome-nikki-lopez-philly-tickets/14319944"
- },
- "519484": {
-  "checked": "2026-11-30",
-  "source": "no-time-found",
-  "time": null,
-  "url": "https://www.tickettailor.com/events/annacrusisfeministchoir"
- },
- "519707": {
-  "checked": "2026-11-24",
-  "source": "jsonld",
-  "time": "19:00",
-  "url": "https://dice.fm/event/99eo86-soft-idiot-lunar-pools-felt-rite-and-rescue-pets-5th-dec-ortliebs-philadelphia-tickets?lng=en-US"
  },
  "519710": {
   "checked": "2026-11-24",
@@ -5819,12 +5633,6 @@
   "time": "15:00",
   "url": "https://scottishriteauditorium.com/event/william-shatner-and-the-uckers/"
  },
- "520058": {
-  "checked": "2026-11-29",
-  "source": "show",
-  "time": "19:30",
-  "url": "https://silkcityphilly.com/events/vale-2/"
- },
  "520060": {
   "checked": "2026-11-29",
   "source": "show",
@@ -5880,37 +5688,37 @@
   "url": "https://www.southjazzkitchen.com/event/jazmin-ghent-presented-by-unscripted-jazz-december-10-630pm-900pm/"
  },
  "520078": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "source": "no-time-found",
   "time": null,
   "url": "https://www.southjazzkitchen.com/event/sounds-of-april-randall-the-feeling-of-the-holidays-december-11-12-13-showtimes-vary-by-day/"
  },
  "520080": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "source": "no-time-found",
   "time": null,
   "url": "https://www.southjazzkitchen.com/event/sounds-of-april-randall-the-feeling-of-the-holidays-december-11-12-13-showtimes-vary-by-day/"
  },
  "520082": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "source": "no-time-found",
   "time": null,
   "url": "https://www.southjazzkitchen.com/event/sounds-of-april-randall-the-feeling-of-the-holidays-december-11-12-13-showtimes-vary-by-day/"
  },
  "520084": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "source": "no-time-found",
   "time": null,
   "url": "https://www.southjazzkitchen.com/event/carol-riddick-a-holiday-to-remember-dec-18-20-showtimes-vary-by-day/"
  },
  "520086": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "source": "no-time-found",
   "time": null,
   "url": "https://www.southjazzkitchen.com/event/carol-riddick-a-holiday-to-remember-dec-18-20-showtimes-vary-by-day/"
  },
  "520088": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "source": "no-time-found",
   "time": null,
   "url": "https://www.southjazzkitchen.com/event/carol-riddick-a-holiday-to-remember-dec-18-20-showtimes-vary-by-day/"
@@ -5922,13 +5730,13 @@
   "url": "https://www.southjazzkitchen.com/event/maya-belardo-v-shayne-frederick-home-for-the-holidays-dec-24-630pm-900pm/"
  },
  "520092": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "source": "no-time-found",
   "time": null,
   "url": "https://www.southjazzkitchen.com/event/nasir-dickerson-presents-a-kwanzaa-celebration-experience-bridging-the-black-diaspora-discipline-and-jazz-expression-dec-26-27-showtimes-vary-by-day/"
  },
  "520094": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "source": "no-time-found",
   "time": null,
   "url": "https://www.southjazzkitchen.com/event/nasir-dickerson-presents-a-kwanzaa-celebration-experience-bridging-the-black-diaspora-discipline-and-jazz-expression-dec-26-27-showtimes-vary-by-day/"
@@ -5944,12 +5752,6 @@
   "source": "show",
   "time": "19:00",
   "url": "https://highmarkmann.org/events/2027-06-04/two-friends"
- },
- "520188": {
-  "checked": "2026-11-30",
-  "source": "doors+1h",
-  "time": "20:00",
-  "url": "https://thequeenwilmington.com/events/sonic-command/"
  },
  "520190": {
   "checked": "2026-11-30",
