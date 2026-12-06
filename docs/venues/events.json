@@ -60,7 +60,7 @@
   "price": null,
   "source": "html",
   "needs_manual": false,
-  "room": "The Main Hall"
+  "room": "The Crown"
  },
  {
   "venue": "SOUTH Jazz Club",
@@ -4418,20 +4418,5 @@
   "source": "html",
   "needs_manual": false,
   "room": "TD Pavilion"
- },
- {
-  "venue": "The Queen",
-  "title": "Sonic Command",
-  "subtitle": "with Clamfight, Ringrust & Ritualized",
-  "date": "2027-12-05",
-  "show_time": "20:00",
-  "doors_time": "19:00",
-  "set_times": [],
-  "url": "https://thequeenwilmington.com/events/sonic-command/",
-  "ticket_url": "https://www.ticketmaster.com/sonic-command-wilmington-delaware-12-05-2026/event/02006565AC29775C",
-  "price": null,
-  "source": "html",
-  "needs_manual": false,
-  "room": "The Crown"
  }
 ]

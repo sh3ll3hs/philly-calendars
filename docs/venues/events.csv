@@ -2,7 +2,7 @@ venue,title,subtitle,date,show_time,doors_time,set_times,url,ticket_url,price,so
 SOUTH Jazz Club,Tammy McCann: Merry Christmas Baby,,2026-12-04,19:00,,19:00 21:30,https://www.southjazzkitchen.com/event/tammy-mccann-merry-christmas-baby-december-4-5-6-showtimes-vary-by-day/,,,html-detail,False,
 Dawson Street Pub,Speedball and the Nightclerks,,2026-12-05,,,,http://beta.dawsonstreetpub.com/index.php,,,html,True,
 SOUTH Jazz Club,Tammy McCann: Merry Christmas Baby,,2026-12-05,19:00,,19:00 21:30,https://www.southjazzkitchen.com/event/tammy-mccann-merry-christmas-baby-december-4-5-6-showtimes-vary-by-day/,,,html-detail,False,
-The Queen,The Rock and Roll Playhouse,,2026-12-06,12:00,11:00,,https://thequeenwilmington.com/events/the-rock-and-roll-playhouse/,https://www.ticketmaster.com/the-rock-and-roll-playhouse-wilmington-delaware-12-06-2026/event/02006541D662F32E,,html,False,The Main Hall
+The Queen,The Rock and Roll Playhouse,,2026-12-06,12:00,11:00,,https://thequeenwilmington.com/events/the-rock-and-roll-playhouse/,https://www.ticketmaster.com/the-rock-and-roll-playhouse-wilmington-delaware-12-06-2026/event/02006541D662F32E,,html,False,The Crown
 SOUTH Jazz Club,Tammy McCann: Merry Christmas Baby,,2026-12-06,18:00,,18:00 20:30,https://www.southjazzkitchen.com/event/tammy-mccann-merry-christmas-baby-december-4-5-6-showtimes-vary-by-day/,,,html-detail,False,
 Parx Casino,Jennie & Steve's Dueling Pianos,Holiday Edition!,2026-12-06,18:30,,,https://www.parxcasino.com/bensalem/calendar,,,json,False,Beer Garden
 Sellersville Theater,The Empty Pockets Holiday Tour,,2026-12-06,20:00,19:30,,https://www.st94.com/events/the-empty-pockets-holiday-tour/,https://www.etix.com/ticket/p/51337591/the-empty-pockets-holiday-tour-sellersville-sellersville-theater-1894,$25 to $46.5,html,False,Sellersville Theater 1894
@@ -295,4 +295,3 @@ Highmark Mann,Two Friends,,2027-06-04,19:00,18:00,,https://highmarkmann.org/even
 Highmark Mann,Matchbox Twenty,,2027-07-17,19:30,18:00,,https://highmarkmann.org/events/2027-07-17/matchbox-twenty,https://www.ticketmaster.com/event/02006541CDABDF32,,html,False,TD Pavilion
 Highmark Mann,Leon Bridges,,2027-07-28,19:30,18:00,,https://highmarkmann.org/events/2027-07-28/leon-bridges,https://www.ticketmaster.com/event/0200653EAA31A9CF,,html,False,TD Pavilion
 Highmark Mann,All Time Low,,2027-08-13,18:30,17:30,,https://highmarkmann.org/events/2027-08-13/all-time-low,https://www.ticketmaster.com/event/0200657DD50279CD,,html,False,TD Pavilion
-The Queen,Sonic Command,"with Clamfight, Ringrust & Ritualized",2027-12-05,20:00,19:00,,https://thequeenwilmington.com/events/sonic-command/,https://www.ticketmaster.com/sonic-command-wilmington-delaware-12-05-2026/event/02006565AC29775C,,html,False,The Crown
