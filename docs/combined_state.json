@@ -144,6 +144,14 @@
 "events": [],
 "fetched": "2026-11-23"
 },
+"https://statesidelive.com/Events-and-Entertainment/Events/Santas-Social-Holiday-Market-12-15": {
+"events": [],
+"fetched": "2026-12-06"
+},
+"https://statesidelive.com/Events-and-Entertainment/Events/Santas-Social-Holiday-Market-12-20": {
+"events": [],
+"fetched": "2026-12-06"
+},
 "https://statesidelive.com/Events-and-Entertainment/Events/Santas-Social-Holiday-Market-12-27": {
 "events": [],
 "fetched": "2026-11-23"
@@ -4533,7 +4541,7 @@
 "fetched": "2026-12-04"
 }
 },
-"last_run": "2026-12-06T07:58:14.596079+00:00",
+"last_run": "2026-12-06T19:12:13.060360+00:00",
 "sources": {
 "2ndstfestival": {
 "checked": "2026-12-06",
@@ -4563,7 +4571,7 @@
 "atmyhou.se": {
 "checked": "2026-12-06",
 "error": "",
-"events": 15
+"events": 14
 },
 "atticbrewing": {
 "checked": "2026-12-06",
@@ -4923,7 +4931,7 @@
 "icaphila": {
 "checked": "2026-12-06",
 "error": "",
-"events": 2
+"events": 1
 },
 "inliquidart": {
 "checked": "2026-12-06",
@@ -5038,7 +5046,7 @@
 "mtairycdc": {
 "checked": "2026-12-06",
 "error": "",
-"events": 9
+"events": 10
 },
 "muralarts": {
 "checked": "2026-12-06",
@@ -5103,7 +5111,7 @@
 "pennmuseum": {
 "checked": "2026-12-06",
 "error": "",
-"events": 12
+"events": 13
 },
 "philaathenaeum": {
 "checked": "2026-12-06",
@@ -5283,7 +5291,7 @@
 "therotunda": {
 "checked": "2026-12-06",
 "error": "",
-"events": 17
+"events": 20
 },
 "timerestaurant": {
 "checked": "2026-12-06",
@@ -5328,7 +5336,7 @@
 "westphillytoollibrary": {
 "checked": "2026-12-06",
 "error": "",
-"events": 34
+"events": 32
 },
 "woodenshoebooks": {
 "checked": "2026-12-06",
