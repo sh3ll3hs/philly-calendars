@@ -89,6 +89,20 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "Dawson Street Pub",
+  "title": "Jame Kelly Quintet No Cover!",
+  "subtitle": null,
+  "date": "2026-12-10",
+  "show_time": null,
+  "doors_time": null,
+  "set_times": [],
+  "url": "http://beta.dawsonstreetpub.com/index.php",
+  "ticket_url": null,
+  "price": null,
+  "source": "html",
+  "needs_manual": true
+ },
+ {
   "venue": "Parx Casino",
   "title": "The Quixote Project Duo",
   "subtitle": null,
