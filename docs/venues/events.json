@@ -297,21 +297,6 @@
  },
  {
   "venue": "The Queen",
-  "title": "Zoso The Ultimate Led Zeppelin Experience",
-  "subtitle": null,
-  "date": "2026-12-12",
-  "show_time": "20:00",
-  "doors_time": "19:00",
-  "set_times": [],
-  "url": "https://thequeenwilmington.com/events/zoso-the-ultimate-led-zeppelin-experience/",
-  "ticket_url": "https://www.ticketmaster.com/zoso-the-ultimate-led-zeppelin-experience-wilmington-delaware-12-12-2026/event/0200651BB2BA1292",
-  "price": null,
-  "source": "html",
-  "needs_manual": false,
-  "room": "The Main Hall"
- },
- {
-  "venue": "The Queen",
   "title": "Runnin’ Late Holiday Show",
   "subtitle": null,
   "date": "2026-12-12",
@@ -324,6 +309,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "The Crown"
+ },
+ {
+  "venue": "The Queen",
+  "title": "Zoso The Ultimate Led Zeppelin Experience",
+  "subtitle": null,
+  "date": "2026-12-12",
+  "show_time": "20:00",
+  "doors_time": "19:00",
+  "set_times": [],
+  "url": "https://thequeenwilmington.com/events/zoso-the-ultimate-led-zeppelin-experience/",
+  "ticket_url": "https://www.ticketmaster.com/zoso-the-ultimate-led-zeppelin-experience-wilmington-delaware-12-12-2026/event/0200651BB2BA1292",
+  "price": null,
+  "source": "html",
+  "needs_manual": false,
+  "room": "The Main Hall"
  },
  {
   "venue": "Parx Casino",
@@ -549,21 +549,6 @@
  },
  {
   "venue": "Parx Casino",
-  "title": "Get The Led Out",
-  "subtitle": null,
-  "date": "2026-12-17",
-  "show_time": "20:00",
-  "doors_time": null,
-  "set_times": [],
-  "url": "https://www.parxcasino.com/bensalem/calendar",
-  "ticket_url": null,
-  "price": null,
-  "source": "json",
-  "needs_manual": false,
-  "room": "Xcite Center"
- },
- {
-  "venue": "Parx Casino",
   "title": "Joe Conklin Holiday Special",
   "subtitle": "with The City Rhythm Orchestra",
   "date": "2026-12-17",
@@ -576,6 +561,21 @@
   "source": "json",
   "needs_manual": false,
   "room": "360"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Get The Led Out",
+  "subtitle": null,
+  "date": "2026-12-17",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
  },
  {
   "venue": "Sellersville Theater",
@@ -682,21 +682,6 @@
  },
  {
   "venue": "The Queen",
-  "title": "Echoes – The American Pink Floyd",
-  "subtitle": null,
-  "date": "2026-12-18",
-  "show_time": "20:00",
-  "doors_time": "19:00",
-  "set_times": [],
-  "url": "https://thequeenwilmington.com/events/echoes/",
-  "ticket_url": "https://www.ticketmaster.com/echoes-the-american-pink-floyd-wilmington-delaware-12-18-2026/event/02006522BD186384",
-  "price": null,
-  "source": "html",
-  "needs_manual": false,
-  "room": "The Main Hall"
- },
- {
-  "venue": "The Queen",
   "title": "Better Off Dead",
   "subtitle": null,
   "date": "2026-12-18",
@@ -709,6 +694,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "The Crown"
+ },
+ {
+  "venue": "The Queen",
+  "title": "Echoes – The American Pink Floyd",
+  "subtitle": null,
+  "date": "2026-12-18",
+  "show_time": "20:00",
+  "doors_time": "19:00",
+  "set_times": [],
+  "url": "https://thequeenwilmington.com/events/echoes/",
+  "ticket_url": "https://www.ticketmaster.com/echoes-the-american-pink-floyd-wilmington-delaware-12-18-2026/event/02006522BD186384",
+  "price": null,
+  "source": "html",
+  "needs_manual": false,
+  "room": "The Main Hall"
  },
  {
   "venue": "Sellersville Theater",
@@ -3635,21 +3635,6 @@
  },
  {
   "venue": "The Queen",
-  "title": "Alaska Thunderf*ck: The Revolution Tour",
-  "subtitle": null,
-  "date": "2027-03-13",
-  "show_time": "20:00",
-  "doors_time": "19:00",
-  "set_times": [],
-  "url": "https://thequeenwilmington.com/events/alaska-thunderfck-the-revolution-tour/",
-  "ticket_url": "https://www.ticketmaster.com/alaska-thunderfck-the-revolution-tour-wilmington-delaware-03-13-2027/event/02006528FA3B49F7",
-  "price": null,
-  "source": "html",
-  "needs_manual": false,
-  "room": "The Main Hall"
- },
- {
-  "venue": "The Queen",
   "title": "Damn The Torpedoes: Tom Petty Concert Experience",
   "subtitle": null,
   "date": "2027-03-13",
@@ -3662,6 +3647,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "The Crown"
+ },
+ {
+  "venue": "The Queen",
+  "title": "Alaska Thunderf*ck: The Revolution Tour",
+  "subtitle": null,
+  "date": "2027-03-13",
+  "show_time": "20:00",
+  "doors_time": "19:00",
+  "set_times": [],
+  "url": "https://thequeenwilmington.com/events/alaska-thunderfck-the-revolution-tour/",
+  "ticket_url": "https://www.ticketmaster.com/alaska-thunderfck-the-revolution-tour-wilmington-delaware-03-13-2027/event/02006528FA3B49F7",
+  "price": null,
+  "source": "html",
+  "needs_manual": false,
+  "room": "The Main Hall"
  },
  {
   "venue": "Sellersville Theater",
