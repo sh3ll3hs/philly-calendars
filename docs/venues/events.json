@@ -1,20 +1,5 @@
 [
  {
-  "venue": "Sellersville Theater",
-  "title": "Phil Vassar \"25 Years of Paradise\" (5 PM)",
-  "subtitle": null,
-  "date": "2026-12-07",
-  "show_time": "17:00",
-  "doors_time": "16:30",
-  "set_times": [],
-  "url": "https://www.st94.com/events/phil-vassar-25-years-of-paradise-5-pm/",
-  "ticket_url": "https://www.etix.com/ticket/p/82188428/phil-vassar-25-years-of-paradise5-pm-sellersville-sellersville-theater-1894",
-  "price": "$49.5 to $82",
-  "source": "html",
-  "needs_manual": false,
-  "room": "Sellersville Theater 1894"
- },
- {
   "venue": "Dawson Street Pub",
   "title": "Founders Beer & Cheese Pairing",
   "subtitle": null,
@@ -27,21 +12,6 @@
   "price": null,
   "source": "html",
   "needs_manual": false
- },
- {
-  "venue": "Sellersville Theater",
-  "title": "Phil Vassar \"25 Years of Paradise\" (8 PM)",
-  "subtitle": null,
-  "date": "2026-12-07",
-  "show_time": "20:00",
-  "doors_time": "19:30",
-  "set_times": [],
-  "url": "https://www.st94.com/events/phil-vassar-25-years-of-paradise-8-pm/",
-  "ticket_url": "https://www.etix.com/ticket/p/97283542/phil-vassar-25-years-of-paradise8-pm-sellersville-sellersville-theater-1894",
-  "price": "$49.5 to $82",
-  "source": "html",
-  "needs_manual": false,
-  "room": "Sellersville Theater 1894"
  },
  {
   "venue": "Sellersville Theater",
@@ -947,6 +917,21 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "The Queen",
+  "title": "A Very Asbury Park Christmas",
+  "subtitle": null,
+  "date": "2026-12-20",
+  "show_time": "16:00",
+  "doors_time": "15:00",
+  "set_times": [],
+  "url": "https://thequeenwilmington.com/events/a-very-asbury-park-christmas/",
+  "ticket_url": "https://www.ticketmaster.com/a-very-asbury-park-christmas-wilmington-delaware-12-20-2026/event/020065819D605B9F",
+  "price": null,
+  "source": "html",
+  "needs_manual": false,
+  "room": "The Main Hall"
+ },
+ {
   "venue": "Dawson Street Pub",
   "title": "Slowey & The Boats",
   "subtitle": null,
@@ -974,21 +959,6 @@
   "source": "html",
   "needs_manual": false,
   "room": "Sellersville Theater 1894"
- },
- {
-  "venue": "The Queen",
-  "title": "A Very Asbury Park Christmas",
-  "subtitle": null,
-  "date": "2026-12-20",
-  "show_time": "20:00",
-  "doors_time": "19:00",
-  "set_times": [],
-  "url": "https://thequeenwilmington.com/events/a-very-asbury-park-christmas/",
-  "ticket_url": "https://www.ticketmaster.com/a-very-asbury-park-christmas-wilmington-delaware-12-20-2026/event/020065819D605B9F",
-  "price": null,
-  "source": "html",
-  "needs_manual": false,
-  "room": "The Main Hall"
  },
  {
   "venue": "Sellersville Theater",
@@ -2648,13 +2618,13 @@
  },
  {
   "venue": "Sellersville Theater",
-  "title": "Mariposas Galácticas",
+  "title": "Mariposas GalÃ¡cticas",
   "subtitle": null,
   "date": "2027-02-11",
   "show_time": "19:30",
   "doors_time": "19:00",
   "set_times": [],
-  "url": "https://www.st94.com/events/mariposas-galácticas/",
+  "url": "https://www.st94.com/events/mariposas-galÃ¡cticas/",
   "ticket_url": "https://www.etix.com/ticket/p/74007854/mariposas-gal%C3%A1cticas-sellersville-sellersville-theater-1894",
   "price": "$25 to $32",
   "source": "html",
@@ -2663,13 +2633,13 @@
  },
  {
   "venue": "Sellersville Theater",
-  "title": "LIVESTREAM: Mariposas Galácticas",
+  "title": "LIVESTREAM: Mariposas GalÃ¡cticas",
   "subtitle": null,
   "date": "2027-02-11",
   "show_time": "19:35",
   "doors_time": null,
   "set_times": [],
-  "url": "https://www.st94.com/events/livestream-mariposas-galácticas/",
+  "url": "https://www.st94.com/events/livestream-mariposas-galÃ¡cticas/",
   "ticket_url": "https://www.etix.com/ticket/p/32099183/livestreammariposas-gal%C3%A1cticas-sellersville-sellersville-theater-1894",
   "price": "$10 to $13.5",
   "source": "html",
@@ -4026,6 +3996,21 @@
  },
  {
   "venue": "Parx Casino",
+  "title": "Colbie Caillat",
+  "subtitle": "Coco 20th Anniversary Tour",
+  "date": "2027-04-09",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
+ },
+ {
+  "venue": "Parx Casino",
   "title": "Jimmy Jam & Terry Lewis",
   "subtitle": "WDAS presents A Tribute to Gamble & Huff with special guests Morris Day, Ruben Studdard & Shanice Wilson - Benefitting the Universal Charter Schools",
   "date": "2027-04-10",
@@ -4098,6 +4083,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "The Main Hall"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "An Evening with Jewel",
+  "subtitle": "with special guest Atz Lee Kilcher",
+  "date": "2027-04-16",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
  },
  {
   "venue": "Parx Casino",
@@ -4175,6 +4175,21 @@
   "room": "Skyline Stage"
  },
  {
+  "venue": "Parx Casino",
+  "title": "The Wailers",
+  "subtitle": "Exodus 2027 World Tour: Album Of The Century with special guest Easy Star All-Stars",
+  "date": "2027-04-24",
+  "show_time": "19:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
+ },
+ {
   "venue": "The Queen",
   "title": "An Evening with Adam Weiner in The Crown",
   "subtitle": null,
@@ -4250,6 +4265,36 @@
   "room": "TD Pavilion"
  },
  {
+  "venue": "Parx Casino",
+  "title": "Ted Vigil",
+  "subtitle": "A Tribute to John Denver",
+  "date": "2027-06-04",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
+ },
+ {
+  "venue": "Highmark Mann",
+  "title": "Third Eye Blind & 311",
+  "subtitle": "with Saves The Day",
+  "date": "2027-07-09",
+  "show_time": "18:15",
+  "doors_time": "17:00",
+  "set_times": [],
+  "url": "https://highmarkmann.org/events/2027-07-09/third-eye-blind-311",
+  "ticket_url": "https://www.ticketmaster.com/event/020065829C6C75E1",
+  "price": null,
+  "source": "html",
+  "needs_manual": false,
+  "room": "TD Pavilion"
+ },
+ {
   "venue": "Highmark Mann",
   "title": "Matchbox Twenty",
   "subtitle": null,
@@ -4293,5 +4338,35 @@
   "source": "html",
   "needs_manual": false,
   "room": "TD Pavilion"
+ },
+ {
+  "venue": "Sellersville Theater",
+  "title": "Phil Vassar \"25 Years of Paradise\" (5 PM)",
+  "subtitle": null,
+  "date": "2027-12-07",
+  "show_time": "17:00",
+  "doors_time": "16:30",
+  "set_times": [],
+  "url": "https://www.st94.com/events/phil-vassar-25-years-of-paradise-5-pm/",
+  "ticket_url": "https://www.etix.com/ticket/p/82188428/phil-vassar-25-years-of-paradise5-pm-sellersville-sellersville-theater-1894",
+  "price": "$49.5 to $82",
+  "source": "html",
+  "needs_manual": false,
+  "room": "Sellersville Theater 1894"
+ },
+ {
+  "venue": "Sellersville Theater",
+  "title": "Phil Vassar \"25 Years of Paradise\" (8 PM)",
+  "subtitle": null,
+  "date": "2027-12-07",
+  "show_time": "20:00",
+  "doors_time": "19:30",
+  "set_times": [],
+  "url": "https://www.st94.com/events/phil-vassar-25-years-of-paradise-8-pm/",
+  "ticket_url": "https://www.etix.com/ticket/p/97283542/phil-vassar-25-years-of-paradise8-pm-sellersville-sellersville-theater-1894",
+  "price": "$49.5 to $82",
+  "source": "html",
+  "needs_manual": false,
+  "room": "Sellersville Theater 1894"
  }
 ]

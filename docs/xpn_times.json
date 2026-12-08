@@ -851,12 +851,6 @@
   "time": "19:30",
   "url": "https://www.tixr.com/groups/118north/events/fireside-collective-204003"
  },
- "516495": {
-  "checked": "2026-11-08",
-  "source": "venue-site:118northwayne.com",
-  "time": "16:00",
-  "url": "https://www.tixr.com/groups/118north/events/dan-reed-182636"
- },
  "516497": {
   "checked": "2026-11-08",
   "source": "venue-site:118northwayne.com",
@@ -1109,12 +1103,6 @@
   "time": "20:00",
   "url": "https://johnnybrendas.com/event/star-moles/johnny-brendas/philadelphia-pennsylvania/"
  },
- "516804": {
-  "checked": "2026-11-09",
-  "source": "jsonld",
-  "time": "20:00",
-  "url": "https://dice.fm/partner/tickets/event/yoqqlx-wxpn-welcomes-the-smithereens-john-wesley-harding-6th-feb-arden-gild-hall-wilmington-tickets?dice_id=10892457&amp;dice_channel=web&amp;dice_tags=organic&amp;dice_campaign=WXPN&amp;dice_feature=mio_marketing&amp;_branch_match_id=1558223934673348451&amp;utm_source=web&amp;utm_campaign=WXPN&amp;utm_medium=mio_marketing&amp;_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Q%2BPCPALzs0syUgtSk3NK3YsSknNMzIwMrevK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQDZ2%2FVhRwAAAA%3D%3D&amp;lng=en-US"
- },
  "516806": {
   "checked": "2026-11-23",
   "source": "venue-site:thefillmorephilly.com (name match)",
@@ -1318,12 +1306,6 @@
   "source": "jsonld",
   "time": "19:30",
   "url": "https://www.chrisjazzcafe.com/events/146959"
- },
- "516921": {
-  "checked": "2026-11-10",
-  "source": "jsonld",
-  "time": "19:30",
-  "url": "https://tickets.citywinery.com/event/john-doyle-cathie-ryan-and-mick-mcauley-an-irish-701rwu?_gl=1*1i65ggj*_gcl_au*NjkzMTYxMTQwLjE3OTAwNDAxODguLS4tLjE3OTAwNDAxODguMTYzOTQyNTY3Ni4xNzk0Mjg3MTQ2LjE3OTQyODgyNDk.*_ga*MTExNTcwNDMwOS4xNzgxOTIyMTQ4*_ga_4QGPZ6P9NP*czE3OTQyODcxNDUkbzEzJGcxJHQxNzk0Mjg4MjQ5JGo1OSRsMCRoODg1MTgyNTM2"
  },
  "516923": {
   "checked": "2026-11-10",
@@ -4415,12 +4397,6 @@
   "time": "18:00",
   "url": "https://link.dice.fm/t77c61c2abd1?utm_source=jambase"
  },
- "518935": {
-  "checked": "2026-11-19",
-  "source": "venue-site:Sellersville Theater (name match)",
-  "time": "17:00",
-  "url": "https://etix.prf.hn/click/camref:1101lGKCg/destination:https://www.etix.com/ticket/p/82188428/phil-vassar-25-years-of-paradise5-pm-sellersville-sellersville-theater-1894"
- },
  "518936": {
   "checked": "2026-11-19",
   "source": "venue-site:Sellersville Theater (name match)",
@@ -5939,6 +5915,12 @@
   "time": "19:30",
   "url": "https://www.mccarter.org/guster"
  },
+ "520529": {
+  "checked": "2026-12-08",
+  "source": "venue-site:ardmoremusichall.com",
+  "time": "20:00",
+  "url": "https://www.tixr.com/groups/ardmoremusichall/events/the-felice-brothers-215153"
+ },
  "520531": {
   "checked": "2026-12-02",
   "source": "jsonld",
@@ -6118,5 +6100,71 @@
   "source": "no-time-found",
   "time": null,
   "url": "https://pennlivearts.org/event/DanBlacksberg"
+ },
+ "521201": {
+  "checked": "2026-12-08",
+  "source": "no-time-found",
+  "time": null,
+  "url": "https://events.leapevents.com/tickets/NYEonthePier"
+ },
+ "521221": {
+  "checked": "2026-12-08",
+  "source": "jsonld",
+  "time": "20:00",
+  "url": "https://dice.fm/event/nylwl9-rose-city-band-17th-mar-arden-gild-hall-wilmington-tickets?pid=36d2aee9&amp;_branch_match_id=1427047065559758097&amp;utm_medium=partners_api&amp;_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1S9NMUtONU9JMU9MSrMvyEyxNTZLMUpMTbVUqytKTUstKsrMS49PKsovL04tsg1OTEssygQAaVaDmkgAAAA%3D&amp;lng=en-US"
+ },
+ "521224": {
+  "checked": "2026-12-08",
+  "source": "venue-site:ardmoremusichall.com",
+  "time": "20:00",
+  "url": "https://www.tixr.com/groups/ardmoremusichall/events/lettuce-213915"
+ },
+ "521226": {
+  "checked": "2026-12-08",
+  "source": "venue-site:ardmoremusichall.com",
+  "time": "20:00",
+  "url": "https://www.tixr.com/groups/ardmoremusichall/events/lettuce-213915"
+ },
+ "521228": {
+  "checked": "2026-12-08",
+  "source": "venue-site:ardmoremusichall.com",
+  "time": "20:00",
+  "url": "https://www.tixr.com/groups/ardmoremusichall/events/lettuce-213915"
+ },
+ "521230": {
+  "checked": "2026-12-08",
+  "source": "venue-site:ardmoremusichall.com",
+  "time": "20:00",
+  "url": "https://www.tixr.com/groups/ardmoremusichall/events/pma-ft-clay-parnell-brothers-past-steve-molitz-particle-allen-aucoin-formerly-of-the-disco-biscuits-with-special-guest-tim-palmieri-lotus--207345"
+ },
+ "521232": {
+  "checked": "2026-12-08",
+  "source": "venue-site:ardmoremusichall.com",
+  "time": "16:00",
+  "url": "https://www.tixr.com/groups/ardmoremusichall/events/irish-mist-212523"
+ },
+ "521234": {
+  "checked": "2026-12-08",
+  "source": "venue-site:ardmoremusichall.com",
+  "time": "20:00",
+  "url": "https://www.tixr.com/groups/ardmoremusichall/events/north-mississippi-allstars-213523"
+ },
+ "521236": {
+  "checked": "2026-12-08",
+  "source": "venue-site:ardmoremusichall.com",
+  "time": "20:00",
+  "url": "https://www.tixr.com/groups/ardmoremusichall/events/cornelius-210990"
+ },
+ "521239": {
+  "checked": "2026-12-08",
+  "source": "blocked-site",
+  "time": null,
+  "url": "https://www.ticketmaster.com/fat-mezz-21-philadelphia-pennsylvania-01-15-2027/event/02006582F73532B6?preferredOfferProvider=LN&amp;_gl=1*qwfp2l*_ga*MTg1NDMyMTQzNC4xNzg0MDQwMTUx*_ga_C1T806G4DF*czE3OTY2NzY4NzEkbzQkZzAkdDE3OTY2NzY4NzEkajYwJGwwJGgw"
+ },
+ "521248": {
+  "checked": "2026-12-08",
+  "source": "blocked-site",
+  "time": null,
+  "url": "https://www.ticketmaster.com/yoke-lore-kisses-fists-tour-philadelphia-pennsylvania-02-19-2027/event/02006578C4F0885F?preferredOfferProvider=LN&amp;_gl=1*19lqg86*_ga*MTg1NDMyMTQzNC4xNzg0MDQwMTUx*_ga_C1T806G4DF*czE3OTY2NzY4NzEkbzQkZzEkdDE3OTY2Nzc3NTEkajYwJGwwJGgw"
  }
 }

@@ -393,25 +393,6 @@
   "url": "https://phillygaycalendar.com/events/shapeshift-at-254-hosted-by-lamia-2/",
   "venue": "254"
  },
- "38978-2026-12-11": {
-  "address": "254, South 12th Street, Philadelphia, PA",
-  "all_day": false,
-  "cats": [
-   "Drag",
-   "Comedy"
-  ],
-  "date": "2026-12-11",
-  "desc": "Philadelphia's Queen Lamia presents Shapeshift at 254, showcasing the majesty and ferocity of lip sync, fashion, and night life fantasy. Witness the drama on the 2nd floor stage as gothic, metal, and theatrical mistresses like Calliope and Cassahndra Rails dominate\u2026",
-  "end": "2026-12-11T23:00:00",
-  "id": 38978,
-  "performers": "Calliope, Cassahndra Rails, Lamia",
-  "start": "2026-12-11T21:00:00",
-  "ticket": "",
-  "time": "4:00 PM",
-  "title": "Shapeshift",
-  "url": "https://phillygaycalendar.com/events/shapeshift-at-254-hosted-by-lamia-2/",
-  "venue": "254"
- },
  "38980-2026-11-13": {
   "address": "254, South 12th Street, Philadelphia, PA",
   "all_day": false,
@@ -4828,7 +4809,7 @@
   "venue": "Val's Lesbian Bar"
  },
  "46791-2026-12-12": {
-  "address": "225 Highland Ave., Haddon Township, NJ",
+  "address": "225 Highland Ave, Haddon Township, NJ 08108",
   "all_day": false,
   "cats": [
    "Arts & Theater",
@@ -4849,7 +4830,7 @@
   "venue": "Brendan's Ceramic Outlet"
  },
  "46794-2026-12-12": {
-  "address": "225 Highland Ave., Haddon Township, NJ",
+  "address": "225 Highland Ave, Haddon Township, NJ 08108",
   "all_day": false,
   "cats": [
    "Community",
@@ -5126,7 +5107,7 @@
   "time": "2:00 PM \u2013 5:00 PM",
   "title": "Narrow Rooms Gay Film Series presents PENDA\u2019S FEN",
   "url": "https://phillygaycalendar.com/events/narrow-rooms-gay-film-series-presents-pendas-fen/",
-  "venue": "LIghtbox FIlm Center, Bok Auditorium"
+  "venue": "Lightbox Film Center, Bok Auditorium"
  },
  "46922-2026-12-13": {
   "address": "2310 Marlton Pike West, Cherry Hill, NJ 08002, USA",
@@ -5990,7 +5971,7 @@
   "venue": "Woodford Hall"
  },
  "47357-2026-12-12": {
-  "address": "2354 Grove Rd., Allentown, PA (rear entrance)",
+  "address": "2354 Grove Rd, Allentown, PA 18109 (rear entrance)",
   "all_day": false,
   "cats": [
    "Christmas",
@@ -6008,6 +5989,167 @@
   "time": "2:00 PM \u2013 5:00 PM",
   "title": "Holiday Potluck",
   "url": "https://phillygaycalendar.com/events/holiday-potluck/",
-  "venue": "MCCLV"
+  "venue": "Metropolitan Community Church of the Lehigh Valley"
+ },
+ "47384-2026-12-08": {
+  "address": "101 Asbury Avenue, Asbury Park, NJ, USA",
+  "all_day": false,
+  "cats": [
+   "Dance Party",
+   "Drag"
+  ],
+  "date": "2026-12-08",
+  "desc": "Drag bingo hosted by Jolina Jasmine and Lady Marisa. No cover, prizes and giveaways, with cash prizes starting at $100. Drinks by Kevin and treats by Danni's Delights LLC.",
+  "end": "2026-12-09T02:00:00",
+  "id": 47384,
+  "performers": "Jolina Jasmine, Lady Marisa",
+  "start": "2026-12-08T21:00:00",
+  "ticket": "https://www.instagram.com/p/DgmEPQ-x3Ay/",
+  "time": "4:00 PM \u2013 9:00 PM",
+  "title": "Bingo!",
+  "url": "https://phillygaycalendar.com/events/bingo-6/",
+  "venue": "Paradise"
+ },
+ "47393-2026-12-09": {
+  "address": "254, South 12th Street, Philadelphia, PA",
+  "all_day": false,
+  "cats": [
+   "Celebrity",
+   "Dance Party",
+   "Drag"
+  ],
+  "date": "2026-12-09",
+  "desc": "An Ariana Grande-themed ball hosted by Turnpyke, featuring Asia Monroe with Honeytree Evileye and Victoria Reno. No cover.",
+  "end": "2026-12-10T02:00:00",
+  "id": 47393,
+  "performers": "Asia Monroe, Turnpyke, Victoria Reno",
+  "start": "2026-12-09T21:00:00",
+  "ticket": "https://www.instagram.com/p/DgnrUFcPD1A/",
+  "time": "4:00 PM \u2013 9:00 PM",
+  "title": "Turnpyke\u2019s: Ariana Grande Ball",
+  "url": "https://phillygaycalendar.com/events/turnpykes-ariana-grande-ball/",
+  "venue": "254"
+ },
+ "47396-2026-12-10": {
+  "address": "605 S 3rd St, Philadelphia, PA 19147",
+  "all_day": false,
+  "cats": [
+   "Community",
+   "Happy Hour"
+  ],
+  "date": "2026-12-10",
+  "desc": "A happy hour for queer legal professionals in the Philadelphia and wider mid-Atlantic area, including lawyers, paralegals, assistants, defenders and law students. Meet up to blow off steam, bitch, kvetch, ki or otherwise revel and relieve stress from working in\u2026",
+  "end": "2026-12-10T20:00:00",
+  "id": 47396,
+  "performers": "",
+  "start": "2026-12-10T18:00:00",
+  "ticket": "https://www.instagram.com/p/Dgls1U5Oop7/",
+  "time": "1:00 PM \u2013 3:00 PM",
+  "title": "Legal Professionals Happy Hour",
+  "url": "https://phillygaycalendar.com/events/legal-professionals-happy-hour/",
+  "venue": "Val's Lesbian Bar"
+ },
+ "47398-2026-12-11": {
+  "address": "69-71 N Main St, Wilkes-Barre, PA 18701",
+  "all_day": false,
+  "cats": [
+   "Christmas",
+   "Drag",
+   "Happy Hour",
+   "Seasonal / Holiday"
+  ],
+  "date": "2026-12-11",
+  "desc": "Drag at Heat Bar and Nightclub. Rosa de la Cruz warms up the winter night and brings along Nevaeh Le'Vixenn and Charlize Angelz. Happy hour specials run from 8PM to 10PM. Proper ID required.",
+  "end": "2026-12-12T02:00:00",
+  "id": 47398,
+  "performers": "Charlize Angelz, Nevaeha Le'Vixenn, Rosa De La Cruz",
+  "start": "2026-12-11T23:45:00",
+  "ticket": "https://www.instagram.com/p/DgYhxwvxZS2/",
+  "time": "6:45 PM \u2013 9:00 PM",
+  "title": "Baby, It\u2019s Cold Outside",
+  "url": "https://phillygaycalendar.com/events/baby-its-cold-outside/",
+  "venue": "Heat Bar & Nightclub"
+ },
+ "47402-2026-12-11": {
+  "address": "150 Atlantic Street, Landisville, NJ 08326",
+  "all_day": false,
+  "cats": [
+   "Christmas",
+   "Drag",
+   "Trivia"
+  ],
+  "date": "2026-12-11",
+  "desc": "Holiday drag trivia hosted by Drag Queen Ho Ho Hostesses Vinchelle and Stefani Steel. Compete in 4 rounds of trivia, including Holiday Movies and Name That Christmas Song, with prizes during each round and a grand prize for the person\u2026",
+  "end": "2026-12-11T22:00:00",
+  "id": 47402,
+  "performers": "Stefani Steel, VinChelle",
+  "start": "2026-12-11T19:00:00",
+  "ticket": "https://www.instagram.com/p/DgfEPTPxC-I/",
+  "time": "2:00 PM \u2013 5:00 PM",
+  "title": "Drag Queen Quizzo! Holiday Slay Ride",
+  "url": "https://phillygaycalendar.com/events/drag-queen-quizzo-holiday-slay-ride/",
+  "venue": "Bellview Winery"
+ },
+ "47404-2026-12-12": {
+  "address": "14 S Main St, Medford, NJ 08055",
+  "all_day": false,
+  "cats": [
+   "Christmas",
+   "Comedy",
+   "Drag",
+   "Seasonal / Holiday"
+  ],
+  "date": "2026-12-12",
+  "desc": "A holiday drag show at Lower Forge Brewery with holiday hits, fierce performances, outrageous looks, music, comedy and locally crafted beer. Hosted by Ambroja Carrera with performances by Kimmi Hall-Dat and Aura Lee. Bring singles to tip the performers. This\u2026",
+  "end": "2026-12-12T22:00:00",
+  "id": 47404,
+  "performers": "Ambroja Carrera, Aura Lee, Kimmi Hall-Dat",
+  "start": "2026-12-12T19:00:00",
+  "ticket": "https://www.eventbrite.com/e/hey-sis-its-christmas-drag-show-tickets-2004623607172",
+  "time": "2:00 PM \u2013 5:00 PM",
+  "title": "Hey Sis, It\u2019s Christmas: A Holiday Drag Show",
+  "url": "https://phillygaycalendar.com/events/hey-sis-its-christmas-a-holiday-drag-show/",
+  "venue": "Lower Forge Brewery"
+ },
+ "47410-2026-12-12": {
+  "address": "16-09 Maple Ave, Fair Lawn, NJ 07410",
+  "all_day": false,
+  "cats": [
+   "Brunch",
+   "Christmas",
+   "Comedy",
+   "Drag"
+  ],
+  "date": "2026-12-12",
+  "desc": "Brunch is a Drag celebrates 4 years at The Craftsman with a Holiday Extravaganza. Enjoy a 2 hour holiday drag brunch with festive performances, comedy, camp and drag tributes inspired by Mariah Carey, Ariana Grande and classic Christmas hits. Includes\u2026",
+  "end": "2026-12-12T15:00:00",
+  "id": 47410,
+  "performers": "Astala Vista, Mimi Sashimi, Samara LaNegra",
+  "start": "2026-12-12T12:00:00",
+  "ticket": "https://www.instagram.com/p/DglDEARkeHw/",
+  "time": "7:00 AM \u2013 10:00 AM",
+  "title": "Brunch is a Drag: Holiday Extravaganza",
+  "url": "https://phillygaycalendar.com/events/brunch-is-a-drag-holiday-extravaganza-4/",
+  "venue": "The Craftsman"
+ },
+ "47416-2026-12-14": {
+  "address": "Uptown Beer Garden, John F Kennedy Boulevard, Philadelphia, PA",
+  "all_day": false,
+  "cats": [
+   "Community",
+   "Seasonal / Holiday",
+   "Sports"
+  ],
+  "date": "2026-12-14",
+  "desc": "Queer Run's annual Holiday Lights Run queers up the yuletide Philly streets from Center City to Passyunk and back. The run is nearly 4 miles, slightly longer than the usual Monday night 5Ks, with a break at 13th and Wharton\u2026",
+  "end": "2026-12-14T22:00:00",
+  "id": 47416,
+  "performers": "",
+  "start": "2026-12-14T19:00:00",
+  "ticket": "https://www.instagram.com/p/DgkqL40oIGe/",
+  "time": "2:00 PM \u2013 5:00 PM",
+  "title": "Queer Run Holiday Lights Run",
+  "url": "https://phillygaycalendar.com/events/queer-run-holiday-lights-run/",
+  "venue": "Uptown Beer Garden"
  }
 }
