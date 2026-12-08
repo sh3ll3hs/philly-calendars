@@ -9,14 +9,14 @@
 },
 "https://buildoutalliance.org/upcoming-events/2026-12-dc-annual-holiday-celebration": {
 "events": [],
-"fetched": "2026-12-01",
+"fetched": "2026-12-08",
 "info": {
 "rsvp": "https://www.eventbrite.com/e/annual-holiday-celebration-tickets-2004628019369"
 }
 },
 "https://buildoutalliance.org/upcoming-events/2026-12-la-end-of-year-celebration": {
 "events": [],
-"fetched": "2026-12-01",
+"fetched": "2026-12-08",
 "info": {
 "rsvp": "https://www.eventbrite.com/e/end-of-year-celebration-tickets-2003234974735"
 }
@@ -37,7 +37,7 @@
 },
 "https://buildoutalliance.org/upcoming-events/2026-12-sf-holiday-happy-hour": {
 "events": [],
-"fetched": "2026-12-01",
+"fetched": "2026-12-08",
 "info": {
 "rsvp": "https://www.eventbrite.com/e/holiday-happy-hour-tickets-2004823566255"
 }
@@ -51,7 +51,7 @@
 },
 "https://outintech.com/event/out-in-tech-amsterdam-third-thursdays-38/": {
 "events": [],
-"fetched": "2026-12-01",
+"fetched": "2026-12-08",
 "info": {
 "rsvp": "https://www.eventbrite.com/e/out-in-tech-amsterdam-third-thursdays-registration-1318589800589",
 "venue": "119-HS Elandsstraat, 1016 RX Amsterdam",
@@ -60,7 +60,7 @@
 },
 "https://outintech.com/event/out-in-tech-austin-monthly-mixer-2026-12/": {
 "events": [],
-"fetched": "2026-12-01",
+"fetched": "2026-12-08",
 "info": {
 "rsvp": "https://www.eventbrite.com/e/out-in-tech-austin-monthly-mixer-2026-tickets-1980511140134",
 "venue": "900 Red River Street, Austin, TX 78701",
@@ -69,7 +69,7 @@
 },
 "https://outintech.com/event/out-in-tech-denver-december-monthly-mixer/": {
 "events": [],
-"fetched": "2026-12-01",
+"fetched": "2026-12-08",
 "info": {
 "rsvp": "https://www.eventbrite.com/e/weve-moved-check-outintechcomevents-tickets-1993715115580",
 "venue": "",
@@ -78,7 +78,7 @@
 },
 "https://outintech.com/event/out-in-tech-houston-monthly-mixer-53/": {
 "events": [],
-"fetched": "2026-12-01",
+"fetched": "2026-12-08",
 "info": {
 "rsvp": "https://www.eventbrite.com/e/out-in-tech-houston-monthly-mixer-tickets-1979625804070",
 "venue": "4201 Main Street #Suite 130, Houston, TX 77002",
@@ -87,7 +87,7 @@
 },
 "https://outintech.com/event/out-in-tech-houston-monthly-mixer-56/": {
 "events": [],
-"fetched": "2026-12-01",
+"fetched": "2026-12-08",
 "info": {
 "rsvp": "https://www.eventbrite.com/e/out-in-tech-houston-monthly-mixer-tickets-2001954120666",
 "venue": "4201 Main Street #Suite 130, Houston, TX 77002",
@@ -96,7 +96,7 @@
 },
 "https://pointfoundation.org/community/events/graduation2026": {
 "events": [],
-"fetched": "2026-12-01",
+"fetched": "2026-12-08",
 "info": {
 "blurb": "Point Foundation",
 "clock": [
@@ -111,7 +111,7 @@
 },
 "https://pointfoundation.org/community/events/homecoming": {
 "events": [],
-"fetched": "2026-12-01",
+"fetched": "2026-12-08",
 "info": {
 "blurb": "Point Foundation",
 "clock": [
@@ -126,7 +126,7 @@
 },
 "https://pointfoundation.org/community/events/national-leadership-conference-board-member": {
 "events": [],
-"fetched": "2026-12-01",
+"fetched": "2026-12-08",
 "info": {
 "blurb": "Private",
 "clock": null,
@@ -138,7 +138,7 @@
 },
 "https://pointfoundation.org/community/events/national-leadership-conference-partners": {
 "events": [],
-"fetched": "2026-12-01",
+"fetched": "2026-12-08",
 "info": {
 "blurb": "Private",
 "clock": null,
@@ -150,7 +150,7 @@
 },
 "https://pointfoundation.org/community/events/national-leadership-conference-student": {
 "events": [],
-"fetched": "2026-12-01",
+"fetched": "2026-12-08",
 "info": {
 "blurb": "Private",
 "clock": null,
@@ -162,7 +162,7 @@
 },
 "https://pointfoundation.org/community/events/palm-springs": {
 "events": [],
-"fetched": "2026-12-01",
+"fetched": "2026-12-08",
 "info": {
 "blurb": "Private",
 "clock": null,
@@ -174,7 +174,7 @@
 },
 "https://pointfoundation.org/community/events/taste-of-point-dc": {
 "events": [],
-"fetched": "2026-12-01",
+"fetched": "2026-12-08",
 "info": {
 "blurb": "Point Foundation",
 "clock": null,
@@ -185,140 +185,140 @@
 }
 }
 },
-"last_run": "2026-12-08T00:08:10.963658+00:00",
+"last_run": "2026-12-08T18:57:24.524376+00:00",
 "sources": {
 "qt_buildout": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "error": "",
 "events": 5
 },
 "qt_lgbttech": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "error": "",
 "events": 0
 },
 "qt_lwt": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "error": "",
 "events": 1
 },
 "qt_mavenyouth": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "error": "",
 "events": 4
 },
 "qt_mygwork": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "error": "blocked: BlockedError: 403 from mygwork.com",
 "events": 0
 },
 "qt_nglcc": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "error": "",
 "events": 0
 },
 "qt_o4u": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "error": "",
 "events": 1
 },
 "qt_ostem": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "error": "blocked: BlockedError: 403 from ostem.org",
 "events": 0
 },
 "qt_outandequal": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "error": "",
 "events": 9
 },
 "qt_outintech": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "error": "",
-"events": 6
+"events": 7
 },
 "qt_outleadership": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "error": "",
 "events": 0
 },
 "qt_outprofessionals": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "error": "",
 "events": 7
 },
 "qt_pointfoundation": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "error": "",
 "events": 0
 },
 "qt_prideatwork": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "error": "",
-"events": 1
+"events": 0
 },
 "qt_queerdesignclub": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "error": "",
 "events": 0
 },
 "qt_queerinai": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "error": "",
 "events": 1
 },
 "qt_queertech_calgary": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "error": "",
 "events": 0
 },
 "qt_queertech_edmonton": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "error": "",
 "events": 0
 },
 "qt_queertech_montreal": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "error": "",
 "events": 0
 },
 "qt_queertech_toronto": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "error": "",
 "events": 0
 },
 "qt_queertech_vancouver": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "error": "",
 "events": 0
 },
 "qt_romba": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "error": "",
 "events": 1
 },
 "qt_startout": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "error": "",
 "events": 0
 },
 "qt_startout_national": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "error": "",
 "events": 0
 },
 "qt_thinkiba": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "error": "",
 "events": 3
 },
 "qt_transwork": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "error": "",
 "events": 0
 },
 "qt_unicorns": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "error": "",
 "events": 0
 }
