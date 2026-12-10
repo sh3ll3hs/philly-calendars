@@ -6478,5 +6478,24 @@
   "title": "Studio 45 Live: Mirrorball Solstice",
   "url": "https://phillygaycalendar.com/events/studio-45-live-mirrorball-solstice/",
   "venue": "The Trestle Inn"
+ },
+ "47639-2026-12-13": {
+  "address": "123 South St, Philadelphia, PA 19147",
+  "all_day": false,
+  "cats": [
+   "Community",
+   "Pride"
+  ],
+  "date": "2026-12-13",
+  "desc": "Bisexuals Boardgame Night happens every 2nd Sunday at 6pm at Queen & Rook Game Cafe This social gathering is for Bisexuals, their partners, and their pals to have a comfy quality safe space with activities that help guests socialize in\u2026",
+  "end": "2026-12-13T21:00:00",
+  "id": 47639,
+  "performers": "",
+  "start": "2026-12-13T18:00:00",
+  "ticket": "",
+  "time": "1:00 PM \u2013 4:00 PM",
+  "title": "18+ Bisexuals Boardgame Night (Every 2nd Sunday!)",
+  "url": "https://phillygaycalendar.com/events/18-bisexuals-boardgame-night-every-2nd-sunday/",
+  "venue": "Queen & Rook Game Cafe"
  }
 }
