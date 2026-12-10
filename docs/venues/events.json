@@ -445,21 +445,6 @@
  },
  {
   "venue": "Parx Casino",
-  "title": "Joe Conklin Holiday Special",
-  "subtitle": "with The City Rhythm Orchestra",
-  "date": "2026-12-17",
-  "show_time": "20:00",
-  "doors_time": null,
-  "set_times": [],
-  "url": "https://www.parxcasino.com/bensalem/calendar",
-  "ticket_url": null,
-  "price": null,
-  "source": "json",
-  "needs_manual": false,
-  "room": "360"
- },
- {
-  "venue": "Parx Casino",
   "title": "Get The Led Out",
   "subtitle": null,
   "date": "2026-12-17",
@@ -472,6 +457,21 @@
   "source": "json",
   "needs_manual": false,
   "room": "Xcite Center"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Joe Conklin Holiday Special",
+  "subtitle": "with The City Rhythm Orchestra",
+  "date": "2026-12-17",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "360"
  },
  {
   "venue": "Sellersville Theater",
@@ -2468,6 +2468,21 @@
  },
  {
   "venue": "Sellersville Theater",
+  "title": "Wine Tasting Dinner: A Taste of the Northeast",
+  "subtitle": null,
+  "date": "2027-02-09",
+  "show_time": "17:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.st94.com/events/wine-tasting-dinner-a-taste-of-the-northeast/",
+  "ticket_url": "https://www.etix.com/ticket/p/69219249/wine-tasting-dinnera-taste-of-the-northeast-sellersville-the-washington-house",
+  "price": null,
+  "source": "html",
+  "needs_manual": false,
+  "room": "The Washington House"
+ },
+ {
+  "venue": "Sellersville Theater",
   "title": "Mardi Gras Party with James Day & the Fish Fry",
   "subtitle": null,
   "date": "2027-02-09",
@@ -2528,13 +2543,13 @@
  },
  {
   "venue": "Sellersville Theater",
-  "title": "Mariposas GalÃ¡cticas",
+  "title": "Mariposas Galácticas",
   "subtitle": null,
   "date": "2027-02-11",
   "show_time": "19:30",
   "doors_time": "19:00",
   "set_times": [],
-  "url": "https://www.st94.com/events/mariposas-galÃ¡cticas/",
+  "url": "https://www.st94.com/events/mariposas-galácticas/",
   "ticket_url": "https://www.etix.com/ticket/p/74007854/mariposas-gal%C3%A1cticas-sellersville-sellersville-theater-1894",
   "price": "$25 to $32",
   "source": "html",
@@ -3378,6 +3393,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "The Main Hall"
+ },
+ {
+  "venue": "Sellersville Theater",
+  "title": "Wine Tasting Dinner: A Taste of the Northeast",
+  "subtitle": null,
+  "date": "2027-03-09",
+  "show_time": "17:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.st94.com/events/wine-tasting-dinner-a-taste-of-the-northeast-2/",
+  "ticket_url": "https://www.etix.com/ticket/p/70881192/wine-tasting-dinnera-taste-of-the-northeast-sellersville-the-washington-house",
+  "price": null,
+  "source": "html",
+  "needs_manual": false,
+  "room": "The Washington House"
  },
  {
   "venue": "The Queen",
@@ -4473,35 +4503,5 @@
   "source": "html",
   "needs_manual": false,
   "room": "TD Pavilion"
- },
- {
-  "venue": "The Queen",
-  "title": "City of Wilmington 250th Holiday Concert",
-  "subtitle": null,
-  "date": "2027-12-09",
-  "show_time": "19:00",
-  "doors_time": "18:00",
-  "set_times": [],
-  "url": "https://thequeenwilmington.com/events/city-of-wilmington-250th-holiday-concert/",
-  "ticket_url": "https://www.ticketmaster.com/city-of-wilmington-250th-holiday-concert-wilmington-delaware-12-09-2026/event/0200657B7AA02A79",
-  "price": null,
-  "source": "html",
-  "needs_manual": false,
-  "room": "The Main Hall"
- },
- {
-  "venue": "Sellersville Theater",
-  "title": "Rickie Lee Jones",
-  "subtitle": null,
-  "date": "2027-12-09",
-  "show_time": "19:30",
-  "doors_time": "19:00",
-  "set_times": [],
-  "url": "https://www.st94.com/events/rickie-lee-jones-2/",
-  "ticket_url": "https://www.etix.com/ticket/p/90141535/rickie-lee-jones-sellersville-sellersville-theater-1894",
-  "price": "$65 to $102",
-  "source": "html",
-  "needs_manual": false,
-  "room": "Sellersville Theater 1894"
  }
 ]

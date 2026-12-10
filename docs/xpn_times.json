@@ -6112,5 +6112,65 @@
   "source": "venue-site:aeg:Union Transfer",
   "time": "20:00",
   "url": "https://www.axs.com/events/1732867/hurray-for-the-riff-raff-tickets"
+ },
+ "521561": {
+  "checked": "2026-12-10",
+  "source": "blocked-site",
+  "time": null,
+  "url": "https://www.ticketmaster.com/event/020065839AE27F85"
+ },
+ "521563": {
+  "checked": "2026-12-10",
+  "source": "jsonld",
+  "time": "16:30",
+  "url": "https://rocktothefuture.org/events/musicorewintershowcase2027-2/"
+ },
+ "521566": {
+  "checked": "2026-12-10",
+  "source": "show",
+  "time": "20:00",
+  "url": "https://www.st94.com/events/the-kody-norris-show-4/"
+ },
+ "521568": {
+  "checked": "2026-12-10",
+  "source": "show",
+  "time": "19:30",
+  "url": "https://www.st94.com/events/the-youngers-and-jack-murray-the-blue-tarp-wranglers/"
+ },
+ "521570": {
+  "checked": "2026-12-10",
+  "source": "venue-site:milkboyphilly.com",
+  "time": "19:00",
+  "url": "https://www.tixr.com/groups/milkboy/events/wknd-therapy-201770?utm_source=ig&amp;utm_medium=social&amp;utm_content=link_in_bio&amp;fbclid=PAZnRzaAWD-CpleHRuA2FlbQIxMQBwZG9mAmZkaWQWUTrKZb7sf2kblJrZOlGZewk2dvgejnNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp5bLSeRU4oI9tGPH7VKl1MZOuQjvl2h1wFWlgd7oJxwmYl7rXLhXA0P1Bv5G_aem_liT0Y5xUZcUyJBKTiH-jTA"
+ },
+ "521572": {
+  "checked": "2026-12-10",
+  "source": "no-time-found",
+  "time": null,
+  "url": "https://folkclub.org/ticket-sales/"
+ },
+ "521574": {
+  "checked": "2026-12-10",
+  "source": "no-time-found",
+  "time": null,
+  "url": "https://folkclub.org/ticket-sales/"
+ },
+ "521576": {
+  "checked": "2026-12-10",
+  "source": "no-time-found",
+  "time": null,
+  "url": "https://folkclub.org/ticket-sales/"
+ },
+ "521578": {
+  "checked": "2026-12-10",
+  "source": "no-time-found",
+  "time": null,
+  "url": "https://folkclub.org/ticket-sales/"
+ },
+ "521580": {
+  "checked": "2026-12-10",
+  "source": "jsonld",
+  "time": "19:00",
+  "url": "https://www.eventbrite.com/e/sage-holiday-show-with-john-beacher-tickets-2003837826882?aff=ebdssbdestsearch&amp;dsrp_sid=564d04cb-b7e7-4d92-aab7-0593cab87a6e&amp;dsrp_item_id=2003837826882"
  }
 }
