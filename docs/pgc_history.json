@@ -4889,26 +4889,6 @@
   "url": "https://phillygaycalendar.com/events/club-congress/",
   "venue": "Bastet"
  },
- "46771-2026-12-11": {
-  "address": "1320 Chancellor St, Philadelphia, PA 19107, USA",
-  "all_day": false,
-  "cats": [
-   "Christmas",
-   "Comedy",
-   "Drag"
-  ],
-  "date": "2026-12-11",
-  "desc": "A live-filmed Christmas special starring Ronnie Marie and the Marie Mob. The show includes live music, specialty acts, singing, comedy, holiday whimsy and family drama. Raffles are sponsored by The Bunnies Burlesque and Marie Mob Productions.",
-  "end": "2026-12-11T23:00:00",
-  "id": 46771,
-  "performers": "Bippity Boop, Christopher Desiderio, Cookie Diorio, Darling Fox, Dirty Shirley, Jenny Sais Quois & Estradoll, Rob Anthony, Ronnie Marie, Safie, Stiletta",
-  "start": "2026-12-11T20:00:00",
-  "ticket": "https://www.instagram.com/p/DgA_a7Yvyet/",
-  "time": "3:00 PM \u2013 6:00 PM",
-  "title": "A Very Marie Mob-mas",
-  "url": "https://phillygaycalendar.com/events/a-very-marie-mob-mas/",
-  "venue": "Franky Bradley's"
- },
  "46788-2026-11-29": {
   "address": "605 S 3rd St, Philadelphia, PA 19147",
   "all_day": false,
@@ -5934,26 +5914,6 @@
   "url": "https://phillygaycalendar.com/events/single-strapped-naughty/",
   "venue": "Little Gay Pub"
  },
- "47271-2026-12-12": {
-  "address": "605 S 3rd St, Philadelphia, PA 19147",
-  "all_day": false,
-  "cats": [
-   "Dance Party",
-   "Lesbian",
-   "People of Color"
-  ],
-  "date": "2026-12-12",
-  "desc": "A Black lesbian takeover at Val's Lesbian Bar featuring Lady JMW, Triple A and JVW. Expect Black queer electronic music. No requests.",
-  "end": "2026-12-13T02:00:00",
-  "id": 47271,
-  "performers": "JVW, Lady JMW, Triple A",
-  "start": "2026-12-12T21:00:00",
-  "ticket": "https://www.instagram.com/p/DgbhheJB-zb/",
-  "time": "4:00 PM \u2013 9:00 PM",
-  "title": "Bass at The Altar: A Black Lesbian Occasion",
-  "url": "https://phillygaycalendar.com/events/bass-at-the-altar-a-black-lesbian-occasion/",
-  "venue": "Val's Lesbian Bar"
- },
  "47289-2026-12-11": {
   "address": "Above Rosie's Tacos, 624 S 6th Street",
   "all_day": false,
@@ -5965,7 +5925,7 @@
   "desc": "Monster F*cker is a burlesque tribute to sexy monsters, presented by HoneyReno productions at CLUB 624. The show is billed with the tagline \"Hear me out...\"The lineup is GiGi The BAP, Kink Kooupa, Victoria Reno and HoneyTree EvilEye. GiGi The\u2026",
   "end": "2026-12-11T22:00:00",
   "id": 47289,
-  "performers": "Dr Fluffy, GiGi The Bap, Hela Strange, HoneyTree EvilEye, Kink Kooupa, Victoria Reno",
+  "performers": "Dr Fluffy, GiGi The Bap, HoneyTree EvilEye, Kink Kooupa, Victoria Reno",
   "start": "2026-12-11T19:30:00",
   "ticket": "https://www.eventbrite.com/e/monster-fcker-a-burlesque-tribute-to-sexy-monsters-tickets-1997795400823?aff=oddtdtcreator",
   "time": "2:30 PM \u2013 5:00 PM",
@@ -6334,5 +6294,189 @@
   "title": "Sleighhhter: a Slayyyter dance party",
   "url": "https://phillygaycalendar.com/events/sleighhhter-a-slayyyter-dance-party-2/",
   "venue": "Stir Lounge"
+ },
+ "47531-2026-12-13": {
+  "address": "4014 Walnut Street, Philadelphia, PA",
+  "all_day": false,
+  "cats": [
+   "Arts & Theater",
+   "Burlesque",
+   "Film",
+   "Fundraiser"
+  ],
+  "date": "2026-12-13",
+  "desc": "A little about us\u2014 we\u2019re an LGBTQ all-women cast putting on a production of the Rocky Horror Picture show in honor of Tim Curry. All proceeds will be donated to the Asylum Pride House, a group dedicated to aiding in\u2026",
+  "end": "2026-12-13T22:30:00",
+  "id": 47531,
+  "performers": "",
+  "start": "2026-12-13T20:00:00",
+  "ticket": "",
+  "time": "3:00 PM \u2013 5:30 PM",
+  "title": "Rocky Horror Picture Show Shadowcast",
+  "url": "https://phillygaycalendar.com/events/rocky-horror-picture-show-shadowcast/",
+  "venue": "The Rotunda"
+ },
+ "47538-2026-12-11": {
+  "address": "1320 Chancellor St, Philadelphia, PA 19107, USA",
+  "all_day": false,
+  "cats": [
+   "Christmas",
+   "Drag",
+   "Seasonal / Holiday"
+  ],
+  "date": "2026-12-11",
+  "desc": "A holiday drag show featuring Jenny Sais Quoi and Estradoll, with Bippity Boop, Christopher Desiderio, Cookie Diorio, Dirty Shirley, Mercy Mactans and Rob Anthony. Santa's sleigh isn't the only thing crashing - expect chaos, confusion and Christmas cheer.",
+  "end": "2026-12-11T23:00:00",
+  "id": 47538,
+  "performers": "Bippity Boop, Christopher Desiderio, Cookie Diorio, Dirty Shirley, estradxll, Jenny Sais Quoi, mercy.mactans, Rob Anthony",
+  "start": "2026-12-11T20:00:00",
+  "ticket": "https://www.instagram.com/p/Dgs4f3ZJYnn/",
+  "time": "3:00 PM \u2013 6:00 PM",
+  "title": "A Very Marie Mob-Mas",
+  "url": "https://phillygaycalendar.com/events/a-very-marie-mob-mas/",
+  "venue": "Franky Bradley's"
+ },
+ "47544-2026-12-12": {
+  "address": "605 S 3rd St, Philadelphia, PA 19147",
+  "all_day": false,
+  "cats": [
+   "Dance Party",
+   "Lesbian",
+   "People of Color"
+  ],
+  "date": "2026-12-12",
+  "desc": "A BIPOC lesbian and queer takeover featuring Triple A, a Philly-based, queer self-proclaimed sonic sorceress who keeps it playful on the decks, welding wordplay, blending beats and digging through deep cuts. No cover, RSVP encouraged.",
+  "end": "2026-12-13T02:00:00",
+  "id": 47544,
+  "performers": "Triple A",
+  "start": "2026-12-12T21:00:00",
+  "ticket": "https://www.instagram.com/p/Dgs3uxAkk8t/",
+  "time": "4:00 PM \u2013 9:00 PM",
+  "title": "Bass at the Altar \u2013 BIPOC Lesbian and Queer Takeover",
+  "url": "https://phillygaycalendar.com/events/bass-at-the-altar-bipoc-lesbian-and-queer-takeover/",
+  "venue": "Val's Lesbian Bar"
+ },
+ "47549-2026-12-12": {
+  "address": "20 North American Street, Philadelphia, PA 19106",
+  "all_day": false,
+  "cats": [
+   "Burlesque",
+   "Christmas",
+   "Comedy",
+   "Seasonal / Holiday"
+  ],
+  "date": "2026-12-12",
+  "desc": "An eclectic variety show featuring sassy dance routines, burlesque, comedy, live music and only the cheekiest holiday cheer. Hosted by HoneyTree EvilEye and produced by Fiona Firebomb, with a solo by Selene Rose. This is an adult show incorporating several\u2026",
+  "end": "2026-12-12T23:30:00",
+  "id": 47549,
+  "performers": "Fiona Firebomb, HoneyTree EvilEye, Selene Rose",
+  "start": "2026-12-12T20:30:00",
+  "ticket": "https://www.instagram.com/p/DgqesHAE-9Q/",
+  "time": "3:30 PM \u2013 6:30 PM",
+  "title": "Naughty and Spice Holiday Revue",
+  "url": "https://phillygaycalendar.com/events/naughty-and-spice-holiday-revue/",
+  "venue": "Neighborhood House at Christ Church"
+ },
+ "47560-2026-12-12": {
+  "address": "1400 N American St, Philadelphia, PA 19122, USA",
+  "all_day": false,
+  "cats": [
+   "Community",
+   "Dance Party",
+   "People of Color"
+  ],
+  "date": "2026-12-12",
+  "desc": "An early evening dance party and community gathering. Dance to house music, disco heat and loft classics under the largest disco ball in Philadelphia, with music by DJs Dommis and Lil'Dave. Healing While Black Books will be on hand with\u2026",
+  "end": "2026-12-12T23:00:00",
+  "id": 47560,
+  "performers": "Dommis, Josh Odam, Lil Dave",
+  "start": "2026-12-12T19:00:00",
+  "ticket": "https://www.instagram.com/p/DgqDZYkEsES/",
+  "time": "2:00 PM \u2013 6:00 PM",
+  "title": "Good Company",
+  "url": "https://phillygaycalendar.com/events/good-company/",
+  "venue": "Icebox Project Space"
+ },
+ "47562-2026-12-12": {
+  "address": "1320 Chancellor St, Philadelphia, PA 19107, USA",
+  "all_day": false,
+  "cats": [
+   "Christmas",
+   "Dance Party",
+   "Seasonal / Holiday"
+  ],
+  "date": "2026-12-12",
+  "desc": "Firestone is back in the B. West club. Come be merry and gay for a holiday dance night.",
+  "end": "2026-12-13T02:00:00",
+  "id": 47562,
+  "performers": "Firestone",
+  "start": "2026-12-12T22:00:00",
+  "ticket": "https://www.instagram.com/p/Dgp9p8ACIwN/",
+  "time": "5:00 PM \u2013 9:00 PM",
+  "title": "Polari: Firestone",
+  "url": "https://phillygaycalendar.com/events/polari-firestone/",
+  "venue": "Franky Bradley's"
+ },
+ "47569-2026-12-16": {
+  "address": "",
+  "all_day": false,
+  "cats": [
+   "Christmas",
+   "Drag",
+   "Trivia"
+  ],
+  "date": "2026-12-16",
+  "desc": "Home Alone themed trivia night hosted by drag performer BEV at Los Caballitos Cantina. Sponsored by Lunazul Tequila.",
+  "end": "2026-12-16T22:00:00",
+  "id": 47569,
+  "performers": "Bev",
+  "start": "2026-12-16T19:00:00",
+  "ticket": "https://www.instagram.com/p/Dgsfwz4ueDu/",
+  "time": "2:00 PM \u2013 5:00 PM",
+  "title": "Home Alone Trivia",
+  "url": "https://phillygaycalendar.com/events/home-alone-trivia/",
+  "venue": "Los Caballitos Cantina"
+ },
+ "47572-2026-12-16": {
+  "address": "605 S 3rd St, Philadelphia, PA 19147",
+  "all_day": false,
+  "cats": [
+   "Community",
+   "Lesbian",
+   "Sports",
+   "Talks & Workshops"
+  ],
+  "date": "2026-12-16",
+  "desc": "The final Queer Arm Wrestling skillshare of the year. Hang out and aggressively hold hands. It's been a tough year, and we're stronger when we're together. This one is a sticker/tattoo swap: bring a sticker or temporary tattoo you've had\u2026",
+  "end": "2026-12-16T20:00:00",
+  "id": 47572,
+  "performers": "",
+  "start": "2026-12-16T18:00:00",
+  "ticket": "https://www.instagram.com/p/DgqmtGjkoZF/",
+  "time": "1:00 PM \u2013 3:00 PM",
+  "title": "Queer Arm Wrestling Skillshare \u2013 Sticker/Tattoo Swap",
+  "url": "https://phillygaycalendar.com/events/queer-arm-wrestling-skillshare-sticker-tattoo-swap/",
+  "venue": "Val's Lesbian Bar"
+ },
+ "47602-2026-12-10": {
+  "address": "339 N 11th St, Philadelphia, PA 19107",
+  "all_day": false,
+  "cats": [
+   "Arts & Theater",
+   "Comedy",
+   "Dance Party",
+   "Drag"
+  ],
+  "date": "2026-12-10",
+  "desc": "Studio 45 Live: Mirrorball Solstice is a queer holiday disco variety show in the style of a 70s TV variety hour, hosted by Velvet Divine (Danielle Levsky). This month we're celebrating the longest night of the year with a very\u2026",
+  "end": "2026-12-10T21:00:00",
+  "id": 47602,
+  "performers": "",
+  "start": "2026-12-10T19:00:00",
+  "ticket": "https://events.humanitix.com/studio-45-live-mirrorball-solstice",
+  "time": "2:00 PM \u2013 4:00 PM",
+  "title": "Studio 45 Live: Mirrorball Solstice",
+  "url": "https://phillygaycalendar.com/events/studio-45-live-mirrorball-solstice/",
+  "venue": "The Trestle Inn"
  }
 }
