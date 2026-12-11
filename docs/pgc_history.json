@@ -535,6 +535,27 @@
   "url": "https://phillygaycalendar.com/events/friday-night-karaoke-at-254/",
   "venue": "254"
  },
+ "38980-2026-12-18": {
+  "address": "254, South 12th Street, Philadelphia, PA",
+  "all_day": false,
+  "cats": [
+   "Drag",
+   "Comedy",
+   "Karaoke",
+   "Trans"
+  ],
+  "date": "2026-12-18",
+  "desc": "Shine on the cabaret stage every Friday night at 254 for the gayest karaoke in downtown Philadelphia. Hostess Lamia leads a late-night session featuring a library of over 20,000 songs spanning every genre from R&B and heavy metal to musical\u2026",
+  "end": "2026-12-18T23:00:00",
+  "id": 38980,
+  "performers": "Lamia",
+  "start": "2026-12-18T21:00:00",
+  "ticket": "",
+  "time": "4:00 PM",
+  "title": "Friday Night Karaoke",
+  "url": "https://phillygaycalendar.com/events/friday-night-karaoke-at-254/",
+  "venue": "254"
+ },
  "40147-2026-12-03": {
   "address": "1320 Chancellor St, Philadelphia, PA 19107, USA",
   "all_day": false,
@@ -1799,6 +1820,26 @@
   "id": 44668,
   "performers": "",
   "start": "2026-12-11T19:00:00",
+  "ticket": "https://www.eventbrite.com/e/5-fridays-tickets-2004172880035?aff=erelpanelorg",
+  "time": "2:00 PM \u2013 4:30 PM",
+  "title": "$5 Fridays at Franky Bradley\u2019s",
+  "url": "https://phillygaycalendar.com/events/5-fridays-at-franky-bradleys/",
+  "venue": "Franky Bradley's"
+ },
+ "44668-2026-12-18": {
+  "address": "1320 Chancellor St, Philadelphia, PA 19107, USA",
+  "all_day": false,
+  "cats": [
+   "Dance Party",
+   "Happy Hour",
+   "Performance"
+  ],
+  "date": "2026-12-18",
+  "desc": "The weekly $5 Friday night at Franky Bradley's.7 PM every Friday. Listed here through the end of December.",
+  "end": "2026-12-18T21:30:00",
+  "id": 44668,
+  "performers": "",
+  "start": "2026-12-18T19:00:00",
   "ticket": "https://www.eventbrite.com/e/5-fridays-tickets-2004172880035?aff=erelpanelorg",
   "time": "2:00 PM \u2013 4:30 PM",
   "title": "$5 Fridays at Franky Bradley\u2019s",
@@ -4483,6 +4524,26 @@
   "url": "https://phillygaycalendar.com/events/queer-women-non-binary-mixer/",
   "venue": "Leofigs"
  },
+ "46585-2026-12-18": {
+  "address": "254, South 12th Street, Philadelphia, PA",
+  "all_day": false,
+  "cats": [
+   "Bears",
+   "Christmas",
+   "Dance Party"
+  ],
+  "date": "2026-12-18",
+  "desc": "Meet us under the mistletoe. CUBHOUSE is back for its very first December party, and it is coming in naughty. CUBHOUSE XXXMAS is a dance party for every body, built for bears, cubs, admirers and everyone who likes their holiday\u2026",
+  "end": "2026-12-19T02:00:00",
+  "id": 46585,
+  "performers": "",
+  "start": "2026-12-18T21:00:00",
+  "ticket": "https://tickets.taverngroupevents.com/cubhouse-b9cd8a18",
+  "time": "4:00 PM \u2013 9:00 PM",
+  "title": "CUBHOUSE XXXMAS: A Dance Party for Every Body",
+  "url": "https://phillygaycalendar.com/events/cubhouse-xxxmas-a-dance-party-for-every-body/",
+  "venue": "254"
+ },
  "46608-2026-12-05": {
   "address": "1724 Arch St, Philadelphia, PA 19103, USA",
   "all_day": false,
@@ -6597,6 +6658,27 @@
   "url": "https://phillygaycalendar.com/events/18-bisexuals-boardgame-night-every-2nd-sunday/",
   "venue": "Queen & Rook Game Cafe"
  },
+ "47644-2026-12-18": {
+  "address": "2321 Emerald St, Philadelphia, PA 19125",
+  "all_day": false,
+  "cats": [
+   "Arts & Theater",
+   "Burlesque",
+   "Christmas",
+   "Comedy"
+  ],
+  "date": "2026-12-18",
+  "desc": "We shall slay forever and ever! Can we get a \"YAS QUEEN\" for year two of glamorous drag performers and yassified lyrics, all set to a Messiah sing-a-long! Join Philly's opera singing drag performers, Balena Canto & Violet Caballero, as\u2026",
+  "end": "2026-12-18T22:00:00",
+  "id": 47644,
+  "performers": "Balena Canto, Violet Caballero",
+  "start": "2026-12-18T19:30:00",
+  "ticket": "https://www.prismaticensemble.org/halleloo2026",
+  "time": "2:30 PM \u2013 5:00 PM",
+  "title": "Halleloo: A Drag Messiah Sing-A-Long!",
+  "url": "https://phillygaycalendar.com/events/halleloo-a-drag-messiah-sing-a-long/",
+  "venue": "The Perch Music & Arts Workshop"
+ },
  "47652-2026-12-17": {
   "address": "530 South St, Philadelphia, PA, USA",
   "all_day": false,
@@ -6634,5 +6716,102 @@
   "title": "Holiday Game Night",
   "url": "https://phillygaycalendar.com/events/holiday-game-night/",
   "venue": "Arts Ballroom"
+ },
+ "47679-2026-12-15": {
+  "address": "102 S 13th St, Philadelphia, PA 19107, USA",
+  "all_day": false,
+  "cats": [
+   "Trivia"
+  ],
+  "date": "2026-12-15",
+  "desc": "High School Musical Trivia at The Little Gay Pub, hosted by Bravo Stone Manor and Bravo While Baked. Doors open at 4pm.",
+  "end": "2026-12-15T22:30:00",
+  "id": 47679,
+  "performers": "Bravo Stone Manor, Bravo While Baked",
+  "start": "2026-12-15T19:30:00",
+  "ticket": "https://www.instagram.com/p/DgxuoDWBn4V/",
+  "time": "2:30 PM \u2013 5:30 PM",
+  "title": "High School Musical Trivia",
+  "url": "https://phillygaycalendar.com/events/high-school-musical-trivia/",
+  "venue": "Little Gay Pub"
+ },
+ "47681-2026-12-15": {
+  "address": "1705 Chancellor Street, Philadelphia, PA 19103, USA",
+  "all_day": false,
+  "cats": [
+   "Arts & Theater",
+   "Fundraiser",
+   "Open Mic",
+   "Performance"
+  ],
+  "date": "2026-12-15",
+  "desc": "A new poetry reading by Douglas Hardman, a precursor to the poet's new book \"Ruminations.\" A night of new poetry plus special guests. Drink specials. Tips and donations will be accepted to support the writer's residency in France.",
+  "end": "2026-12-15T22:30:00",
+  "id": 47681,
+  "performers": "",
+  "start": "2026-12-15T19:30:00",
+  "ticket": "https://www.instagram.com/p/Dgxkdebxdwb/",
+  "time": "2:30 PM \u2013 5:30 PM",
+  "title": "Predetermination",
+  "url": "https://phillygaycalendar.com/events/predetermination/",
+  "venue": "Stir Lounge"
+ },
+ "47683-2026-12-16": {
+  "address": "102 S 13th St, Philadelphia, PA 19107, USA",
+  "all_day": false,
+  "cats": [
+   "Dance Party"
+  ],
+  "date": "2026-12-16",
+  "desc": "A Lana Del Rey and Amy Winehouse themed afternoon and evening for serious fans. The playlist features mashups and unreleased tracks, and the DJ takes requests. Small pieces of paper and pens are provided for tiny drawings or dark poetry.",
+  "end": "2026-12-16T21:00:00",
+  "id": 47683,
+  "performers": "DJ Del Ray",
+  "start": "2026-12-16T17:00:00",
+  "ticket": "https://www.instagram.com/p/DgwPNt_EX1R/",
+  "time": "12:00 PM \u2013 4:00 PM",
+  "title": "Back to Ultraviolence",
+  "url": "https://phillygaycalendar.com/events/back-to-ultraviolence/",
+  "venue": "Little Gay Pub"
+ },
+ "47727-2026-12-16": {
+  "address": "2101 E York St, Philadelphia PA 19125",
+  "all_day": false,
+  "cats": [
+   "Comedy",
+   "Lesbian"
+  ],
+  "date": "2026-12-16",
+  "desc": "A comedy show full of funny butches and femmes, presented by Lady Laughs Philly and Butch Femme Philly. Hosted by Changxiety, featuring Carolyn Bergier, Stephanie Cherng, Grace Wynter and Kaelin Clements. VIP reserved seating includes a free t-shirt. The show\u2026",
+  "end": "2026-12-16T22:00:00",
+  "id": 47727,
+  "performers": "Carolyn Bergier, Changxiety, Grace Wynter, Kaelin Clements, Stephanie Cherng",
+  "start": "2026-12-16T19:00:00",
+  "ticket": "https://www.instagram.com/p/DgDU9P1lpzg/",
+  "time": "2:00 PM \u2013 5:00 PM",
+  "title": "Butch Femme Comedy",
+  "url": "https://phillygaycalendar.com/events/butch-femme-comedy/",
+  "venue": "The Monkey Club"
+ },
+ "47734-2026-12-18": {
+  "address": "1 Mullica Hill Road, Glassboro, NJ 08028",
+  "all_day": false,
+  "cats": [
+   "Christmas",
+   "Comedy",
+   "Drag",
+   "Seasonal / Holiday"
+  ],
+  "date": "2026-12-18",
+  "desc": "A 2 hour holiday drag show with festive performances, comedy, camp and a brief intermission. Holiday drag tributes inspired by Mariah Carey, Christmas classics and holiday characters, plus a Lipsync for Your Life audience game, swag and gift card giveaways,\u2026",
+  "end": "2026-12-19T02:00:00",
+  "id": 47734,
+  "performers": "Astala Vista, Buttakup, Mimi Sashimi, Stefani Steel",
+  "start": "2026-12-18T21:00:00",
+  "ticket": "https://www.instagram.com/p/Dgp5K2FkT9C/",
+  "time": "4:00 PM \u2013 9:00 PM",
+  "title": "Drag Me to Landmark: 2026 Holiday Slay Ride!",
+  "url": "https://phillygaycalendar.com/events/drag-me-to-landmark-2026-holiday-slay-ride/",
+  "venue": "Landmark Americana - Glassboro"
  }
 }
