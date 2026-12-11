@@ -14,21 +14,6 @@
   "needs_manual": true
  },
  {
-  "venue": "Parx Casino",
-  "title": "The Quixote Project Duo",
-  "subtitle": null,
-  "date": "2026-12-10",
-  "show_time": "17:30",
-  "doors_time": null,
-  "set_times": [],
-  "url": "https://www.parxcasino.com/bensalem/calendar",
-  "ticket_url": null,
-  "price": null,
-  "source": "json",
-  "needs_manual": false,
-  "room": "Liberty Bell Gastropub"
- },
- {
   "venue": "SOUTH Jazz Club",
   "title": "Jazmin Ghent presented by Unscripted Jazz",
   "subtitle": null,
@@ -59,21 +44,6 @@
   "source": "json",
   "needs_manual": false,
   "room": "360"
- },
- {
-  "venue": "Sellersville Theater",
-  "title": "Beyond Purple - The Best of Deep Purple, Whitesnake, Rainbow & Dio",
-  "subtitle": null,
-  "date": "2026-12-10",
-  "show_time": "20:00",
-  "doors_time": "19:30",
-  "set_times": [],
-  "url": "https://www.st94.com/events/beyond-purple-the-best-of-deep-purple-whitesnake-rainbow-dio-2/",
-  "ticket_url": "https://www.etix.com/ticket/p/42942761/beyond-purple-the-best-of-deep-purplewhitesnakerainbow-dio-sellersville-sellersville-theater-1894",
-  "price": "$29.5 to $52",
-  "source": "html",
-  "needs_manual": false,
-  "room": "Sellersville Theater 1894"
  },
  {
   "venue": "Dawson Street Pub",
@@ -2543,13 +2513,13 @@
  },
  {
   "venue": "Sellersville Theater",
-  "title": "Mariposas Galácticas",
+  "title": "Mariposas GalÃ¡cticas",
   "subtitle": null,
   "date": "2027-02-11",
   "show_time": "19:30",
   "doors_time": "19:00",
   "set_times": [],
-  "url": "https://www.st94.com/events/mariposas-galácticas/",
+  "url": "https://www.st94.com/events/mariposas-galÃ¡cticas/",
   "ticket_url": "https://www.etix.com/ticket/p/74007854/mariposas-gal%C3%A1cticas-sellersville-sellersville-theater-1894",
   "price": "$25 to $32",
   "source": "html",
@@ -4503,5 +4473,20 @@
   "source": "html",
   "needs_manual": false,
   "room": "TD Pavilion"
+ },
+ {
+  "venue": "Sellersville Theater",
+  "title": "Beyond Purple - The Best of Deep Purple, Whitesnake, Rainbow & Dio",
+  "subtitle": null,
+  "date": "2027-12-10",
+  "show_time": "20:00",
+  "doors_time": "19:30",
+  "set_times": [],
+  "url": "https://www.st94.com/events/beyond-purple-the-best-of-deep-purple-whitesnake-rainbow-dio-2/",
+  "ticket_url": "https://www.etix.com/ticket/p/42942761/beyond-purple-the-best-of-deep-purplewhitesnakerainbow-dio-sellersville-sellersville-theater-1894",
+  "price": "$29.5 to $52",
+  "source": "html",
+  "needs_manual": false,
+  "room": "Sellersville Theater 1894"
  }
 ]
