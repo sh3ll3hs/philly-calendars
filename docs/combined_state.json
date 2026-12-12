@@ -4295,7 +4295,7 @@
 }
 ],
 "fetched": "2026-12-11",
-"lastmod": "2026-12-09T20:10:57Z",
+"lastmod": "2026-12-10T14:49:21Z",
 "occ": [
 [
 "2027-01-01T11:30:00",
@@ -4896,7 +4896,7 @@
 "fetched": "2026-12-07"
 }
 },
-"last_run": "2026-12-11T15:23:06.623503+00:00",
+"last_run": "2026-12-12T03:59:27.769128+00:00",
 "sources": {
 "2ndstfestival": {
 "checked": "2026-12-11",
@@ -4921,7 +4921,7 @@
 "albustanseeds": {
 "checked": "2026-12-11",
 "error": "",
-"events": 4
+"events": 5
 },
 "atmyhou.se": {
 "checked": "2026-12-11",
@@ -4941,7 +4941,7 @@
 "barnes": {
 "checked": "2026-12-11",
 "error": "",
-"events": 39
+"events": 37
 },
 "beautyiscultureevents": {
 "checked": "2026-12-11",
@@ -4986,12 +4986,12 @@
 "centercityevents": {
 "checked": "2026-12-11",
 "error": "",
-"events": 10
+"events": 9
 },
 "chconservancy": {
 "checked": "2026-12-11",
 "error": "",
-"events": 14
+"events": 25
 },
 "cherrystreetpier": {
 "checked": "2026-12-11",
@@ -5021,17 +5021,17 @@
 "curtis": {
 "checked": "2026-12-11",
 "error": "",
-"events": 15
+"events": 35
 },
 "dahlak_paradise": {
 "checked": "2026-12-11",
 "error": "",
-"events": 71
+"events": 72
 },
 "designgym": {
 "checked": "2026-12-11",
 "error": "",
-"events": 11
+"events": 12
 },
 "dice_theavelive": {
 "checked": "2026-12-11",
@@ -5121,7 +5121,7 @@
 "eventbrite_dvinitimarquitarobinso": {
 "checked": "2026-12-11",
 "error": "",
-"events": 1
+"events": 0
 },
 "eventbrite_getfreshdaily": {
 "checked": "2026-12-11",
@@ -5131,7 +5131,7 @@
 "eventbrite_honeytreeevileye": {
 "checked": "2026-12-11",
 "error": "",
-"events": 12
+"events": 11
 },
 "eventbrite_inpursuitfilmfestival": {
 "checked": "2026-12-11",
@@ -5231,7 +5231,7 @@
 "fdrpark": {
 "checked": "2026-12-11",
 "error": "",
-"events": 15
+"events": 18
 },
 "frankiessummerclub": {
 "checked": "2026-12-11",
@@ -5256,7 +5256,7 @@
 "gatherfoodhallphilly": {
 "checked": "2026-12-11",
 "error": "",
-"events": 4
+"events": 5
 },
 "glenfoerd": {
 "checked": "2026-12-11",
@@ -5346,7 +5346,7 @@
 "luma_indyhallevents": {
 "checked": "2026-12-11",
 "error": "",
-"events": 30
+"events": 31
 },
 "luma_phillyrb": {
 "checked": "2026-12-11",
@@ -5371,7 +5371,7 @@
 "manayunkbrewingco": {
 "checked": "2026-12-11",
 "error": "",
-"events": 11
+"events": 12
 },
 "manayunkdotcom": {
 "checked": "2026-12-11",
@@ -5381,7 +5381,7 @@
 "milkboy": {
 "checked": "2026-12-11",
 "error": "",
-"events": 50
+"events": 49
 },
 "misaludwellness": {
 "checked": "2026-12-11",
@@ -5466,12 +5466,12 @@
 "pennmuseum": {
 "checked": "2026-12-11",
 "error": "",
-"events": 13
+"events": 14
 },
 "philaathenaeum": {
 "checked": "2026-12-11",
 "error": "",
-"events": 13
+"events": 12
 },
 "philaholidays": {
 "checked": "2026-12-11",
@@ -5501,7 +5501,7 @@
 "phillyjazzscene": {
 "checked": "2026-12-11",
 "error": "",
-"events": 227
+"events": 233
 },
 "phillyorchards": {
 "checked": "2026-12-11",
@@ -5676,12 +5676,12 @@
 "voxpopuligallery": {
 "checked": "2026-12-11",
 "error": "",
-"events": 4
+"events": 5
 },
 "waygayarchives": {
 "checked": "2026-12-11",
 "error": "",
-"events": 37
+"events": 36
 },
 "weaverswayfarms": {
 "checked": "2026-12-11",
@@ -5691,7 +5691,7 @@
 "westphillytoollibrary": {
 "checked": "2026-12-11",
 "error": "",
-"events": 29
+"events": 28
 },
 "woodenshoebooks": {
 "checked": "2026-12-11",

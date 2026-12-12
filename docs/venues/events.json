@@ -42,36 +42,6 @@
   "needs_manual": true
  },
  {
-  "venue": "Sellersville Theater",
-  "title": "WXPN Welcomes Squirrel Nut Zippers present Christmas Caravan",
-  "subtitle": null,
-  "date": "2026-12-11",
-  "show_time": "20:00",
-  "doors_time": "19:30",
-  "set_times": [],
-  "url": "https://www.st94.com/events/squirrel-nut-zippers-present-christmas-caravan/",
-  "ticket_url": "https://www.etix.com/ticket/p/40500213/wxpn-welcomes-squirrel-nut-zippers-present-christmas-caravan-sellersville-sellersville-theater-1894",
-  "price": "$69.5 to $116.5",
-  "source": "html",
-  "needs_manual": false,
-  "room": "Sellersville Theater 1894"
- },
- {
-  "venue": "Parx Casino",
-  "title": "Friday Night Throwback!",
-  "subtitle": "Stealing Savanah",
-  "date": "2026-12-11",
-  "show_time": "21:00",
-  "doors_time": null,
-  "set_times": [],
-  "url": "https://www.parxcasino.com/bensalem/calendar",
-  "ticket_url": null,
-  "price": null,
-  "source": "json",
-  "needs_manual": false,
-  "room": "360"
- },
- {
   "venue": "Dawson Street Pub",
   "title": "Pachyderm, Denim Dennis, and The Parameters",
   "subtitle": null,
@@ -131,21 +101,6 @@
  },
  {
   "venue": "The Queen",
-  "title": "Zoso The Ultimate Led Zeppelin Experience",
-  "subtitle": null,
-  "date": "2026-12-12",
-  "show_time": "20:00",
-  "doors_time": "19:00",
-  "set_times": [],
-  "url": "https://thequeenwilmington.com/events/zoso-the-ultimate-led-zeppelin-experience/",
-  "ticket_url": "https://www.ticketmaster.com/zoso-the-ultimate-led-zeppelin-experience-wilmington-delaware-12-12-2026/event/0200651BB2BA1292",
-  "price": null,
-  "source": "html",
-  "needs_manual": false,
-  "room": "The Main Hall"
- },
- {
-  "venue": "The Queen",
   "title": "Runnin’ Late Holiday Show",
   "subtitle": null,
   "date": "2026-12-12",
@@ -158,6 +113,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "The Crown"
+ },
+ {
+  "venue": "The Queen",
+  "title": "Zoso The Ultimate Led Zeppelin Experience",
+  "subtitle": null,
+  "date": "2026-12-12",
+  "show_time": "20:00",
+  "doors_time": "19:00",
+  "set_times": [],
+  "url": "https://thequeenwilmington.com/events/zoso-the-ultimate-led-zeppelin-experience/",
+  "ticket_url": "https://www.ticketmaster.com/zoso-the-ultimate-led-zeppelin-experience-wilmington-delaware-12-12-2026/event/0200651BB2BA1292",
+  "price": null,
+  "source": "html",
+  "needs_manual": false,
+  "room": "The Main Hall"
  },
  {
   "venue": "Parx Casino",
@@ -2120,6 +2090,21 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "The Queen",
+  "title": "Spokey Speaky",
+  "subtitle": null,
+  "date": "2027-01-30",
+  "show_time": "20:00",
+  "doors_time": "19:00",
+  "set_times": [],
+  "url": "https://thequeenwilmington.com/events/spokey-speaky/",
+  "ticket_url": "https://www.ticketmaster.com/spokey-speaky-wilmington-delaware-01-30-2027/event/0200658A9C1896E7",
+  "price": null,
+  "source": "html",
+  "needs_manual": false,
+  "room": "The Main Hall"
+ },
+ {
   "venue": "Parx Casino",
   "title": "Bonehead",
   "subtitle": null,
@@ -3438,6 +3423,21 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "The Queen",
+  "title": "Stephen Kellogg",
+  "subtitle": null,
+  "date": "2027-03-12",
+  "show_time": "20:00",
+  "doors_time": "19:00",
+  "set_times": [],
+  "url": "https://thequeenwilmington.com/events/stephen-kellogg/",
+  "ticket_url": "https://www.ticketmaster.com/stephen-kellogg-wilmington-delaware-03-12-2027/event/0200658A99A490DD",
+  "price": null,
+  "source": "html",
+  "needs_manual": false,
+  "room": "The Crown"
+ },
+ {
   "venue": "Parx Casino",
   "title": "DJ Tonka",
   "subtitle": null,
@@ -4441,5 +4441,20 @@
   "source": "html",
   "needs_manual": false,
   "room": "TD Pavilion"
+ },
+ {
+  "venue": "Sellersville Theater",
+  "title": "WXPN Welcomes Squirrel Nut Zippers present Christmas Caravan",
+  "subtitle": null,
+  "date": "2027-12-11",
+  "show_time": "20:00",
+  "doors_time": "19:30",
+  "set_times": [],
+  "url": "https://www.st94.com/events/squirrel-nut-zippers-present-christmas-caravan/",
+  "ticket_url": "https://www.etix.com/ticket/p/40500213/wxpn-welcomes-squirrel-nut-zippers-present-christmas-caravan-sellersville-sellersville-theater-1894",
+  "price": "$69.5 to $116.5",
+  "source": "html",
+  "needs_manual": false,
+  "room": "Sellersville Theater 1894"
  }
 ]

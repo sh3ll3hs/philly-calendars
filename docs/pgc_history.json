@@ -6813,5 +6813,25 @@
   "title": "Drag Me to Landmark: 2026 Holiday Slay Ride!",
   "url": "https://phillygaycalendar.com/events/drag-me-to-landmark-2026-holiday-slay-ride/",
   "venue": "Landmark Americana - Glassboro"
+ },
+ "47736-2026-12-18": {
+  "address": "319 N 11th St, Philadelphia, PA 19107",
+  "all_day": false,
+  "cats": [
+   "Arts & Theater",
+   "Burlesque",
+   "Seasonal / Holiday"
+  ],
+  "date": "2026-12-18",
+  "desc": "A burlesque variety show with a holiday theme, hosted by Victoria Reno, featuring Dimestore Bobby, Susie Dahl, the DTF: Darryl & Timaree Fun Hour and kitten Violet Volatile.",
+  "end": "2026-12-19T02:00:00",
+  "id": 47736,
+  "performers": "Darryl, Dimestore Bobby, Susie Dahl, Timaree, Victoria Reno, Violet Volatile",
+  "start": "2026-12-18T21:00:00",
+  "ticket": "https://www.instagram.com/p/DgaJxK0RsUB/",
+  "time": "4:00 PM \u2013 9:00 PM",
+  "title": "The Starlite Showcase: Holidazed",
+  "url": "https://phillygaycalendar.com/events/the-starlite-showcase-holidazed/",
+  "venue": "Velvet Whip"
  }
 }
