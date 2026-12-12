@@ -1,20 +1,6 @@
 [
  {
   "venue": "Dawson Street Pub",
-  "title": "Jame Kelly Quintet No Cover!",
-  "subtitle": null,
-  "date": "2026-12-10",
-  "show_time": null,
-  "doors_time": null,
-  "set_times": [],
-  "url": "http://beta.dawsonstreetpub.com/index.php",
-  "ticket_url": null,
-  "price": null,
-  "source": "html",
-  "needs_manual": true
- },
- {
-  "venue": "Dawson Street Pub",
   "title": "Bodega Groove Project, Jeremy Hollis",
   "subtitle": null,
   "date": "2026-12-11",
@@ -4441,20 +4427,5 @@
   "source": "html",
   "needs_manual": false,
   "room": "TD Pavilion"
- },
- {
-  "venue": "Sellersville Theater",
-  "title": "WXPN Welcomes Squirrel Nut Zippers present Christmas Caravan",
-  "subtitle": null,
-  "date": "2027-12-11",
-  "show_time": "20:00",
-  "doors_time": "19:30",
-  "set_times": [],
-  "url": "https://www.st94.com/events/squirrel-nut-zippers-present-christmas-caravan/",
-  "ticket_url": "https://www.etix.com/ticket/p/40500213/wxpn-welcomes-squirrel-nut-zippers-present-christmas-caravan-sellersville-sellersville-theater-1894",
-  "price": "$69.5 to $116.5",
-  "source": "html",
-  "needs_manual": false,
-  "room": "Sellersville Theater 1894"
  }
 ]
