@@ -1,19 +1,5 @@
 [
  {
-  "venue": "Dawson Street Pub",
-  "title": "Bodega Groove Project, Jeremy Hollis",
-  "subtitle": null,
-  "date": "2026-12-11",
-  "show_time": null,
-  "doors_time": null,
-  "set_times": [],
-  "url": "http://beta.dawsonstreetpub.com/index.php",
-  "ticket_url": null,
-  "price": null,
-  "source": "html",
-  "needs_manual": true
- },
- {
   "venue": "SOUTH Jazz Club",
   "title": "Sounds of April & Randall: The Feeling of the Holidays",
   "subtitle": null,
@@ -68,21 +54,6 @@
   "price": null,
   "source": "html",
   "needs_manual": true
- },
- {
-  "venue": "Parx Casino",
-  "title": "Live Piano Brunch with Ginger Coyle",
-  "subtitle": "Holiday Hits!",
-  "date": "2026-12-13",
-  "show_time": "11:00",
-  "doors_time": null,
-  "set_times": [],
-  "url": "https://www.parxcasino.com/bensalem/calendar",
-  "ticket_url": null,
-  "price": null,
-  "source": "json",
-  "needs_manual": false,
-  "room": "Beer Garden"
  },
  {
   "venue": "The Queen",
@@ -4352,65 +4323,5 @@
   "source": "html",
   "needs_manual": false,
   "room": "TD Pavilion"
- },
- {
-  "venue": "Sellersville Theater",
-  "title": "Christmas with Chris Ruggiero",
-  "subtitle": null,
-  "date": "2027-12-12",
-  "show_time": "14:00",
-  "doors_time": "13:30",
-  "set_times": [],
-  "url": "https://www.st94.com/events/christmas-with-chris-ruggiero-5/",
-  "ticket_url": "https://www.etix.com/ticket/p/71567024/christmas-with-chris-ruggiero-sellersville-sellersville-theater-1894",
-  "price": "$45 to $72",
-  "source": "html",
-  "needs_manual": false,
-  "room": "Sellersville Theater 1894"
- },
- {
-  "venue": "Sellersville Theater",
-  "title": "Margaret Glaspy - The I Am Both Tour",
-  "subtitle": null,
-  "date": "2027-12-12",
-  "show_time": "20:00",
-  "doors_time": "19:30",
-  "set_times": [],
-  "url": "https://www.st94.com/events/margaret-glaspy-the-i-am-both-tour/",
-  "ticket_url": "https://www.etix.com/ticket/p/58258101/margaret-glaspy-the-i-am-both-tour-sellersville-sellersville-theater-1894",
-  "price": "$25 to $52",
-  "source": "html",
-  "needs_manual": false,
-  "room": "Sellersville Theater 1894"
- },
- {
-  "venue": "The Queen",
-  "title": "Zoso The Ultimate Led Zeppelin Experience",
-  "subtitle": null,
-  "date": "2027-12-12",
-  "show_time": "20:00",
-  "doors_time": "19:00",
-  "set_times": [],
-  "url": "https://thequeenwilmington.com/events/zoso-the-ultimate-led-zeppelin-experience/",
-  "ticket_url": "https://www.ticketmaster.com/zoso-the-ultimate-led-zeppelin-experience-wilmington-delaware-12-12-2026/event/0200651BB2BA1292",
-  "price": null,
-  "source": "html",
-  "needs_manual": false,
-  "room": "The Main Hall"
- },
- {
-  "venue": "The Queen",
-  "title": "Runnin’ Late Holiday Show",
-  "subtitle": null,
-  "date": "2027-12-12",
-  "show_time": "20:00",
-  "doors_time": "19:00",
-  "set_times": [],
-  "url": "https://thequeenwilmington.com/events/runnin-late-holiday-show/",
-  "ticket_url": "https://www.ticketmaster.com/runnin-late-holiday-show-wilmington-delaware-12-12-2026/event/02006530768A4963",
-  "price": null,
-  "source": "html",
-  "needs_manual": false,
-  "room": "The Crown"
  }
 ]
