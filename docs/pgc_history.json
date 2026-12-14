@@ -7274,5 +7274,25 @@
   "title": "The Starlite Showcase: Holidazed",
   "url": "https://phillygaycalendar.com/events/the-starlite-showcase-holidazed/",
   "venue": "Velvet Whip"
+ },
+ "47768-2026-12-15": {
+  "address": "605 S 3rd St, Philadelphia, PA 19147",
+  "all_day": false,
+  "cats": [
+   "Film",
+   "Lesbian",
+   "Seasonal / Holiday"
+  ],
+  "date": "2026-12-15",
+  "desc": "A holiday movie screening upstairs at Val's Lesbian Bar. Bring your furs and little berets. Set in New York City during the 1952 Christmas season, Carol follows Therese Belivet (Rooney Mara), a young aspiring photographer working behind the counter of\u2026",
+  "end": "2026-12-15T22:00:00",
+  "id": 47768,
+  "performers": "",
+  "start": "2026-12-15T19:00:00",
+  "ticket": "https://www.instagram.com/p/Dg3Q1UyhdvE/",
+  "time": "2:00 PM \u2013 5:00 PM",
+  "title": "A Val\u2019s Lesbian Movie This Holiday Season: Carol",
+  "url": "https://phillygaycalendar.com/events/a-vals-lesbian-movie-this-holiday-season-carol/",
+  "venue": "Val's Lesbian Bar"
  }
 }

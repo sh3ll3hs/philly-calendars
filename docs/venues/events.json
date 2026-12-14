@@ -1,61 +1,5 @@
 [
  {
-  "venue": "SOUTH Jazz Club",
-  "title": "Sounds of April & Randall: The Feeling of the Holidays",
-  "subtitle": null,
-  "date": "2026-12-11",
-  "show_time": null,
-  "doors_time": null,
-  "set_times": [],
-  "url": "https://www.southjazzkitchen.com/event/sounds-of-april-randall-the-feeling-of-the-holidays-december-11-12-13-showtimes-vary-by-day/",
-  "ticket_url": null,
-  "price": null,
-  "source": "html",
-  "needs_manual": true
- },
- {
-  "venue": "Dawson Street Pub",
-  "title": "Pachyderm, Denim Dennis, and The Parameters",
-  "subtitle": null,
-  "date": "2026-12-12",
-  "show_time": null,
-  "doors_time": null,
-  "set_times": [],
-  "url": "http://beta.dawsonstreetpub.com/index.php",
-  "ticket_url": null,
-  "price": null,
-  "source": "html",
-  "needs_manual": true
- },
- {
-  "venue": "SOUTH Jazz Club",
-  "title": "Sounds of April & Randall: The Feeling of the Holidays",
-  "subtitle": null,
-  "date": "2026-12-12",
-  "show_time": null,
-  "doors_time": null,
-  "set_times": [],
-  "url": "https://www.southjazzkitchen.com/event/sounds-of-april-randall-the-feeling-of-the-holidays-december-11-12-13-showtimes-vary-by-day/",
-  "ticket_url": null,
-  "price": null,
-  "source": "html",
-  "needs_manual": true
- },
- {
-  "venue": "SOUTH Jazz Club",
-  "title": "Sounds of April & Randall: The Feeling of the Holidays",
-  "subtitle": null,
-  "date": "2026-12-13",
-  "show_time": null,
-  "doors_time": null,
-  "set_times": [],
-  "url": "https://www.southjazzkitchen.com/event/sounds-of-april-randall-the-feeling-of-the-holidays-december-11-12-13-showtimes-vary-by-day/",
-  "ticket_url": null,
-  "price": null,
-  "source": "html",
-  "needs_manual": true
- },
- {
   "venue": "Dawson Street Pub",
   "title": "Sales/Ripley Duo",
   "subtitle": null,
@@ -1682,6 +1626,23 @@
   "room": "The Washington House"
  },
  {
+  "venue": "SOUTH Jazz Club",
+  "title": "The One People Band with Eric Wortham & Zeek Burse",
+  "subtitle": null,
+  "date": "2027-01-22",
+  "show_time": "19:00",
+  "doors_time": null,
+  "set_times": [
+   "19:00",
+   "21:30"
+  ],
+  "url": "https://www.southjazzkitchen.com/event/the-one-people-band-with-eric-wortham-zeek-burse-fri-sat-sun-jan-22-24-showtimes-vary-by-day/",
+  "ticket_url": null,
+  "price": null,
+  "source": "html-detail",
+  "needs_manual": false
+ },
+ {
   "venue": "Parx Casino",
   "title": "Ashanti",
   "subtitle": null,
@@ -1742,6 +1703,23 @@
   "room": "Xlounge"
  },
  {
+  "venue": "SOUTH Jazz Club",
+  "title": "The One People Band with Eric Wortham & Zeek Burse",
+  "subtitle": null,
+  "date": "2027-01-23",
+  "show_time": "19:00",
+  "doors_time": null,
+  "set_times": [
+   "19:00",
+   "21:30"
+  ],
+  "url": "https://www.southjazzkitchen.com/event/the-one-people-band-with-eric-wortham-zeek-burse-fri-sat-sun-jan-22-24-showtimes-vary-by-day/",
+  "ticket_url": null,
+  "price": null,
+  "source": "html-detail",
+  "needs_manual": false
+ },
+ {
   "venue": "Parx Casino",
   "title": "Almost Queen",
   "subtitle": "A Tribute To Queen",
@@ -1800,6 +1778,23 @@
   "source": "html",
   "needs_manual": false,
   "room": "Sellersville Theater 1894"
+ },
+ {
+  "venue": "SOUTH Jazz Club",
+  "title": "The One People Band with Eric Wortham & Zeek Burse",
+  "subtitle": null,
+  "date": "2027-01-24",
+  "show_time": "18:00",
+  "doors_time": null,
+  "set_times": [
+   "18:00",
+   "20:30"
+  ],
+  "url": "https://www.southjazzkitchen.com/event/the-one-people-band-with-eric-wortham-zeek-burse-fri-sat-sun-jan-22-24-showtimes-vary-by-day/",
+  "ticket_url": null,
+  "price": null,
+  "source": "html-detail",
+  "needs_manual": false
  },
  {
   "venue": "Sellersville Theater",
@@ -4347,65 +4342,5 @@
   "source": "html",
   "needs_manual": false,
   "room": "TD Pavilion"
- },
- {
-  "venue": "The Queen",
-  "title": "Future Stars Showcase",
-  "subtitle": null,
-  "date": "2027-12-13",
-  "show_time": "12:30",
-  "doors_time": "12:00",
-  "set_times": [],
-  "url": "https://thequeenwilmington.com/events/future-stars-showcase/",
-  "ticket_url": "https://www.ticketmaster.com/future-stars-showcase-wilmington-delaware-12-13-2026/event/0200657B7DC72C15",
-  "price": null,
-  "source": "html",
-  "needs_manual": false,
-  "room": "The Crown"
- },
- {
-  "venue": "Sellersville Theater",
-  "title": "The Kingston Trio",
-  "subtitle": null,
-  "date": "2027-12-13",
-  "show_time": "14:00",
-  "doors_time": "13:30",
-  "set_times": [],
-  "url": "https://www.st94.com/events/the-kingston-trio-3/",
-  "ticket_url": "https://www.etix.com/ticket/p/96145442/the-kingston-trio-sellersville-sellersville-theater-1894",
-  "price": "$39.5 to $72",
-  "source": "html",
-  "needs_manual": false,
-  "room": "Sellersville Theater 1894"
- },
- {
-  "venue": "The Queen",
-  "title": "Improvised Shakespeare Company",
-  "subtitle": null,
-  "date": "2027-12-13",
-  "show_time": "19:00",
-  "doors_time": "18:00",
-  "set_times": [],
-  "url": "https://thequeenwilmington.com/events/improvised-shakespeare-company/",
-  "ticket_url": "https://www.ticketmaster.com/improvised-shakespeare-company-wilmington-delaware-12-13-2026/event/0200655D848338F7",
-  "price": null,
-  "source": "html",
-  "needs_manual": false,
-  "room": "The Main Hall"
- },
- {
-  "venue": "Sellersville Theater",
-  "title": "Christmas with Rockapella",
-  "subtitle": null,
-  "date": "2027-12-13",
-  "show_time": "19:30",
-  "doors_time": "19:00",
-  "set_times": [],
-  "url": "https://www.st94.com/events/christmas-with-rockapella/",
-  "ticket_url": "https://www.etix.com/ticket/p/97171274/christmas-with-rockapella-sellersville-sellersville-theater-1894",
-  "price": "$29.5 to $76.5",
-  "source": "html",
-  "needs_manual": false,
-  "room": "Sellersville Theater 1894"
  }
 ]
