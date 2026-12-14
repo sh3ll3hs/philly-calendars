@@ -83,12 +83,6 @@
   "time": "20:00",
   "url": "https://www.etix.com/ticket/p/96778441/steven-page-formerly-of-barenaked-ladiesstevens-greetings-sellersville-sellersville-theater-1894?utm_source=hive&amp;utm_medium=email&amp;utm_campaign=hive_email_id_598004_steven-page-date-correction&amp;h_sid=04dbb99a25-1b7357ce9a5e0d727e2f3b98&amp;h_slt=eyJoaXZlX3VzZXJfaWQiOjEwMDUxMTkyMiwiaGFzaCI6IjQzMmYxYjU4Nzg0MWFiMyJ9"
  },
- "510885": {
-  "checked": "2026-11-08",
-  "source": "jsonld",
-  "time": "20:00",
-  "url": "https://johnnybrendas.com/event/strand-of-oaks-solo/johnny-brendas/philadelphia-pennsylvania/"
- },
  "511600": {
   "checked": "2026-11-08",
   "source": "venue-site:thefillmorephilly.com (name match)",
@@ -695,18 +689,6 @@
   "time": "18:00",
   "url": "https://www.st94.com/events/the-land-of-ozz-the-ultimate-ozzy-osbourne-experience-6-pm-2/"
  },
- "516491": {
-  "checked": "2026-11-08",
-  "source": "venue-site:118northwayne.com",
-  "time": "15:00",
-  "url": "https://www.tixr.com/groups/118north/events/vahe-sarkissian-208458"
- },
- "516493": {
-  "checked": "2026-11-08",
-  "source": "venue-site:118northwayne.com",
-  "time": "19:30",
-  "url": "https://www.tixr.com/groups/118north/events/fireside-collective-204003"
- },
  "516497": {
   "checked": "2026-11-08",
   "source": "venue-site:118northwayne.com",
@@ -772,12 +754,6 @@
   "source": "venue-site:118northwayne.com",
   "time": "16:00",
   "url": "https://www.tixr.com/groups/118north/events/db-lambert-link-hansen-213653"
- },
- "516546": {
-  "checked": "2026-11-08",
-  "source": "jsonld",
-  "time": "19:30",
-  "url": "https://dice.fm/partner/tickets/event/nvr2e8-lady-radiator-13th-dec-ukie-club-philadelphia-tickets?dice_id=10624678&amp;dice_channel=web&amp;dice_tags=organic&amp;dice_campaign=DICE&amp;dice_feature=mio_marketing&amp;_branch_match_id=1427047065559758097&amp;utm_source=web&amp;utm_campaign=DICE&amp;utm_medium=mio_marketing&amp;_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1fc1MTY3MkpNTk1NMbWvK0pNSy0qysxLj08qyi8vTi2yDU5MSyzKBAA7Tr5NOwAAAA%3D%3D&amp;lng=en-US"
  },
  "516548": {
   "checked": "2026-11-08",
@@ -870,7 +846,7 @@
   "url": "https://pennlivearts.org/event/MarsalisReeves"
  },
  "516782": {
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "source": "no-time-found",
   "time": null,
   "url": "https://pennlivearts.org/event/123Andres"
@@ -888,7 +864,7 @@
   "url": "https://pennlivearts.org/event/Mambazo2027"
  },
  "516789": {
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "source": "no-time-found",
   "time": null,
   "url": "https://pennlivearts.org/event/123Andres-CF"
@@ -1084,12 +1060,6 @@
   "source": "jsonld",
   "time": "19:30",
   "url": "https://www.chrisjazzcafe.com/events/146959"
- },
- "516926": {
-  "checked": "2026-11-10",
-  "source": "jsonld",
-  "time": "19:30",
-  "url": "https://tickets.citywinery.com/event/mickey-guyton-friends-holiday-tour-h4amc0?_gl=1*x2iofz*_gcl_au*NjkzMTYxMTQwLjE3OTAwNDAxODguLS4tLjE3OTAwNDAxODguMTYzOTQyNTY3Ni4xNzk0Mjg3MTQ2LjE3OTQyODg4MTI.*_ga*MTExNTcwNDMwOS4xNzgxOTIyMTQ4*_ga_4QGPZ6P9NP*czE3OTQyODcxNDUkbzEzJGcxJHQxNzk0Mjg4ODEyJGo1OCRsMCRoODg1MTgyNTM2"
  },
  "516928": {
   "checked": "2026-11-10",
@@ -1768,24 +1738,6 @@
   "source": "show",
   "time": "13:00",
   "url": "https://r5productions.com/event/first-day-back-2/the-rotunda/"
- },
- "518279": {
-  "checked": "2026-11-18",
-  "source": "venue-site:aeg:Union Transfer",
-  "time": "19:00",
-  "url": "https://www.axs.com/events/1526701/the-bouncing-souls-tickets?skin=uniontransfer&amp;_gl=1*vrcx4z*_gcl_au*MjE0NTc4MDg4NC4xNzkyNTMzNDkz"
- },
- "518281": {
-  "checked": "2026-11-18",
-  "source": "blocked-site",
-  "time": null,
-  "url": "https://www.axs.com/events/1607350/big-bad-voodoo-daddy-tickets?skin=keswick&amp;_gl=1*bu1irq*_gcl_au*MjE0NTc4MDg4NC4xNzkyNTMzNDkz"
- },
- "518314": {
-  "checked": "2026-12-09",
-  "source": "http:403",
-  "time": null,
-  "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fjesse-malin-asbury-park-new-jersey-12-13-2026%2Fevent%2F00006550D097E9B9%3Futm_content%3Dhotevent&amp;utm_medium=affiliate&amp;utm_source=jambase"
  },
  "518315": {
   "checked": "2026-12-09",
@@ -3161,12 +3113,6 @@
   "time": "20:00",
   "url": "https://www.axs.com/events/1655897/shygirl-tickets?cid=usaffjambase"
  },
- "518738": {
-  "checked": "2026-11-19",
-  "source": "venue-site:milkboyphilly.com (name match)",
-  "time": "19:30",
-  "url": "https://www.tixr.com/groups/milkboy/events/atomic-life-lamacchia-209112?utm_campaign=jambase&amp;utm_source=jambase"
- },
  "518739": {
   "checked": "2026-11-19",
   "source": "venue-site:milkboyphilly.com",
@@ -3845,12 +3791,6 @@
   "time": null,
   "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fsouthall-hills-and-valleys-tour-allentown-pennsylvania-04-25-2027%2Fevent%2F3000656DA13853D2&amp;utm_medium=affiliate&amp;utm_source=jambase"
  },
- "518898": {
-  "checked": "2026-12-10",
-  "source": "http:403",
-  "time": null,
-  "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Froa-reading-pennsylvania-12-13-2026%2Fevent%2F0200651CA9094DAC%3Futm_content%3Dhotevent&amp;utm_medium=affiliate&amp;utm_source=jambase"
- },
  "518899": {
   "checked": "2026-12-10",
   "source": "http:403",
@@ -3874,12 +3814,6 @@
   "source": "http:403",
   "time": null,
   "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fmatthew-west-jesus-is-king-tour-reading-pennsylvania-04-30-2027%2Fevent%2F02006539C75C1628&amp;utm_medium=affiliate&amp;utm_source=jambase"
- },
- "518906": {
-  "checked": "2026-12-10",
-  "source": "http:403",
-  "time": null,
-  "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fthe-early-november-lititz-pennsylvania-12-13-2026%2Fevent%2F020064C3B23CDC7B&amp;utm_medium=affiliate&amp;utm_source=jambase"
  },
  "518907": {
   "checked": "2026-12-10",
@@ -3946,18 +3880,6 @@
   "source": "jsonld",
   "time": "18:00",
   "url": "https://link.dice.fm/t77c61c2abd1?utm_source=jambase"
- },
- "518939": {
-  "checked": "2026-11-19",
-  "source": "venue-site:Sellersville Theater (name match)",
-  "time": "14:00",
-  "url": "https://etix.prf.hn/click/camref:1101lGKCg/destination:https://www.etix.com/ticket/p/96145442/the-kingston-trio-sellersville-sellersville-theater-1894"
- },
- "518940": {
-  "checked": "2026-11-19",
-  "source": "venue-site:Sellersville Theater (name match)",
-  "time": "19:30",
-  "url": "https://etix.prf.hn/click/camref:1101lGKCg/destination:https://www.etix.com/ticket/p/97171274/christmas-with-rockapella-sellersville-sellersville-theater-1894?utm_source=jambase"
  },
  "518941": {
   "checked": "2026-11-19",
@@ -4733,12 +4655,6 @@
   "time": "19:00",
   "url": "https://kungfunecktie.com/event/trey-magnifique-chaki-the-funk-wizard/kung-fu-necktie/philadelphia-pennsylvania/"
  },
- "519438": {
-  "checked": "2026-11-23",
-  "source": "venue-site:milkboyphilly.com",
-  "time": "19:30",
-  "url": "https://www.tixr.com/groups/milkboy/events/held-atomic-life-209112"
- },
  "519451": {
   "checked": "2026-11-23",
   "source": "venue-site:milkboyphilly.com",
@@ -4752,45 +4668,45 @@
   "url": "https://newhopewinery.com/event/mary-fahl-former-lead-singer-of-october-project/"
  },
  "519464": {
-  "checked": "2026-12-07",
-  "source": "http:530",
-  "time": null,
+  "checked": "2026-12-14",
+  "source": "jsonld",
+  "time": "19:00",
   "url": "https://www.ticketweb.com/event/unless-sunstroke-hisself-nikki-lopez-philly-tickets/14392264"
  },
  "519466": {
-  "checked": "2026-12-07",
-  "source": "http:530",
-  "time": null,
+  "checked": "2026-12-14",
+  "source": "jsonld",
+  "time": "19:00",
   "url": "https://www.ticketweb.com/event/the-ritualists-jesse-jordan-flock-nikki-lopez-philly-tickets/14451604"
  },
  "519468": {
-  "checked": "2026-12-07",
-  "source": "http:530",
-  "time": null,
+  "checked": "2026-12-14",
+  "source": "jsonld",
+  "time": "18:00",
   "url": "https://www.ticketweb.com/event/brooke-falls-rilith-zivio-nikki-lopez-philly-tickets/14452004"
  },
  "519470": {
-  "checked": "2026-12-07",
-  "source": "http:530",
-  "time": null,
+  "checked": "2026-12-14",
+  "source": "jsonld",
+  "time": "20:00",
   "url": "https://www.ticketweb.com/event/ravagers-spit-shine-nikki-lopez-philly-tickets/14428284"
  },
  "519472": {
-  "checked": "2026-12-07",
-  "source": "http:530",
-  "time": null,
+  "checked": "2026-12-14",
+  "source": "jsonld",
+  "time": "19:00",
   "url": "https://www.ticketweb.com/event/duunes-nikki-lopez-philly-tickets/14405074"
  },
  "519474": {
-  "checked": "2026-12-07",
-  "source": "http:530",
-  "time": null,
+  "checked": "2026-12-14",
+  "source": "jsonld",
+  "time": "19:00",
   "url": "https://www.ticketweb.com/event/tender-misfit-nikki-lopez-philly-tickets/15049443"
  },
  "519476": {
-  "checked": "2026-12-07",
-  "source": "http:530",
-  "time": null,
+  "checked": "2026-12-14",
+  "source": "jsonld",
+  "time": "18:30",
   "url": "https://www.ticketweb.com/event/never-easy-wayside-postdrome-nikki-lopez-philly-tickets/14319944"
  },
  "519723": {
@@ -4919,12 +4835,6 @@
   "time": "19:30",
   "url": "https://silkcityphilly.com/events/uncle-strut/"
  },
- "520082": {
-  "checked": "2026-12-13",
-  "source": "no-time-found",
-  "time": null,
-  "url": "https://www.southjazzkitchen.com/event/sounds-of-april-randall-the-feeling-of-the-holidays-december-11-12-13-showtimes-vary-by-day/"
- },
  "520084": {
   "checked": "2026-12-13",
   "source": "no-time-found",
@@ -4961,23 +4871,11 @@
   "time": null,
   "url": "https://www.southjazzkitchen.com/event/nasir-dickerson-presents-a-kwanzaa-celebration-experience-bridging-the-black-diaspora-discipline-and-jazz-expression-dec-26-27-showtimes-vary-by-day/"
  },
- "520108": {
-  "checked": "2026-11-29",
-  "source": "jsonld",
-  "time": "15:00",
-  "url": "https://events.humanitix.com/duke-of-december-with-john-viscardi-and-lady-alma"
- },
  "520172": {
   "checked": "2026-11-30",
   "source": "show",
   "time": "19:00",
   "url": "https://highmarkmann.org/events/2027-06-04/two-friends"
- },
- "520196": {
-  "checked": "2026-11-30",
-  "source": "venue-site:The Queen",
-  "time": "12:30",
-  "url": "https://www.ticketmaster.com/future-stars-showcase-wilmington-delaware-12-13-2026/event/0200657B7DC72C15"
  },
  "520198": {
   "checked": "2026-11-30",
@@ -5040,128 +4938,128 @@
   "url": "https://www.ticketmaster.com/the-dead-milkmen-wilmington-delaware-04-10-2027/event/02006562A16357A5"
  },
  "520229": {
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "source": "no-time-found",
   "time": null,
   "url": "https://www.timerestaurant.net/copy-of-music-events"
  },
  "520231": {
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "source": "no-time-found",
   "time": null,
   "url": "https://www.timerestaurant.net/copy-of-music-events"
  },
  "520233": {
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "source": "no-time-found",
   "time": null,
   "url": "https://www.timerestaurant.net/copy-of-music-events"
  },
  "520235": {
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "source": "no-time-found",
   "time": null,
   "url": "https://www.timerestaurant.net/copy-of-music-events"
  },
  "520237": {
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "source": "no-time-found",
   "time": null,
   "url": "https://www.timerestaurant.net/copy-of-music-events"
  },
  "520239": {
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "source": "no-time-found",
   "time": null,
   "url": "https://www.timerestaurant.net/copy-of-music-events"
  },
  "520241": {
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "source": "no-time-found",
   "time": null,
   "url": "https://www.timerestaurant.net/copy-of-music-events"
  },
  "520243": {
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "source": "no-time-found",
   "time": null,
   "url": "https://www.timerestaurant.net/copy-of-music-events"
  },
  "520245": {
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "source": "no-time-found",
   "time": null,
   "url": "https://www.timerestaurant.net/copy-of-music-events"
  },
  "520247": {
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "source": "no-time-found",
   "time": null,
   "url": "https://www.timerestaurant.net/copy-of-music-events"
  },
  "520249": {
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "source": "no-time-found",
   "time": null,
   "url": "https://www.timerestaurant.net/copy-of-music-events"
  },
  "520251": {
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "source": "no-time-found",
   "time": null,
   "url": "https://www.timerestaurant.net/copy-of-music-events"
  },
  "520253": {
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "source": "no-time-found",
   "time": null,
   "url": "https://www.timerestaurant.net/copy-of-music-events"
  },
  "520255": {
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "source": "no-time-found",
   "time": null,
   "url": "https://www.timerestaurant.net/copy-of-music-events"
  },
  "520257": {
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "source": "no-time-found",
   "time": null,
   "url": "https://www.timerestaurant.net/copy-of-music-events"
  },
  "520259": {
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "source": "no-time-found",
   "time": null,
   "url": "https://www.timerestaurant.net/copy-of-music-events"
  },
  "520261": {
-  "checked": "2026-12-07",
-  "source": "http:429",
+  "checked": "2026-12-14",
+  "source": "no-time-found",
   "time": null,
   "url": "https://www.timerestaurant.net/copy-of-music-events"
  },
  "520263": {
-  "checked": "2026-12-07",
-  "source": "http:429",
+  "checked": "2026-12-14",
+  "source": "no-time-found",
   "time": null,
   "url": "https://www.timerestaurant.net/copy-of-music-events"
  },
  "520265": {
-  "checked": "2026-12-07",
-  "source": "http:429",
+  "checked": "2026-12-14",
+  "source": "no-time-found",
   "time": null,
   "url": "https://www.timerestaurant.net/copy-of-music-events"
  },
  "520267": {
-  "checked": "2026-12-07",
-  "source": "http:429",
+  "checked": "2026-12-14",
+  "source": "no-time-found",
   "time": null,
   "url": "https://www.timerestaurant.net/copy-of-music-events"
  },
  "520269": {
-  "checked": "2026-12-07",
-  "source": "http:429",
+  "checked": "2026-12-14",
+  "source": "no-time-found",
   "time": null,
   "url": "https://www.timerestaurant.net/copy-of-music-events"
  },
@@ -5182,12 +5080,6 @@
   "source": "jsonld",
   "time": "19:30",
   "url": "https://events.ticketleap.com/tickets/kellycenter/bench-stealers-01222027"
- },
- "520304": {
-  "checked": "2026-11-30",
-  "source": "blocked-site",
-  "time": null,
-  "url": "https://www.instagram.com/p/Df-F9JslWAw/?img_index=1"
  },
  "520412": {
   "checked": "2026-11-30",
@@ -5226,7 +5118,7 @@
   "url": "https://www.livenation.com/venue/KovZpZAEAIEA/freedom-mortgage-pavilion-events"
  },
  "520452": {
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "source": "http:406",
   "time": null,
   "url": "https://www.xfinitymobilearena.com/events/detail/def-leppard-and-goo-goo-dolls"

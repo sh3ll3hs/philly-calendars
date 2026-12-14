@@ -1902,7 +1902,7 @@
   },
   "181821|2026-12-15": {
    "branch": "Parkway Central Library",
-   "category": null,
+   "category": 1,
    "desc": "Stop by the Art Department between 12 and 2pm to work on collage, drawing, painting and more in this self-led, informal art making group! Art supplies are available any time the Art Department is open. Our community collage station has scissors, glue and lots of paper and magazines donated especially for the purpose of collage making. We also have drawing and watercolor supplies available upon request at the reference desk. \n A note about magazines: Our collage materials are donated; we do not\u2026",
    "id": "181821",
    "start": "2026-12-15T12:00:00",
@@ -6849,6 +6849,16 @@
    "timed": true,
    "title": "Changing Careers and Transferable Skills",
    "url": "https://libwww.freelibrary.org/calendar/event/185031"
+  },
+  "185033|2026-12-15": {
+   "branch": "Parkway Central Library",
+   "category": null,
+   "desc": "Join our dynamic and interactive workshop designed to harness the power of AI in elevating your job search strategy. Learn how to comfortably use AI tools to craft tailored resumes, compelling cover letters, and standout LinkedIn profiles. This hands-on session offers practical, real-world exercises that will engage participants from start to finish. Expect to leave with a deep understanding of AI applications and the confidence to navigate the modern job market effectively.\n To join, please\u2026",
+   "id": "185033",
+   "start": "2026-12-15T12:00:00",
+   "timed": true,
+   "title": "Leveraging AI for Job Search Success",
+   "url": "https://libwww.freelibrary.org/calendar/event/185033"
   },
   "185035|2026-12-02": {
    "branch": "Parkway Central Library",
@@ -17311,5 +17321,5 @@
    "url": "https://libwww.freelibrary.org/calendar/event/187165"
   }
  },
- "last_run": "2026-12-13T02:34:39.678303+00:00"
+ "last_run": "2026-12-14T02:26:10.099622+00:00"
 }

@@ -56,36 +56,6 @@
   "needs_manual": true
  },
  {
-  "venue": "The Queen",
-  "title": "Future Stars Showcase",
-  "subtitle": null,
-  "date": "2026-12-13",
-  "show_time": "12:30",
-  "doors_time": "12:00",
-  "set_times": [],
-  "url": "https://thequeenwilmington.com/events/future-stars-showcase/",
-  "ticket_url": "https://www.ticketmaster.com/future-stars-showcase-wilmington-delaware-12-13-2026/event/0200657B7DC72C15",
-  "price": null,
-  "source": "html",
-  "needs_manual": false,
-  "room": "The Crown"
- },
- {
-  "venue": "Sellersville Theater",
-  "title": "The Kingston Trio",
-  "subtitle": null,
-  "date": "2026-12-13",
-  "show_time": "14:00",
-  "doors_time": "13:30",
-  "set_times": [],
-  "url": "https://www.st94.com/events/the-kingston-trio-3/",
-  "ticket_url": "https://www.etix.com/ticket/p/96145442/the-kingston-trio-sellersville-sellersville-theater-1894",
-  "price": "$39.5 to $72",
-  "source": "html",
-  "needs_manual": false,
-  "room": "Sellersville Theater 1894"
- },
- {
   "venue": "Dawson Street Pub",
   "title": "Sales/Ripley Duo",
   "subtitle": null,
@@ -98,36 +68,6 @@
   "price": null,
   "source": "html",
   "needs_manual": false
- },
- {
-  "venue": "The Queen",
-  "title": "Improvised Shakespeare Company",
-  "subtitle": null,
-  "date": "2026-12-13",
-  "show_time": "19:00",
-  "doors_time": "18:00",
-  "set_times": [],
-  "url": "https://thequeenwilmington.com/events/improvised-shakespeare-company/",
-  "ticket_url": "https://www.ticketmaster.com/improvised-shakespeare-company-wilmington-delaware-12-13-2026/event/0200655D848338F7",
-  "price": null,
-  "source": "html",
-  "needs_manual": false,
-  "room": "The Main Hall"
- },
- {
-  "venue": "Sellersville Theater",
-  "title": "Christmas with Rockapella",
-  "subtitle": null,
-  "date": "2026-12-13",
-  "show_time": "19:30",
-  "doors_time": "19:00",
-  "set_times": [],
-  "url": "https://www.st94.com/events/christmas-with-rockapella/",
-  "ticket_url": "https://www.etix.com/ticket/p/97171274/christmas-with-rockapella-sellersville-sellersville-theater-1894",
-  "price": "$29.5 to $76.5",
-  "source": "html",
-  "needs_manual": false,
-  "room": "Sellersville Theater 1894"
  },
  {
   "venue": "Sellersville Theater",
@@ -1196,6 +1136,20 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "SOUTH Jazz Club",
+  "title": "Emily Braden: Soul in the Songbook",
+  "subtitle": null,
+  "date": "2027-01-08",
+  "show_time": null,
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.southjazzkitchen.com/event/emily-braden-soul-in-the-songbook-fri-sat-sun-jan-8-10-showtimes-vary-by-day/",
+  "ticket_url": null,
+  "price": null,
+  "source": "html",
+  "needs_manual": true
+ },
+ {
   "venue": "Sellersville Theater",
   "title": "Beer Tasting: Broad Street Brewing",
   "subtitle": null,
@@ -1239,6 +1193,20 @@
   "source": "json",
   "needs_manual": false,
   "room": "360"
+ },
+ {
+  "venue": "SOUTH Jazz Club",
+  "title": "Emily Braden: Soul in the Songbook",
+  "subtitle": null,
+  "date": "2027-01-09",
+  "show_time": null,
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.southjazzkitchen.com/event/emily-braden-soul-in-the-songbook-fri-sat-sun-jan-8-10-showtimes-vary-by-day/",
+  "ticket_url": null,
+  "price": null,
+  "source": "html",
+  "needs_manual": true
  },
  {
   "venue": "Dawson Street Pub",
@@ -1298,6 +1266,20 @@
   "source": "json",
   "needs_manual": false,
   "room": "360"
+ },
+ {
+  "venue": "SOUTH Jazz Club",
+  "title": "Emily Braden: Soul in the Songbook",
+  "subtitle": null,
+  "date": "2027-01-10",
+  "show_time": null,
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.southjazzkitchen.com/event/emily-braden-soul-in-the-songbook-fri-sat-sun-jan-8-10-showtimes-vary-by-day/",
+  "ticket_url": null,
+  "price": null,
+  "source": "html",
+  "needs_manual": true
  },
  {
   "venue": "Sellersville Theater",
@@ -1390,6 +1372,20 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "SOUTH Jazz Club",
+  "title": "Majid Khaliq: Have Breath, Will String featuring Saniyyah",
+  "subtitle": null,
+  "date": "2027-01-15",
+  "show_time": null,
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.southjazzkitchen.com/event/majid-khaliq-have-breath-will-string-featuring-saniyyah-fri-sat-sun-jan-15-17-showtimes-vary-by-day/",
+  "ticket_url": null,
+  "price": null,
+  "source": "html",
+  "needs_manual": true
+ },
+ {
   "venue": "Parx Casino",
   "title": "Pete Holmes",
   "subtitle": "We’re Having Fun Tour!",
@@ -1443,6 +1439,20 @@
   "doors_time": null,
   "set_times": [],
   "url": "http://beta.dawsonstreetpub.com/index.php",
+  "ticket_url": null,
+  "price": null,
+  "source": "html",
+  "needs_manual": true
+ },
+ {
+  "venue": "SOUTH Jazz Club",
+  "title": "Majid Khaliq: Have Breath, Will String featuring Saniyyah",
+  "subtitle": null,
+  "date": "2027-01-16",
+  "show_time": null,
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.southjazzkitchen.com/event/majid-khaliq-have-breath-will-string-featuring-saniyyah-fri-sat-sun-jan-15-17-showtimes-vary-by-day/",
   "ticket_url": null,
   "price": null,
   "source": "html",
@@ -1507,6 +1517,20 @@
   "source": "json",
   "needs_manual": false,
   "room": "360"
+ },
+ {
+  "venue": "SOUTH Jazz Club",
+  "title": "Majid Khaliq: Have Breath, Will String featuring Saniyyah",
+  "subtitle": null,
+  "date": "2027-01-17",
+  "show_time": null,
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.southjazzkitchen.com/event/majid-khaliq-have-breath-will-string-featuring-saniyyah-fri-sat-sun-jan-15-17-showtimes-vary-by-day/",
+  "ticket_url": null,
+  "price": null,
+  "source": "html",
+  "needs_manual": true
  },
  {
   "venue": "Sellersville Theater",
@@ -4323,5 +4347,65 @@
   "source": "html",
   "needs_manual": false,
   "room": "TD Pavilion"
+ },
+ {
+  "venue": "The Queen",
+  "title": "Future Stars Showcase",
+  "subtitle": null,
+  "date": "2027-12-13",
+  "show_time": "12:30",
+  "doors_time": "12:00",
+  "set_times": [],
+  "url": "https://thequeenwilmington.com/events/future-stars-showcase/",
+  "ticket_url": "https://www.ticketmaster.com/future-stars-showcase-wilmington-delaware-12-13-2026/event/0200657B7DC72C15",
+  "price": null,
+  "source": "html",
+  "needs_manual": false,
+  "room": "The Crown"
+ },
+ {
+  "venue": "Sellersville Theater",
+  "title": "The Kingston Trio",
+  "subtitle": null,
+  "date": "2027-12-13",
+  "show_time": "14:00",
+  "doors_time": "13:30",
+  "set_times": [],
+  "url": "https://www.st94.com/events/the-kingston-trio-3/",
+  "ticket_url": "https://www.etix.com/ticket/p/96145442/the-kingston-trio-sellersville-sellersville-theater-1894",
+  "price": "$39.5 to $72",
+  "source": "html",
+  "needs_manual": false,
+  "room": "Sellersville Theater 1894"
+ },
+ {
+  "venue": "The Queen",
+  "title": "Improvised Shakespeare Company",
+  "subtitle": null,
+  "date": "2027-12-13",
+  "show_time": "19:00",
+  "doors_time": "18:00",
+  "set_times": [],
+  "url": "https://thequeenwilmington.com/events/improvised-shakespeare-company/",
+  "ticket_url": "https://www.ticketmaster.com/improvised-shakespeare-company-wilmington-delaware-12-13-2026/event/0200655D848338F7",
+  "price": null,
+  "source": "html",
+  "needs_manual": false,
+  "room": "The Main Hall"
+ },
+ {
+  "venue": "Sellersville Theater",
+  "title": "Christmas with Rockapella",
+  "subtitle": null,
+  "date": "2027-12-13",
+  "show_time": "19:30",
+  "doors_time": "19:00",
+  "set_times": [],
+  "url": "https://www.st94.com/events/christmas-with-rockapella/",
+  "ticket_url": "https://www.etix.com/ticket/p/97171274/christmas-with-rockapella-sellersville-sellersville-theater-1894",
+  "price": "$29.5 to $76.5",
+  "source": "html",
+  "needs_manual": false,
+  "room": "Sellersville Theater 1894"
  }
 ]
