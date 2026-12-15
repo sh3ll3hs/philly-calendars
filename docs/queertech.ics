@@ -25,21 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f11bfdd66d7bdc7be9251cc09f74d3a6f64af3f0@combined.philly-calendars
-DTSTAMP:20261214T142803Z
-DTSTART;TZID=America/New_York:20261214T230000
-DTEND;TZID=America/New_York:20261215T010000
-SUMMARY:Quarterly Global Webinar: APAC Focus
-LOCATION:Online
-DESCRIPTION:Partner Exclusive\, Webinar\n\nSource: Out & Equal\nEvent page:
-  https://outandequal.org/event/q4-global-webinar-apac-focus-2026/\nRSVP: o
- n the event page
-URL:https://outandequal.org/event/q4-global-webinar-apac-focus-2026/
-CATEGORIES:Out & Equal
-END:VEVENT
-BEGIN:VEVENT
 UID:d6e8e6acf05e5510bbf987c67f11a83b218f1917@combined.philly-calendars
-DTSTAMP:20261214T142803Z
+DTSTAMP:20261215T081327Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:IBA Holiday Party!
@@ -53,7 +40,7 @@ CATEGORIES:Independence Business Alliance (Philadelphia LGBTQ+ chamber)
 END:VEVENT
 BEGIN:VEVENT
 UID:1282e8df47bb78bf994ff8ab0bbee8270034b4f1@combined.philly-calendars
-DTSTAMP:20261214T142803Z
+DTSTAMP:20261215T081327Z
 DTSTART;TZID=America/New_York:20261215T100000
 DTEND;TZID=America/New_York:20261215T120000
 SUMMARY:Quarterly Global Webinar: LATAM Focus
@@ -66,7 +53,7 @@ CATEGORIES:Out & Equal
 END:VEVENT
 BEGIN:VEVENT
 UID:ba7fe9a59cb39abfd6823cf0461c546a3709f668@combined.philly-calendars
-DTSTAMP:20261214T142803Z
+DTSTAMP:20261215T081327Z
 DTSTART;TZID=America/New_York:20261215T190000
 DTEND;TZID=America/New_York:20261215T210000
 SUMMARY:Out in Tech NY x Automattic Holiday Social
@@ -79,7 +66,7 @@ CATEGORIES:Out in Tech
 END:VEVENT
 BEGIN:VEVENT
 UID:fbd8c8a39decb4c11320ac771527df917ef4008b@combined.philly-calendars
-DTSTAMP:20261214T142803Z
+DTSTAMP:20261215T081327Z
 DTSTART;TZID=America/New_York:20261215T193000
 DTEND;TZID=America/New_York:20261215T213000
 SUMMARY:Out in Tech Denver | December Monthly Mixer
@@ -91,7 +78,7 @@ CATEGORIES:Out in Tech
 END:VEVENT
 BEGIN:VEVENT
 UID:b296562eda2cc851e75a4d6422837cb76a09af16@combined.philly-calendars
-DTSTAMP:20261214T142803Z
+DTSTAMP:20261215T081327Z
 DTSTART;TZID=America/New_York:20261215T200000
 DTEND;TZID=America/New_York:20261215T220000
 SUMMARY:Out in Tech Austin | Monthly Mixer 2026
@@ -106,7 +93,7 @@ CATEGORIES:Out in Tech
 END:VEVENT
 BEGIN:VEVENT
 UID:816fa6d819f4a032036cd637a4ef880f7221acb0@combined.philly-calendars
-DTSTAMP:20261214T142803Z
+DTSTAMP:20261215T081327Z
 DTSTART;TZID=America/New_York:20261217T120000
 DTEND;TZID=America/New_York:20261217T143000
 SUMMARY:Out in Tech Amsterdam | Third Thursdays
@@ -121,7 +108,7 @@ CATEGORIES:Out in Tech
 END:VEVENT
 BEGIN:VEVENT
 UID:e16354e92b3b8ed90f106df8abc2f8b17de6bdf6@combined.philly-calendars
-DTSTAMP:20261214T142803Z
+DTSTAMP:20261215T081327Z
 DTSTART;TZID=America/New_York:20261217T180000
 DTEND;TZID=America/New_York:20261217T200000
 SUMMARY:New York City: Annual Holiday Happy Hour
@@ -138,7 +125,7 @@ CATEGORIES:Build Out Alliance
 END:VEVENT
 BEGIN:VEVENT
 UID:0d6c7e57fde1328a3d856f22e8bc0488f84c4e85@combined.philly-calendars
-DTSTAMP:20261214T142803Z
+DTSTAMP:20261215T081327Z
 DTSTART;TZID=America/New_York:20261217T180000
 DTEND;TZID=America/New_York:20261217T200000
 SUMMARY:Washington DC: Annual Holiday Celebration
@@ -156,7 +143,7 @@ CATEGORIES:Build Out Alliance
 END:VEVENT
 BEGIN:VEVENT
 UID:42991806ad943f9d07e750c8fd9d25b6eb5f065f@combined.philly-calendars
-DTSTAMP:20261214T142803Z
+DTSTAMP:20261215T081327Z
 DTSTART;TZID=America/New_York:20261217T210000
 DTEND;TZID=America/New_York:20261218T000000
 SUMMARY:Out in Tech PDX | December '26 Mixer
@@ -169,7 +156,7 @@ CATEGORIES:Out in Tech
 END:VEVENT
 BEGIN:VEVENT
 UID:70587e2ad9a902f7ff848f43ddbce81bc242ba59@combined.philly-calendars
-DTSTAMP:20261214T142803Z
+DTSTAMP:20261215T081327Z
 DTSTART;TZID=America/New_York:20270112T170000
 DTEND;TZID=America/New_York:20270112T190000
 SUMMARY:Networking Social for LGBTQ+ Professionals - Ft Lauderdale
@@ -184,7 +171,7 @@ CATEGORIES:Out Professionals
 END:VEVENT
 BEGIN:VEVENT
 UID:55b04e4db5b655caa9861dd9c1d55b4d089efa84@combined.philly-calendars
-DTSTAMP:20261214T142803Z
+DTSTAMP:20261215T081327Z
 DTSTART;TZID=America/New_York:20270112T173000
 DTEND;TZID=America/New_York:20270112T193000
 SUMMARY:Networking for the New Year: Making Connections That Matter
@@ -200,7 +187,7 @@ CATEGORIES:Independence Business Alliance (Philadelphia LGBTQ+ chamber)
 END:VEVENT
 BEGIN:VEVENT
 UID:811fce29d674676470e3884559aeba9d4464d791@combined.philly-calendars
-DTSTAMP:20261214T142803Z
+DTSTAMP:20261215T081327Z
 DTSTART;TZID=America/New_York:20270113T170000
 DTEND;TZID=America/New_York:20270113T180000
 SUMMARY:THRIVE 2027: Information Session
@@ -218,7 +205,7 @@ CATEGORIES:Pride at Work Canada
 END:VEVENT
 BEGIN:VEVENT
 UID:4a147a6054305c7a9232f7dfa5c0797db8a10994@combined.philly-calendars
-DTSTAMP:20261214T142803Z
+DTSTAMP:20261215T081327Z
 DTSTART;TZID=America/New_York:20270114T120000
 DTEND;TZID=America/New_York:20270114T140000
 SUMMARY:Signal Through the Noise January Webinar
@@ -231,8 +218,26 @@ URL:https://outandequal.org/event/signal-through-the-noise-january-webinar-
 CATEGORIES:Out & Equal
 END:VEVENT
 BEGIN:VEVENT
+UID:86284b3114d401ad59acc516788b873bda8356ba@combined.philly-calendars
+DTSTAMP:20261215T081327Z
+DTSTART;TZID=America/New_York:20270116T160000
+DTEND;TZID=America/New_York:20270116T170000
+SUMMARY:Chicago: Cosmic Bowling Social
+LOCATION:Waveland Bowl\, 3700 North Western Avenue Chicago\, Illinois\, 606
+ 18
+DESCRIPTION:The Chicago group is hosting an afternoon of cosmic bowling to 
+ keep spirits high through winter. Expect friendly competition\, fluorescen
+ t outfits\, and easy connection with fellow professionals.\n\nSource: Buil
+ d Out Alliance\nEvent page: https://buildoutalliance.org/upcoming-events/2
+ 027-01-chi-cosmic-bowling-social\nRSVP: https://www.eventbrite.com/e/cosmi
+ c-bowling-social-tickets-2006728766761
+URL:https://buildoutalliance.org/upcoming-events/2027-01-chi-cosmic-bowling
+ -social
+CATEGORIES:Build Out Alliance
+END:VEVENT
+BEGIN:VEVENT
 UID:422d1f277f71197961b7e42b6356f64428fe40db@combined.philly-calendars
-DTSTAMP:20261214T142803Z
+DTSTAMP:20261215T081327Z
 DTSTART;TZID=America/New_York:20270119T210000
 DTEND;TZID=America/New_York:20270119T230000
 SUMMARY:OutPro LGBTQ+ Networking - New Year\, New Connections - SF
@@ -248,7 +253,7 @@ CATEGORIES:Out Professionals
 END:VEVENT
 BEGIN:VEVENT
 UID:bf0adc9ba1e8cbfa11f4cfdafdfa23c7b56bc6c3@combined.philly-calendars
-DTSTAMP:20261214T142803Z
+DTSTAMP:20261215T081327Z
 DTSTART;TZID=America/New_York:20270120T180000
 DTEND;TZID=America/New_York:20270120T200000
 SUMMARY:OutPro Meaningful LGBTQ+ Networking - Philly
@@ -263,7 +268,7 @@ CATEGORIES:Out Professionals
 END:VEVENT
 BEGIN:VEVENT
 UID:3d46f091de97020a0a857caa9d1a45d470f066d1@combined.philly-calendars
-DTSTAMP:20261214T142803Z
+DTSTAMP:20261215T081327Z
 DTSTART;TZID=America/New_York:20270121T203000
 DTEND;TZID=America/New_York:20270122T000000
 SUMMARY:Greater Los Angeles: New Year\, New Connections
@@ -282,8 +287,28 @@ URL:https://buildoutalliance.org/upcoming-events/2027-01-la-newyearnewconne
 CATEGORIES:Build Out Alliance
 END:VEVENT
 BEGIN:VEVENT
+UID:b1c3c545dc43c41979188a5d5eafa25108db097a@combined.philly-calendars
+DTSTAMP:20261215T081327Z
+DTSTART;TZID=America/New_York:20270121T210000
+DTEND;TZID=America/New_York:20270121T230000
+SUMMARY:San Francisco Bay Area: Kick-off Happy Hour
+LOCATION:Blu Dot San Francisco Showroom\, 99 Missouri Street San Francisco\
+ , California\, 94107
+DESCRIPTION:Join our San Francisco Bay Area group to kick off the new year 
+ with queer and ally professionals across the design\, construction\, and r
+ eal estate industry! Mingle in Blu Dot’s showroom\, play interactive net
+ working bingo for prizes\, and get an exclusive sneak peek at our exciting
+  calendar ahead.\n\nSource: Build Out Alliance\nEvent page: https://buildo
+ utalliance.org/upcoming-events/2026-12-sf-kick-off-happy-hour\nRSVP: https
+ ://www.eventbrite.com/e/san-francisco-bay-area-kick-off-happy-hour-tickets
+ -2006812014758?aff=oddtdtcreator&keep_tld=true
+URL:https://buildoutalliance.org/upcoming-events/2026-12-sf-kick-off-happy-
+ hour
+CATEGORIES:Build Out Alliance
+END:VEVENT
+BEGIN:VEVENT
 UID:50a1d52bec62a4fe92eba96875f3d08cec0229b7@combined.philly-calendars
-DTSTAMP:20261214T142803Z
+DTSTAMP:20261215T081327Z
 DTSTART;TZID=America/New_York:20270126T173000
 DTEND;TZID=America/New_York:20270126T193000
 SUMMARY:LGBTQ+ Health and Wellness Fair 2027
@@ -303,7 +328,7 @@ CATEGORIES:Independence Business Alliance (Philadelphia LGBTQ+ chamber)
 END:VEVENT
 BEGIN:VEVENT
 UID:93f92bdf7f0e05fc215013bfe977f90a5ed16a2d@combined.philly-calendars
-DTSTAMP:20261214T142803Z
+DTSTAMP:20261215T081327Z
 DTSTART;TZID=America/New_York:20270130T110000
 DTEND;TZID=America/New_York:20270130T130000
 SUMMARY:LGBTQ+ Secrets of the Met Museum Tour • NYC
@@ -319,7 +344,7 @@ CATEGORIES:Out Professionals
 END:VEVENT
 BEGIN:VEVENT
 UID:d7b9e4f8e04ad08e1dd83dea5c254ae91424632c@combined.philly-calendars
-DTSTAMP:20261214T142803Z
+DTSTAMP:20261215T081327Z
 DTSTART;TZID=America/New_York:20270130T143000
 DTEND;TZID=America/New_York:20270130T163000
 SUMMARY:Unhung Heroes of the Met Museum Tour • NYC
@@ -335,7 +360,7 @@ CATEGORIES:Out Professionals
 END:VEVENT
 BEGIN:VEVENT
 UID:a0c9735f6a0ae4ec0eae73096042a86b60b9ab71@combined.philly-calendars
-DTSTAMP:20261214T142803Z
+DTSTAMP:20261215T081327Z
 DTSTART;TZID=America/New_York:20270210T170000
 DTEND;TZID=America/New_York:20270210T180000
 SUMMARY:THRIVE 2027: Information Session
@@ -353,7 +378,7 @@ CATEGORIES:Pride at Work Canada
 END:VEVENT
 BEGIN:VEVENT
 UID:1e89f98f66ba94b35eef67899427a39cd7e087b0@combined.philly-calendars
-DTSTAMP:20261214T142803Z
+DTSTAMP:20261215T081327Z
 DTSTART;TZID=America/New_York:20270211T120000
 DTEND;TZID=America/New_York:20270211T140000
 SUMMARY:Signal Through the Noise February Webinar
@@ -367,7 +392,7 @@ CATEGORIES:Out & Equal
 END:VEVENT
 BEGIN:VEVENT
 UID:28be60ca1b3714b0f5e410f8d610dff4f1c094a4@combined.philly-calendars
-DTSTAMP:20261214T142803Z
+DTSTAMP:20261215T081327Z
 DTSTART;TZID=America/New_York:20270211T183000
 DTEND;TZID=America/New_York:20270211T203000
 SUMMARY:Wine Night LGBTQ+ Networking: Wine & Chocolate Pairings - NYC
@@ -382,7 +407,7 @@ CATEGORIES:Out Professionals
 END:VEVENT
 BEGIN:VEVENT
 UID:e56d60a3695d903734c391c92aeae74d9800009f@combined.philly-calendars
-DTSTAMP:20261214T142803Z
+DTSTAMP:20261215T081327Z
 DTSTART;TZID=America/New_York:20270212T123000
 DTEND;TZID=America/New_York:20270212T143000
 SUMMARY:2027 APAC LGBTQ+ Workplace Inclusion Forum
@@ -395,7 +420,7 @@ CATEGORIES:Out & Equal
 END:VEVENT
 BEGIN:VEVENT
 UID:c6092eb82872af6711dc711d2b3171379204a352@combined.philly-calendars
-DTSTAMP:20261214T142803Z
+DTSTAMP:20261215T081327Z
 DTSTART;TZID=America/New_York:20270219T090000
 DTEND;TZID=America/New_York:20270219T110000
 SUMMARY:2027 India Roundtable: Gurugram
@@ -407,8 +432,25 @@ URL:https://outandequal.org/event/india-roundtable-gurugram-2027/
 CATEGORIES:Out & Equal
 END:VEVENT
 BEGIN:VEVENT
+UID:102ec888bbfad5efb75fb5d2ef55427f9d6198e6@combined.philly-calendars
+DTSTAMP:20261215T081327Z
+DTSTART;TZID=America/New_York:20270220T160000
+DTEND;TZID=America/New_York:20270220T180000
+SUMMARY:Valley of the Queens - LGBTQ+ History of Polk & Tenderloin Walking 
+ Tour -SF
+LOCATION:Tenderloin Museum\, 398 Eddy Street\, San Francisco\, CA 94102
+DESCRIPTION:Source: Out Professionals\nEvent page: https://www.eventbrite.c
+ om/e/valley-of-the-queens-lgbtq-history-of-polk-tenderloin-walking-tour-sf
+ -tickets-2006629830841\nRSVP: https://www.eventbrite.com/e/valley-of-the-q
+ ueens-lgbtq-history-of-polk-tenderloin-walking-tour-sf-tickets-20066298308
+ 41
+URL:https://www.eventbrite.com/e/valley-of-the-queens-lgbtq-history-of-polk
+ -tenderloin-walking-tour-sf-tickets-2006629830841
+CATEGORIES:Out Professionals
+END:VEVENT
+BEGIN:VEVENT
 UID:ff464d2091d4c6f7a320669828099e5144467235@combined.philly-calendars
-DTSTAMP:20261214T142803Z
+DTSTAMP:20261215T081327Z
 DTSTART;TZID=America/New_York:20270223T183000
 DTEND;TZID=America/New_York:20270223T203000
 SUMMARY:Make Sandwiches to Support At-Risk LGBTQ+ Youth and Others - NYC
@@ -423,7 +465,7 @@ CATEGORIES:Out Professionals
 END:VEVENT
 BEGIN:VEVENT
 UID:924d21d1dd869b4c6e9ef38038354150b17d4785@combined.philly-calendars
-DTSTAMP:20261214T142803Z
+DTSTAMP:20261215T081327Z
 DTSTART;TZID=America/New_York:20270306T110000
 DTEND;TZID=America/New_York:20270306T130000
 SUMMARY:Courageous Women of the Met Museum Tour • NYC
@@ -439,7 +481,7 @@ CATEGORIES:Out Professionals
 END:VEVENT
 BEGIN:VEVENT
 UID:d7aefe7ebf3cd6276deba93c3ad5d72c0ea82df7@combined.philly-calendars
-DTSTAMP:20261214T142803Z
+DTSTAMP:20261215T081327Z
 DTSTART;TZID=America/New_York:20270311T120000
 DTEND;TZID=America/New_York:20270311T140000
 SUMMARY:Signal Through the Noise March Webinar
@@ -453,7 +495,7 @@ CATEGORIES:Out & Equal
 END:VEVENT
 BEGIN:VEVENT
 UID:c2f4c09a13a37c0e2a0d287fb552b4603ec6a67f@combined.philly-calendars
-DTSTAMP:20261214T142803Z
+DTSTAMP:20261215T081327Z
 DTSTART;TZID=America/New_York:20270315T083000
 DTEND;TZID=America/New_York:20270315T103000
 SUMMARY:2027 Leadership Forum
@@ -464,8 +506,23 @@ URL:https://outandequal.org/event/2027-leadership-forum/
 CATEGORIES:Out & Equal
 END:VEVENT
 BEGIN:VEVENT
+UID:12c9fe0886e00a94257f1328b809133e77dac6a8@combined.philly-calendars
+DTSTAMP:20261215T081327Z
+DTSTART;TZID=America/New_York:20270318T183000
+DTEND;TZID=America/New_York:20270318T203000
+SUMMARY:Wine Night LGBTQ+ Networking: Innovative Women Winemakers - NYC
+LOCATION:Le Du's Wines\, 600 Washington Street\, New York\, NY 10014
+DESCRIPTION:Source: Out Professionals\nEvent page: https://www.eventbrite.c
+ om/e/wine-night-lgbtq-networking-innovative-women-winemakers-nyc-tickets-2
+ 006440307973\nRSVP: https://www.eventbrite.com/e/wine-night-lgbtq-networki
+ ng-innovative-women-winemakers-nyc-tickets-2006440307973
+URL:https://www.eventbrite.com/e/wine-night-lgbtq-networking-innovative-wom
+ en-winemakers-nyc-tickets-2006440307973
+CATEGORIES:Out Professionals
+END:VEVENT
+BEGIN:VEVENT
 UID:a9364e3f26d4f2cae3dcecc66860ecce3fad3ba4@combined.philly-calendars
-DTSTAMP:20261214T142803Z
+DTSTAMP:20261215T081327Z
 DTSTART;TZID=America/New_York:20270323T120000
 DTEND;TZID=America/New_York:20270323T133000
 SUMMARY:Matrices: Trans\, Non-Binary & Agender Digital Connect
@@ -484,7 +541,7 @@ CATEGORIES:Pride at Work Canada
 END:VEVENT
 BEGIN:VEVENT
 UID:e8443f83a72400fa375860f6e8eb35e253f43f0c@combined.philly-calendars
-DTSTAMP:20261214T142803Z
+DTSTAMP:20261215T081327Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Club Leadership Summit
@@ -496,7 +553,7 @@ CATEGORIES:Reaching Out MBA (ROMBA)
 END:VEVENT
 BEGIN:VEVENT
 UID:901461a1ecc0f4e1c16fb93105f412ab30ff781f@combined.philly-calendars
-DTSTAMP:20261214T142803Z
+DTSTAMP:20261215T081327Z
 DTSTART;TZID=America/New_York:20270415T120000
 DTEND;TZID=America/New_York:20270415T140000
 SUMMARY:Signal Through the Noise April Webinar
@@ -509,8 +566,22 @@ URL:https://outandequal.org/event/signal-through-the-noise-april-webinar-20
 CATEGORIES:Out & Equal
 END:VEVENT
 BEGIN:VEVENT
+UID:bf55cb72a3676857a69940975e8b7bea41347c23@combined.philly-calendars
+DTSTAMP:20261215T081327Z
+DTSTART;TZID=America/New_York:20270513T120000
+DTEND;TZID=America/New_York:20270513T140000
+SUMMARY:Signal Through the Noise May Webinar
+LOCATION:Online
+DESCRIPTION:Partner Exclusive\, Webinar\n\nSource: Out & Equal\nEvent page:
+  https://outandequal.org/event/signal-through-the-noise-may-webinar-2027/\
+ nRSVP: on the event page
+URL:https://outandequal.org/event/signal-through-the-noise-may-webinar-2027
+ /
+CATEGORIES:Out & Equal
+END:VEVENT
+BEGIN:VEVENT
 UID:1c16221a4b492156e74af285331cbcb25d8629a6@combined.philly-calendars
-DTSTAMP:20261214T142803Z
+DTSTAMP:20261215T081327Z
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270608
 SUMMARY:LWT Summit (Lesbians Who Tech & Allies) (through Jun 9)
@@ -522,7 +593,7 @@ CATEGORIES:Lesbians Who Tech & Allies
 END:VEVENT
 BEGIN:VEVENT
 UID:f1f93aa0dbd761330ef975b49af24f9436a0b0a6@combined.philly-calendars
-DTSTAMP:20261214T142803Z
+DTSTAMP:20261215T081327Z
 DTSTART;TZID=America/New_York:20270607T123000
 DTEND;TZID=America/New_York:20270607T203000
 SUMMARY:2027 Bay Area SF/Oakland Camp (through Jun 18)
@@ -537,7 +608,7 @@ CATEGORIES:Maven Youth
 END:VEVENT
 BEGIN:VEVENT
 UID:6c00e9367dd03eb09bc9360d21f89c990e3a627c@combined.philly-calendars
-DTSTAMP:20261214T142803Z
+DTSTAMP:20261215T081327Z
 DTSTART;TZID=America/New_York:20270711T103000
 DTEND;TZID=America/New_York:20270711T173000
 SUMMARY:2027 Online Summer Tech Camp (through Jul 23)
@@ -552,7 +623,7 @@ CATEGORIES:Maven Youth
 END:VEVENT
 BEGIN:VEVENT
 UID:42ec7f03ad38bce651e34b161845a18bc8cc19be@combined.philly-calendars
-DTSTAMP:20261214T142803Z
+DTSTAMP:20261215T081327Z
 DTSTART;TZID=America/New_York:20270712T103000
 DTEND;TZID=America/New_York:20270712T183000
 SUMMARY:2027 Austin Summer Tech Camp (through Jul 23)
@@ -567,7 +638,7 @@ CATEGORIES:Maven Youth
 END:VEVENT
 BEGIN:VEVENT
 UID:0ac223b69f2e41a808e063c9885fff9ddc126532@combined.philly-calendars
-DTSTAMP:20261214T142803Z
+DTSTAMP:20261215T081327Z
 DTSTART;TZID=America/New_York:20270802T103000
 DTEND;TZID=America/New_York:20270802T183000
 SUMMARY:2027 NYC Summer Camp (through Aug 13)
@@ -582,7 +653,7 @@ CATEGORIES:Maven Youth
 END:VEVENT
 BEGIN:VEVENT
 UID:3bef154f8131995cbdab9291363ad0b3c3566cd1@combined.philly-calendars
-DTSTAMP:20261214T142803Z
+DTSTAMP:20261215T081327Z
 DTSTART;VALUE=DATE:20270909
 DTEND;VALUE=DATE:20270910
 SUMMARY:O4U Business (through Sep 11)
@@ -594,7 +665,7 @@ CATEGORIES:Out for Undergrad (O4U)
 END:VEVENT
 BEGIN:VEVENT
 UID:c3ed2793a45cd8b31c4e7f28ecd831849fff2a79@combined.philly-calendars
-DTSTAMP:20261214T142803Z
+DTSTAMP:20261215T081327Z
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270917
 SUMMARY:Engineering & Sciences (through Sep 18)

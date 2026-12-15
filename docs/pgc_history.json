@@ -4305,26 +4305,6 @@
   "url": "https://phillygaycalendar.com/events/chase-the-night-presents-netflix-chill-a-cinema-themed-cabaret/",
   "venue": "Velvet Whip"
  },
- "46341-2026-12-17": {
-  "address": "33 West Laurel Street, Philadelphia, PA, USA",
-  "all_day": false,
-  "cats": [
-   "Christmas",
-   "Comedy",
-   "Drag"
-  ],
-  "date": "2026-12-17",
-  "desc": "It's December, which means we are all gay. Gay for the holigays, gay meaning happy, gay for the stay and the pay. Homo for the Holigays is a sweet, silly variety show hosted by A Gay Bee, and it is\u2026",
-  "end": "2026-12-17T02:00:00",
-  "id": 46341,
-  "performers": "",
-  "start": "2026-12-17T00:00:00",
-  "ticket": "https://www.ticketmaster.com/homo-for-the-holigays-philadelphia-pennsylvania-12-17-2026/event/0200656611C9AD8E",
-  "time": "7:00 PM",
-  "title": "Homo for the Holigays",
-  "url": "https://phillygaycalendar.com/events/homo-for-the-holigays/",
-  "venue": "Punch Line Philadelphia"
- },
  "46344-2026-12-12": {
   "address": "699 North Broad Street, Philadelphia, PA, USA",
   "all_day": false,
@@ -6100,10 +6080,10 @@
   "address": "",
   "all_day": false,
   "cats": [
+   "Christmas",
    "Community",
    "Dinner",
-   "People of Color",
-   "Trans"
+   "People of Color"
   ],
   "date": "2026-12-19",
   "desc": "U.G.L. is closing out the year the way community does it best: around a table, with good food, good music, and people who get you. The Black Trans Holiday Potluck is a warm, intimate evening made for Black trans folks\u2026",
@@ -6355,6 +6335,25 @@
   "title": "Single, Strapped & Naughty",
   "url": "https://phillygaycalendar.com/events/single-strapped-naughty/",
   "venue": "Little Gay Pub"
+ },
+ "47280-2026-12-22": {
+  "address": "1911 Sansom St, Philadelphia, PA 19103",
+  "all_day": false,
+  "cats": [
+   "Health & Wellness",
+   "Sports"
+  ],
+  "date": "2026-12-22",
+  "desc": "Join Stonewall Sports Philadelphia at Barry's Bootcamp for a night of movement, led by instructor Jonathan K. Bring your own water bottle or purchase one there. Barry's provides a towel during your workout and has recovery shakes available for purchase.",
+  "end": "2026-12-22T19:45:00",
+  "id": 47280,
+  "performers": "",
+  "start": "2026-12-22T18:45:00",
+  "ticket": "https://www.instagram.com/p/Dgc_-uQJi56/",
+  "time": "1:45 PM \u2013 2:45 PM",
+  "title": "Stonewall Sports x Barry\u2019s",
+  "url": "https://phillygaycalendar.com/events/stonewall-sports-x-barrys/",
+  "venue": "Barry's Rittenhouse"
  },
  "47289-2026-12-11": {
   "address": "Above Rosie's Tacos, 624 S 6th Street",
@@ -7025,6 +7024,7 @@
   "address": "530 South St, Philadelphia, PA, USA",
   "all_day": false,
   "cats": [
+   "Christmas",
    "Happy Hour",
    "Lesbian"
   ],
@@ -7045,6 +7045,7 @@
   "all_day": false,
   "cats": [
    "Brunch",
+   "Christmas",
    "Community"
   ],
   "date": "2026-12-19",
@@ -7139,6 +7140,7 @@
   "address": "4100 Chester Avenue, Philadelphia, PA 19104",
   "all_day": false,
   "cats": [
+   "Christmas",
    "Community",
    "Health & Wellness",
    "Seasonal / Holiday"
@@ -7160,6 +7162,7 @@
   "all_day": false,
   "cats": [
    "Brunch",
+   "Christmas",
    "Drag",
    "Seasonal / Holiday"
   ],
@@ -7214,6 +7217,26 @@
   "title": "Strangelove\u2019s Vender Market",
   "url": "https://phillygaycalendar.com/events/strangeloves-vender-market/",
   "venue": "Strangelove\u2019s"
+ },
+ "47707-2026-12-22": {
+  "address": "605 S 3rd St, Philadelphia, PA 19147",
+  "all_day": false,
+  "cats": [
+   "Arts & Theater",
+   "Community",
+   "Lesbian"
+  ],
+  "date": "2026-12-22",
+  "desc": "A night of decorating your photo booth film strips. Get your picture taken in Val's photo booth, or bring your own, then add little frames and decorations to display the strips at home. Construction paper and glue are provided, and\u2026",
+  "end": "2026-12-22T21:00:00",
+  "id": 47707,
+  "performers": "",
+  "start": "2026-12-22T19:00:00",
+  "ticket": "https://www.instagram.com/p/Dgxhc0cRWHp/",
+  "time": "2:00 PM \u2013 4:00 PM",
+  "title": "Dykes Who Draw: Photo Booth Strip Decorating",
+  "url": "https://phillygaycalendar.com/events/dykes-who-draw-photo-booth-strip-decorating/",
+  "venue": "Val's Lesbian Bar"
  },
  "47727-2026-12-16": {
   "address": "2101 E York St, Philadelphia PA 19125",
@@ -7279,6 +7302,7 @@
   "address": "605 S 3rd St, Philadelphia, PA 19147",
   "all_day": false,
   "cats": [
+   "Christmas",
    "Film",
    "Lesbian",
    "Seasonal / Holiday"
@@ -7294,5 +7318,104 @@
   "title": "A Val\u2019s Lesbian Movie This Holiday Season: Carol",
   "url": "https://phillygaycalendar.com/events/a-vals-lesbian-movie-this-holiday-season-carol/",
   "venue": "Val's Lesbian Bar"
+ },
+ "47776-2026-12-17": {
+  "address": "102 S 13th St, Philadelphia, PA 19107, USA",
+  "all_day": false,
+  "cats": [
+   "Christmas",
+   "Community",
+   "Seasonal / Holiday"
+  ],
+  "date": "2026-12-17",
+  "desc": "Have a jolly gay holiday with us! Host your queer secret santa at the pub, or just come see everyone before the holiday season gets busy. Grab a gift card on your way out for anyone you know is gonna\u2026",
+  "end": "2026-12-17T22:00:00",
+  "id": 47776,
+  "performers": "",
+  "start": "2026-12-17T19:00:00",
+  "ticket": "https://www.instagram.com/p/Dg0lUG5EkMj/",
+  "time": "2:00 PM \u2013 5:00 PM",
+  "title": "Strapped: Queer Secret Santa",
+  "url": "https://phillygaycalendar.com/events/strapped-queer-secret-santa/",
+  "venue": "Little Gay Pub"
+ },
+ "47778-2026-12-19": {
+  "address": "710 S 5th St, Philadelphia, PA 19147",
+  "all_day": false,
+  "cats": [
+   "Christmas",
+   "Community",
+   "Family"
+  ],
+  "date": "2026-12-19",
+  "desc": "Santa Claus returns for a special community visit on the first floor of the store. In true Philly AIDS Thrift fashion, Santa brings a dash of old-school department-store magic, greeting families and pets, handing out candy and small gifts, and\u2026",
+  "end": "2026-12-19T15:00:00",
+  "id": 47778,
+  "performers": "",
+  "start": "2026-12-19T13:00:00",
+  "ticket": "https://www.instagram.com/p/Dg71YrEzTPc/",
+  "time": "8:00 AM \u2013 10:00 AM",
+  "title": "Santa Claus Community Visit",
+  "url": "https://phillygaycalendar.com/events/santa-claus-community-visit/",
+  "venue": "Philly AIDS Thrift"
+ },
+ "47780-2026-12-19": {
+  "address": "",
+  "all_day": false,
+  "cats": [
+   "Community",
+   "Sports"
+  ],
+  "date": "2026-12-19",
+  "desc": "Stonewall Sports Philadelphia's last climbing night of the year. All skill levels welcome. Movement staff will be available to teach bouldering techniques and assist in the use of the belay wall. Sign up through the link in bio.",
+  "end": "2026-12-19T17:00:00",
+  "id": 47780,
+  "performers": "",
+  "start": "2026-12-19T15:00:00",
+  "ticket": "https://www.instagram.com/p/Dg0IneJPCEk/",
+  "time": "10:00 AM \u2013 12:00 PM",
+  "title": "Monthly Stonewall Climbing",
+  "url": "https://phillygaycalendar.com/events/monthly-stonewall-climbing/",
+  "venue": "Movement Callowhill"
+ },
+ "47782-2026-12-19": {
+  "address": "1 Mullica Hill Road, Glassboro, NJ 08028",
+  "all_day": false,
+  "cats": [
+   "Christmas",
+   "Comedy",
+   "Drag",
+   "Halloween"
+  ],
+  "date": "2026-12-19",
+  "desc": "A drag tribute to the world of Tim Burton, with a twisted holiday twist. Enjoy a 2 hour Nightmare Before Christmas drag show packed with theatrical performances, comedy, camp and a brief intermission, plus tributes and parodies inspired by Jack\u2026",
+  "end": "2026-12-19T22:00:00",
+  "id": 47782,
+  "performers": "Astala Vista, Iconique, Iris Spectre, Ophelia Bawdy, Samara LaNegra",
+  "start": "2026-12-19T19:00:00",
+  "ticket": "https://www.eventbrite.com/e/drag-me-to-landmark-nightmare-before-christmas-drag-show-tickets-1968812018747?aff=dqecom&keep_tld=true",
+  "time": "2:00 PM \u2013 5:00 PM",
+  "title": "Drag Me to Landmark: Nightmare Before Christmas",
+  "url": "https://phillygaycalendar.com/events/drag-me-to-landmark-nightmare-before-christmas/",
+  "venue": "Landmark Americana - Glassboro"
+ },
+ "47805-2026-12-17": {
+  "address": "33 West Laurel Street, Philadelphia, PA, USA",
+  "all_day": false,
+  "cats": [
+   "Comedy",
+   "Performance"
+  ],
+  "date": "2026-12-17",
+  "desc": "It's December which means we are all gay. Gay for the holigays, gay meaning happy, gay for the stay and the pay. A sweet silly variety show filled with games, characters, bits, drag, songs and goof and all the mistletoe\u2026",
+  "end": "2026-12-17T21:00:00",
+  "id": 47805,
+  "performers": "Adam Flick, Betty Smithsonian, Sam Ruddy",
+  "start": "2026-12-17T19:30:00",
+  "ticket": "https://www.ticketmaster.com/homo-for-the-holigays-philadelphia-pennsylvania-12-17-2026/event/0200656611C9AD8E?",
+  "time": "2:30 PM \u2013 4:00 PM",
+  "title": "Homo For The Holigays",
+  "url": "https://phillygaycalendar.com/events/homo-for-the-holigays-2/",
+  "venue": "Punch Line Philadelphia"
  }
 }

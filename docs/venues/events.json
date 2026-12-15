@@ -1,49 +1,5 @@
 [
  {
-  "venue": "Dawson Street Pub",
-  "title": "Sales/Ripley Duo",
-  "subtitle": null,
-  "date": "2026-12-13",
-  "show_time": "19:00",
-  "doors_time": null,
-  "set_times": [],
-  "url": "http://beta.dawsonstreetpub.com/index.php",
-  "ticket_url": null,
-  "price": null,
-  "source": "html",
-  "needs_manual": false
- },
- {
-  "venue": "Sellersville Theater",
-  "title": "Molly Hatchet",
-  "subtitle": null,
-  "date": "2026-12-14",
-  "show_time": "19:30",
-  "doors_time": "19:00",
-  "set_times": [],
-  "url": "https://www.st94.com/events/molly-hatchet/",
-  "ticket_url": "https://www.etix.com/ticket/p/92758527/molly-hatchet-sellersville-sellersville-theater-1894",
-  "price": "$50 to $92",
-  "source": "html",
-  "needs_manual": false,
-  "room": "Sellersville Theater 1894"
- },
- {
-  "venue": "The Queen",
-  "title": "Matisyahu – Festival of Lights",
-  "subtitle": null,
-  "date": "2026-12-14",
-  "show_time": "20:00",
-  "doors_time": "18:30",
-  "set_times": [],
-  "url": "https://thequeenwilmington.com/events/matisyahu/",
-  "ticket_url": "https://www.ticketmaster.com/matisyahu-festival-of-lights-wilmington-delaware-12-14-2026/event/02006528856D42BA",
-  "price": null,
-  "source": "html",
-  "needs_manual": false,
-  "room": "The Main Hall"
- },
- {
   "venue": "Sellersville Theater",
   "title": "Greg Sover and Brian Quinn Band",
   "subtitle": null,
@@ -499,21 +455,6 @@
   "source": "html",
   "needs_manual": false,
   "room": "Sellersville Theater 1894"
- },
- {
-  "venue": "The Queen",
-  "title": "A Very Asbury Park Christmas",
-  "subtitle": null,
-  "date": "2026-12-20",
-  "show_time": "16:00",
-  "doors_time": "15:00",
-  "set_times": [],
-  "url": "https://thequeenwilmington.com/events/a-very-asbury-park-christmas/",
-  "ticket_url": "https://www.ticketmaster.com/a-very-asbury-park-christmas-wilmington-delaware-12-20-2026/event/020065819D605B9F",
-  "price": null,
-  "source": "html",
-  "needs_manual": false,
-  "room": "The Main Hall"
  },
  {
   "venue": "Dawson Street Pub",
@@ -1050,6 +991,23 @@
   "room": "Liberty Bell Gastropub"
  },
  {
+  "venue": "SOUTH Jazz Club",
+  "title": "Lawrence \"Weas\" Newton",
+  "subtitle": null,
+  "date": "2027-01-07",
+  "show_time": "18:30",
+  "doors_time": null,
+  "set_times": [
+   "18:30",
+   "21:00"
+  ],
+  "url": "https://www.southjazzkitchen.com/event/lawrence-weas-newton-thurs-jan-7-630pm-900pm/",
+  "ticket_url": null,
+  "price": null,
+  "source": "html",
+  "needs_manual": false
+ },
+ {
   "venue": "Parx Casino",
   "title": "360 Country Night!",
   "subtitle": "Country Line Dancing Lessons with DJ Dave Kim & musical performance by Big Whiskey",
@@ -1301,6 +1259,23 @@
   "room": "Liberty Bell Gastropub"
  },
  {
+  "venue": "SOUTH Jazz Club",
+  "title": "CHARLENE HOLLOWAY",
+  "subtitle": null,
+  "date": "2027-01-14",
+  "show_time": "18:30",
+  "doors_time": null,
+  "set_times": [
+   "18:30",
+   "21:00"
+  ],
+  "url": "https://www.southjazzkitchen.com/event/charlene-holloway-thurs-jan-14-630pm-900pm-presented-by-unscripted-jazz/",
+  "ticket_url": null,
+  "price": null,
+  "source": "html",
+  "needs_manual": false
+ },
+ {
   "venue": "Sellersville Theater",
   "title": "Goodnight Moonshine (ft. Molly Venter of Red Molly) and Low Lily",
   "subtitle": null,
@@ -1314,20 +1289,6 @@
   "source": "html",
   "needs_manual": false,
   "room": "Sellersville Theater 1894"
- },
- {
-  "venue": "SOUTH Jazz Club",
-  "title": "Majid Khaliq: Have Breath, Will String featuring Saniyyah",
-  "subtitle": null,
-  "date": "2027-01-15",
-  "show_time": null,
-  "doors_time": null,
-  "set_times": [],
-  "url": "https://www.southjazzkitchen.com/event/majid-khaliq-have-breath-will-string-featuring-saniyyah-fri-sat-sun-jan-15-17-showtimes-vary-by-day/",
-  "ticket_url": null,
-  "price": null,
-  "source": "html",
-  "needs_manual": true
  },
  {
   "venue": "Parx Casino",
@@ -1383,20 +1344,6 @@
   "doors_time": null,
   "set_times": [],
   "url": "http://beta.dawsonstreetpub.com/index.php",
-  "ticket_url": null,
-  "price": null,
-  "source": "html",
-  "needs_manual": true
- },
- {
-  "venue": "SOUTH Jazz Club",
-  "title": "Majid Khaliq: Have Breath, Will String featuring Saniyyah",
-  "subtitle": null,
-  "date": "2027-01-16",
-  "show_time": null,
-  "doors_time": null,
-  "set_times": [],
-  "url": "https://www.southjazzkitchen.com/event/majid-khaliq-have-breath-will-string-featuring-saniyyah-fri-sat-sun-jan-15-17-showtimes-vary-by-day/",
   "ticket_url": null,
   "price": null,
   "source": "html",
@@ -1461,20 +1408,6 @@
   "source": "json",
   "needs_manual": false,
   "room": "360"
- },
- {
-  "venue": "SOUTH Jazz Club",
-  "title": "Majid Khaliq: Have Breath, Will String featuring Saniyyah",
-  "subtitle": null,
-  "date": "2027-01-17",
-  "show_time": null,
-  "doors_time": null,
-  "set_times": [],
-  "url": "https://www.southjazzkitchen.com/event/majid-khaliq-have-breath-will-string-featuring-saniyyah-fri-sat-sun-jan-15-17-showtimes-vary-by-day/",
-  "ticket_url": null,
-  "price": null,
-  "source": "html",
-  "needs_manual": true
  },
  {
   "venue": "Sellersville Theater",
@@ -1626,23 +1559,6 @@
   "room": "The Washington House"
  },
  {
-  "venue": "SOUTH Jazz Club",
-  "title": "The One People Band with Eric Wortham & Zeek Burse",
-  "subtitle": null,
-  "date": "2027-01-22",
-  "show_time": "19:00",
-  "doors_time": null,
-  "set_times": [
-   "19:00",
-   "21:30"
-  ],
-  "url": "https://www.southjazzkitchen.com/event/the-one-people-band-with-eric-wortham-zeek-burse-fri-sat-sun-jan-22-24-showtimes-vary-by-day/",
-  "ticket_url": null,
-  "price": null,
-  "source": "html-detail",
-  "needs_manual": false
- },
- {
   "venue": "Parx Casino",
   "title": "Ashanti",
   "subtitle": null,
@@ -1703,23 +1619,6 @@
   "room": "Xlounge"
  },
  {
-  "venue": "SOUTH Jazz Club",
-  "title": "The One People Band with Eric Wortham & Zeek Burse",
-  "subtitle": null,
-  "date": "2027-01-23",
-  "show_time": "19:00",
-  "doors_time": null,
-  "set_times": [
-   "19:00",
-   "21:30"
-  ],
-  "url": "https://www.southjazzkitchen.com/event/the-one-people-band-with-eric-wortham-zeek-burse-fri-sat-sun-jan-22-24-showtimes-vary-by-day/",
-  "ticket_url": null,
-  "price": null,
-  "source": "html-detail",
-  "needs_manual": false
- },
- {
   "venue": "Parx Casino",
   "title": "Almost Queen",
   "subtitle": "A Tribute To Queen",
@@ -1778,23 +1677,6 @@
   "source": "html",
   "needs_manual": false,
   "room": "Sellersville Theater 1894"
- },
- {
-  "venue": "SOUTH Jazz Club",
-  "title": "The One People Band with Eric Wortham & Zeek Burse",
-  "subtitle": null,
-  "date": "2027-01-24",
-  "show_time": "18:00",
-  "doors_time": null,
-  "set_times": [
-   "18:00",
-   "20:30"
-  ],
-  "url": "https://www.southjazzkitchen.com/event/the-one-people-band-with-eric-wortham-zeek-burse-fri-sat-sun-jan-22-24-showtimes-vary-by-day/",
-  "ticket_url": null,
-  "price": null,
-  "source": "html-detail",
-  "needs_manual": false
  },
  {
   "venue": "Sellersville Theater",
@@ -4104,6 +3986,21 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "Parx Casino",
+  "title": "December '63",
+  "subtitle": null,
+  "date": "2027-04-23",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
+ },
+ {
   "venue": "Highmark Mann",
   "title": "Fontaines DC",
   "subtitle": null,
@@ -4270,6 +4167,21 @@
  },
  {
   "venue": "Parx Casino",
+  "title": "The Man In Black",
+  "subtitle": "A Tribute To Johnny Cash",
+  "date": "2027-06-19",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
+ },
+ {
+  "venue": "Parx Casino",
   "title": "Sarah Silverman LIVE",
   "subtitle": null,
   "date": "2027-06-26",
@@ -4297,6 +4209,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "TD Pavilion"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Randy Houser",
+  "subtitle": null,
+  "date": "2027-07-10",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
  },
  {
   "venue": "Highmark Mann",

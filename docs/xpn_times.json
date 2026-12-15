@@ -131,12 +131,6 @@
   "time": "20:00",
   "url": "https://dice.fm/event/2wn2rm-wxpn-welcomes-loudon-wainwright-iii-8th-jan-arden-gild-hall-wilmington-tickets?pid=36d2aee9&amp;_branch_match_id=1427047065559758097&amp;utm_medium=partners_api&amp;_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1S9NMzGwMDIxTk2xSLEvyEyxNTZLMUpMTbVUqytKTUstKsrMS49PKsovL04tsg1OTEssygQABd6eckgAAAA%3D"
  },
- "513573": {
-  "checked": "2026-11-08",
-  "source": "venue-site:ardmoremusichall.com",
-  "time": "20:00",
-  "url": "https://www.tixr.com/groups/ardmoremusichall/events/the-disco-biscuits-bisco-sixer-26-210185"
- },
  "513575": {
   "checked": "2026-11-08",
   "source": "venue-site:ardmoremusichall.com",
@@ -3113,12 +3107,6 @@
   "time": "20:00",
   "url": "https://www.axs.com/events/1655897/shygirl-tickets?cid=usaffjambase"
  },
- "518739": {
-  "checked": "2026-11-19",
-  "source": "venue-site:milkboyphilly.com",
-  "time": "20:00",
-  "url": "https://www.tixr.com/groups/milkboy/events/piebald-213444?utm_campaign=jambase&amp;utm_source=jambase"
- },
  "518740": {
   "checked": "2026-11-19",
   "source": "venue-site:milkboyphilly.com",
@@ -3880,12 +3868,6 @@
   "source": "jsonld",
   "time": "18:00",
   "url": "https://link.dice.fm/t77c61c2abd1?utm_source=jambase"
- },
- "518941": {
-  "checked": "2026-11-19",
-  "source": "venue-site:Sellersville Theater (name match)",
-  "time": "19:30",
-  "url": "https://etix.prf.hn/click/camref:1101lGKCg/destination:https://www.etix.com/ticket/p/92758527/molly-hatchet-sellersville-sellersville-theater-1894"
  },
  "518942": {
   "checked": "2026-11-19",
@@ -4877,12 +4859,6 @@
   "time": "19:00",
   "url": "https://highmarkmann.org/events/2027-06-04/two-friends"
  },
- "520198": {
-  "checked": "2026-11-30",
-  "source": "venue-site:The Queen",
-  "time": "20:00",
-  "url": "https://www.ticketmaster.com/matisyahu-festival-of-lights-wilmington-delaware-12-14-2026/event/02006528856D42BA"
- },
  "520200": {
   "checked": "2026-11-30",
   "source": "venue-site:The Queen",
@@ -5316,7 +5292,7 @@
   "url": "https://pennlivearts.org/event/DanBlacksberg"
  },
  "521201": {
-  "checked": "2026-12-08",
+  "checked": "2026-12-15",
   "source": "no-time-found",
   "time": null,
   "url": "https://events.leapevents.com/tickets/NYEonthePier"
@@ -5494,5 +5470,263 @@
   "source": "jsonld",
   "time": "12:00",
   "url": "https://www.eventbrite.com/e/wxpn-free-at-noon-with-mondo-cozmo-tickets-2002728513897?aff=oddtdtcreator"
+ },
+ "521975": {
+  "checked": "2026-12-15",
+  "source": "venue-site:aeg:Union Transfer (name match)",
+  "time": "20:00",
+  "url": "https://www.utphilly.com/events/detail/?event_id=1732878"
+ },
+ "521977": {
+  "checked": "2026-12-15",
+  "source": "blocked-site",
+  "time": null,
+  "url": "https://www.ticketmaster.com/driveby-truckers-harrisburg-pennsylvania-02-23-2027/event/02006549CA2EC684"
+ },
+ "521979": {
+  "checked": "2026-12-15",
+  "source": "blocked-site",
+  "time": null,
+  "url": "https://www.ticketmaster.com/the-record-company-harrisburg-pennsylvania-04-04-2027/event/02006577B2F5890A"
+ },
+ "521981": {
+  "checked": "2026-12-15",
+  "source": "blocked-site",
+  "time": null,
+  "url": "https://www.ticketmaster.com/wxpn-welcomes-steel-pulse-reggae-against-harrisburg-pennsylvania-04-13-2027/event/02006584331ED44F"
+ },
+ "521994": {
+  "checked": "2026-12-15",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://www.chrisjazzcafe.com/events/148095"
+ },
+ "521996": {
+  "checked": "2026-12-15",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://www.chrisjazzcafe.com/events/148096"
+ },
+ "521998": {
+  "checked": "2026-12-15",
+  "source": "jsonld",
+  "time": "22:30",
+  "url": "https://www.chrisjazzcafe.com/shows/398214"
+ },
+ "522002": {
+  "checked": "2026-12-15",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://www.chrisjazzcafe.com/events/148438"
+ },
+ "522005": {
+  "checked": "2026-12-15",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://www.chrisjazzcafe.com/events/148442"
+ },
+ "522010": {
+  "checked": "2026-12-15",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://www.chrisjazzcafe.com/events/148097"
+ },
+ "522013": {
+  "checked": "2026-12-15",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://www.chrisjazzcafe.com/events/148819"
+ },
+ "522015": {
+  "checked": "2026-12-15",
+  "source": "jsonld",
+  "time": "22:30",
+  "url": "https://www.chrisjazzcafe.com/shows/398215"
+ },
+ "522023": {
+  "checked": "2026-12-15",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://www.chrisjazzcafe.com/events/148098"
+ },
+ "522025": {
+  "checked": "2026-12-15",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://www.chrisjazzcafe.com/events/148094"
+ },
+ "522028": {
+  "checked": "2026-12-15",
+  "source": "jsonld",
+  "time": "22:30",
+  "url": "https://www.chrisjazzcafe.com/shows/398228"
+ },
+ "522030": {
+  "checked": "2026-12-15",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://www.chrisjazzcafe.com/events/148823"
+ },
+ "522032": {
+  "checked": "2026-12-15",
+  "source": "jsonld",
+  "time": "22:30",
+  "url": "https://www.chrisjazzcafe.com/shows/398441"
+ },
+ "522034": {
+  "checked": "2026-12-15",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://www.chrisjazzcafe.com/events/146960"
+ },
+ "522036": {
+  "checked": "2026-12-15",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://www.chrisjazzcafe.com/events/148074"
+ },
+ "522038": {
+  "checked": "2026-12-15",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://www.chrisjazzcafe.com/events/148074"
+ },
+ "522040": {
+  "checked": "2026-12-15",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://www.chrisjazzcafe.com/events/146962"
+ },
+ "522042": {
+  "checked": "2026-12-15",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://www.chrisjazzcafe.com/events/148099"
+ },
+ "522045": {
+  "checked": "2026-12-15",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://www.chrisjazzcafe.com/events/146421"
+ },
+ "522047": {
+  "checked": "2026-12-15",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://www.chrisjazzcafe.com/events/146421"
+ },
+ "522049": {
+  "checked": "2026-12-15",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://www.chrisjazzcafe.com/events/146967"
+ },
+ "522051": {
+  "checked": "2026-12-15",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://www.chrisjazzcafe.com/events/146967"
+ },
+ "522053": {
+  "checked": "2026-12-15",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://tickets.citywinery.com/event/charles-langford-7yfb1o?_gl=1*itp8zt*_gcl_au*NjkzMTYxMTQwLjE3OTAwNDAxODguMjY5NjUzNzAuMTc5NzI4NDYzOC4xNzk3Mjg0NjQ3*_ga*MTExNTcwNDMwOS4xNzgxOTIyMTQ4*_ga_4QGPZ6P9NP*czE3OTcyODQ2MzckbzE3JGcxJHQxNzk3Mjg0NjQ3JGo1MCRsMCRoMzAwNDAyMDkz"
+ },
+ "522055": {
+  "checked": "2026-12-15",
+  "source": "jsonld",
+  "time": "18:00",
+  "url": "https://tickets.citywinery.com/event/najee-5jf5an?_gl=1*1qg8i1g*_gcl_au*NjkzMTYxMTQwLjE3OTAwNDAxODguMjY5NjUzNzAuMTc5NzI4NDYzOC4xNzk3Mjg0NjQ3*_ga*MTExNTcwNDMwOS4xNzgxOTIyMTQ4*_ga_4QGPZ6P9NP*czE3OTcyODQ2MzckbzE3JGcxJHQxNzk3Mjg0OTgxJGozNSRsMCRoMzAwNDAyMDkz"
+ },
+ "522057": {
+  "checked": "2026-12-15",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://tickets.citywinery.com/event/corduroy-cadets-live-in-concert-091pzu?_gl=1*j2hvpc*_gcl_au*NjkzMTYxMTQwLjE3OTAwNDAxODguMjY5NjUzNzAuMTc5NzI4NDYzOC4xNzk3Mjg0NjQ3*_ga*MTExNTcwNDMwOS4xNzgxOTIyMTQ4*_ga_4QGPZ6P9NP*czE3OTcyODQ2MzckbzE3JGcxJHQxNzk3Mjg1MjY4JGo2MCRsMCRoMzAwNDAyMDkz"
+ },
+ "522059": {
+  "checked": "2026-12-15",
+  "source": "jsonld",
+  "time": "12:00",
+  "url": "https://tickets.citywinery.com/event/patrizio-buanne-3v78xk?_gl=1*14eqynq*_gcl_au*NjkzMTYxMTQwLjE3OTAwNDAxODguMjY5NjUzNzAuMTc5NzI4NDYzOC4xNzk3Mjg0NjQ3*_ga*MTExNTcwNDMwOS4xNzgxOTIyMTQ4*_ga_4QGPZ6P9NP*czE3OTcyODQ2MzckbzE3JGcxJHQxNzk3Mjg1Mzk4JGo2MCRsMCRoMzAwNDAyMDkz"
+ },
+ "522061": {
+  "checked": "2026-12-15",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://tickets.citywinery.com/event/jeff-bradshaw-and-friends-fs1mth?_gl=1*1zl8ru*_gcl_au*NjkzMTYxMTQwLjE3OTAwNDAxODguMjY5NjUzNzAuMTc5NzI4NDYzOC4xNzk3Mjg0NjQ3*_ga*MTExNTcwNDMwOS4xNzgxOTIyMTQ4*_ga_4QGPZ6P9NP*czE3OTcyODQ2MzckbzE3JGcxJHQxNzk3Mjg1NTk3JGo2MCRsMCRoMzAwNDAyMDkz"
+ },
+ "522063": {
+  "checked": "2026-12-15",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://tickets.citywinery.com/event/valentines-w-howard-hewitt-1h6xie?_gl=1*j628pf*_gcl_au*NjkzMTYxMTQwLjE3OTAwNDAxODguMjY5NjUzNzAuMTc5NzI4NDYzOC4xNzk3Mjg1NzI1*_ga*MTExNTcwNDMwOS4xNzgxOTIyMTQ4*_ga_4QGPZ6P9NP*czE3OTcyODQ2MzckbzE3JGcxJHQxNzk3Mjg1NzU1JGoyOSRsMCRoMzAwNDAyMDkz"
+ },
+ "522065": {
+  "checked": "2026-12-15",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://tickets.citywinery.com/event/maysa-iup20t?_gl=1*iwmajz*_gcl_au*NjkzMTYxMTQwLjE3OTAwNDAxODguMjY5NjUzNzAuMTc5NzI4NDYzOC4xNzk3Mjg1ODcy*_ga*MTExNTcwNDMwOS4xNzgxOTIyMTQ4*_ga_4QGPZ6P9NP*czE3OTcyODQ2MzckbzE3JGcxJHQxNzk3Mjg1ODcyJGo1OSRsMCRoMzAwNDAyMDkz"
+ },
+ "522067": {
+  "checked": "2026-12-15",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://tickets.citywinery.com/event/city-winery-presents-the-harbour-tour-jon-bryant-0vt84g?_gl=1*1i7ucf6*_gcl_au*NjkzMTYxMTQwLjE3OTAwNDAxODguMjY5NjUzNzAuMTc5NzI4NDYzOC4xNzk3Mjg1OTcz*_ga*MTExNTcwNDMwOS4xNzgxOTIyMTQ4*_ga_4QGPZ6P9NP*czE3OTcyODQ2MzckbzE3JGcxJHQxNzk3Mjg1OTczJGo1OCRsMCRoMzAwNDAyMDkz"
+ },
+ "522069": {
+  "checked": "2026-12-15",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://tickets.citywinery.com/event/bby-blu-featuring-norahs-world-kenji-and-3ee-uvtbix?_gl=1*kowndh*_gcl_au*NjkzMTYxMTQwLjE3OTAwNDAxODguMjY5NjUzNzAuMTc5NzI4NDYzOC4xNzk3Mjg2MDkx*_ga*MTExNTcwNDMwOS4xNzgxOTIyMTQ4*_ga_4QGPZ6P9NP*czE3OTcyODQ2MzckbzE3JGcxJHQxNzk3Mjg2MDkxJGo1OSRsMCRoMzAwNDAyMDkz"
+ },
+ "522071": {
+  "checked": "2026-12-15",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://tickets.citywinery.com/event/gadan-feat-enda-scahill-we-banjo-3-p3unt0?_gl=1*19ucif4*_gcl_au*NjkzMTYxMTQwLjE3OTAwNDAxODguMjY5NjUzNzAuMTc5NzI4NDYzOC4xNzk3Mjg2MzE1*_ga*MTExNTcwNDMwOS4xNzgxOTIyMTQ4*_ga_4QGPZ6P9NP*czE3OTcyODQ2MzckbzE3JGcxJHQxNzk3Mjg2MzE1JGozOCRsMCRoMzAwNDAyMDkz"
+ },
+ "522073": {
+  "checked": "2026-12-15",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://tickets.citywinery.com/event/cleo-reed-when-the-sun-goes-down-tour-7eiwg7?_gl=1*opeell*_gcl_au*NjkzMTYxMTQwLjE3OTAwNDAxODguMjY5NjUzNzAuMTc5NzI4NDYzOC4xNzk3Mjg2NTM3*_ga*MTExNTcwNDMwOS4xNzgxOTIyMTQ4*_ga_4QGPZ6P9NP*czE3OTcyODQ2MzckbzE3JGcxJHQxNzk3Mjg2NTM3JGo1OCRsMCRoMzAwNDAyMDkz"
+ },
+ "522075": {
+  "checked": "2026-12-15",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://tickets.citywinery.com/event/dana-sorey-presents-legends-of-the-song-feat-spe-zvczu0?_gl=1*1c90djw*_gcl_au*NjkzMTYxMTQwLjE3OTAwNDAxODguMjY5NjUzNzAuMTc5NzI4NDYzOC4xNzk3Mjg2Njkz*_ga*MTExNTcwNDMwOS4xNzgxOTIyMTQ4*_ga_4QGPZ6P9NP*czE3OTcyODQ2MzckbzE3JGcxJHQxNzk3Mjg2NjkzJGo1OSRsMCRoMzAwNDAyMDkz"
+ },
+ "522077": {
+  "checked": "2026-12-15",
+  "source": "jsonld",
+  "time": "17:00",
+  "url": "https://tickets.citywinery.com/event/the-blackbyrds-puvdjd?_gl=1*vas3c1*_gcl_au*NjkzMTYxMTQwLjE3OTAwNDAxODguMjY5NjUzNzAuMTc5NzI4NDYzOC4xNzk3Mjg2ODgy*_ga*MTExNTcwNDMwOS4xNzgxOTIyMTQ4*_ga_4QGPZ6P9NP*czE3OTcyODQ2MzckbzE3JGcxJHQxNzk3Mjg2ODgyJGozNiRsMCRoMzAwNDAyMDkz"
+ },
+ "522079": {
+  "checked": "2026-12-15",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://tickets.citywinery.com/event/gypsy-modern-album-release-show-6n4g5i?_gl=1*1itdx0z*_gcl_au*NjkzMTYxMTQwLjE3OTAwNDAxODguMjY5NjUzNzAuMTc5NzI4NDYzOC4xNzk3Mjg3MDg2*_ga*MTExNTcwNDMwOS4xNzgxOTIyMTQ4*_ga_4QGPZ6P9NP*czE3OTcyODQ2MzckbzE3JGcxJHQxNzk3Mjg3MDg2JGo1OCRsMCRoMzAwNDAyMDkz"
+ },
+ "522084": {
+  "checked": "2026-12-15",
+  "source": "blocked-site",
+  "time": null,
+  "url": "https://www.tixr.com/groups/rsp-colonial/events/solas-shamrock-city-tell-god-the-devil-tour-213380"
+ },
+ "522086": {
+  "checked": "2026-12-15",
+  "source": "blocked-site",
+  "time": null,
+  "url": "https://www.tixr.com/groups/rsp-colonial/events/gaelic-storm-a-night-at-pj-murphy-s-212149"
+ },
+ "522088": {
+  "checked": "2026-12-15",
+  "source": "jsonld",
+  "time": "20:00",
+  "url": "https://r5productions.com/event/armlock/philamoca/philadelphia-pennsylvania/"
  }
 }
