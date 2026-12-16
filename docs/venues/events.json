@@ -2296,13 +2296,13 @@
  },
  {
   "venue": "Sellersville Theater",
-  "title": "Mariposas Galácticas",
+  "title": "Mariposas GalÃ¡cticas",
   "subtitle": null,
   "date": "2027-02-11",
   "show_time": "19:30",
   "doors_time": "19:00",
   "set_times": [],
-  "url": "https://www.st94.com/events/mariposas-galácticas/",
+  "url": "https://www.st94.com/events/mariposas-galÃ¡cticas/",
   "ticket_url": "https://www.etix.com/ticket/p/74007854/mariposas-gal%C3%A1cticas-sellersville-sellersville-theater-1894",
   "price": "$25 to $32",
   "source": "html",
@@ -2311,13 +2311,13 @@
  },
  {
   "venue": "Sellersville Theater",
-  "title": "LIVESTREAM: Mariposas Galácticas",
+  "title": "LIVESTREAM: Mariposas GalÃ¡cticas",
   "subtitle": null,
   "date": "2027-02-11",
   "show_time": "19:35",
   "doors_time": null,
   "set_times": [],
-  "url": "https://www.st94.com/events/livestream-mariposas-galácticas/",
+  "url": "https://www.st94.com/events/livestream-mariposas-galÃ¡cticas/",
   "ticket_url": "https://www.etix.com/ticket/p/32099183/livestreammariposas-gal%C3%A1cticas-sellersville-sellersville-theater-1894",
   "price": "$10 to $13.5",
   "source": "html",
@@ -4481,20 +4481,5 @@
   "source": "html",
   "needs_manual": false,
   "room": "TD Pavilion"
- },
- {
-  "venue": "Sellersville Theater",
-  "title": "Greg Sover and Brian Quinn Band",
-  "subtitle": null,
-  "date": "2027-12-15",
-  "show_time": "19:30",
-  "doors_time": "19:00",
-  "set_times": [],
-  "url": "https://www.st94.com/events/greg-sover-and-brian-quinn-band/",
-  "ticket_url": "https://www.etix.com/ticket/p/95265286/greg-sover-and-brian-quinn-band-sellersville-sellersville-theater-1894",
-  "price": "$25 to $42",
-  "source": "html",
-  "needs_manual": false,
-  "room": "Sellersville Theater 1894"
  }
 ]

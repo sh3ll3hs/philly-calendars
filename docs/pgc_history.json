@@ -905,6 +905,25 @@
   "url": "https://phillygaycalendar.com/events/bijinx-a-bisexual-social-meetup/",
   "venue": "Franky Bradley's"
  },
+ "43803-2026-12-23": {
+  "address": "1320 Chancellor St, Philadelphia, PA 19107, USA",
+  "all_day": false,
+  "cats": [
+   "Community",
+   "Happy Hour"
+  ],
+  "date": "2026-12-23",
+  "desc": "BiJinx is Philadelphia's monthly bisexual social meetup, for anybody into everybody. Bi, pan, queer, questioning, and curious folks take over the atrium at Franky Bradley's for a low-pressure night of mingling, conversation, and drinks with people who get it. The\u2026",
+  "end": "2026-12-23T21:00:00",
+  "id": 43803,
+  "performers": "",
+  "start": "2026-12-23T18:00:00",
+  "ticket": "https://instagram.com/bijinx.philly",
+  "time": "1:00 PM \u2013 4:00 PM",
+  "title": "BiJinx: A Bisexual Social Meetup",
+  "url": "https://phillygaycalendar.com/events/bijinx-a-bisexual-social-meetup/",
+  "venue": "Franky Bradley's"
+ },
  "43911-2026-11-11": {
   "address": "1705 Chancellor Street, Philadelphia, PA 19103, USA",
   "all_day": false,
@@ -7494,5 +7513,25 @@
   "title": "Queer-aoke & Game Night",
   "url": "https://phillygaycalendar.com/events/queer-aoke-game-night/",
   "venue": "Gather Food Hall"
+ },
+ "47841-2026-12-23": {
+  "address": "1320 Chancellor St, Philadelphia, PA 19107, USA",
+  "all_day": false,
+  "cats": [
+   "Christmas",
+   "Dance Party",
+   "Seasonal / Holiday"
+  ],
+  "date": "2026-12-23",
+  "desc": "Planet Jo returns with a holiday dance party. Wear your most glamorous, festive, fabulous or outrageous holiday looks: Santa realness, winter wonderland glam, naughty elf energy or holiday diva. Enjoy spiked holiday punch, a holiday runway, festive pop-up performances, holiday\u2026",
+  "end": "2026-12-24T02:00:00",
+  "id": 47841,
+  "performers": "Drootrax",
+  "start": "2026-12-23T21:00:00",
+  "ticket": "https://www.instagram.com/p/Dg8QVl1JSuu/",
+  "time": "4:00 PM \u2013 9:00 PM",
+  "title": "Planet Jo: Holiday Dance Party",
+  "url": "https://phillygaycalendar.com/events/planet-jo-holiday-dance-party/",
+  "venue": "Franky Bradley's"
  }
 }
