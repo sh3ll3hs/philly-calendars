@@ -7533,5 +7533,99 @@
   "title": "Planet Jo: Holiday Dance Party",
   "url": "https://phillygaycalendar.com/events/planet-jo-holiday-dance-party/",
   "venue": "Franky Bradley's"
+ },
+ "47893-2026-12-19": {
+  "address": "101 Asbury Avenue, Asbury Park, NJ, USA",
+  "all_day": false,
+  "cats": [
+   "Dance Party"
+  ],
+  "date": "2026-12-19",
+  "desc": "ONESIE PARTY! Get cozy, get crazy, and hit the dance floor! Join us Saturday, December 19th for a night of music, fun, and fabulous onesies! - 10PM til 2AM Beats by: DJ RICO ALEXIS \u2013 Main Room | DJ JOHN\u2026",
+  "end": "2026-12-20T02:00:00",
+  "id": 47893,
+  "performers": "",
+  "start": "2026-12-19T22:00:00",
+  "ticket": "https://www.paradisenj.com",
+  "time": "5:00 PM \u2013 9:00 PM",
+  "title": "Onesie Party @ Paradise",
+  "url": "https://phillygaycalendar.com/events/onesie-party-paradise/",
+  "venue": "Paradise"
+ },
+ "47896-2026-12-18": {
+  "address": "101 Asbury Avenue, Asbury Park, NJ, USA",
+  "all_day": false,
+  "cats": [
+   "Dance Party",
+   "Drag"
+  ],
+  "date": "2026-12-18",
+  "desc": "VANITY\u2019S AFFAIR AND UGLY SWEATER PARTY & CONTEST FRIDAY, DECEMBER 18TH | SHOWTIME: 11:30PM MUSIC BY: DJ STEVEN JAY | 10PM TIL 2AM Get ready for a night of glamour, ugly sweaters, and fabulous entertainment at Paradise! Hosted by Miss\u2026",
+  "end": "2026-12-19T14:00:00",
+  "id": 47896,
+  "performers": "Vanity LaVain",
+  "start": "2026-12-18T22:00:00",
+  "ticket": "https://www.paradisenj.com",
+  "time": "5:00 PM \u2013 9:00 AM",
+  "title": "Vanity\u2019s Affair",
+  "url": "https://phillygaycalendar.com/events/vanitys-affair-6/",
+  "venue": "Paradise"
+ },
+ "47900-2026-12-22": {
+  "address": "101 Asbury Avenue, Asbury Park, NJ, USA",
+  "all_day": false,
+  "cats": [
+   "Comedy",
+   "Drag"
+  ],
+  "date": "2026-12-22",
+  "desc": "Join us every Tuesday at Paradise for Bingo with Jolina Jasmine \u2014 where the balls are rolling, the prizes are flowing, and the energy is absolutely electric! Jolina brings the glam, the giggles, and just the right amount of sass\u2026",
+  "end": "2026-12-22T23:00:00",
+  "id": 47900,
+  "performers": "Jolina Jasmine",
+  "start": "2026-12-22T21:00:00",
+  "ticket": "https://www.paradisenj.com",
+  "time": "4:00 PM \u2013 6:00 PM",
+  "title": "Bingo \u201cBad Santas\u201d",
+  "url": "https://phillygaycalendar.com/events/bingo-bad-santas/",
+  "venue": "Paradise"
+ },
+ "47902-2026-12-23": {
+  "address": "101 Asbury Avenue, Asbury Park, NJ, USA",
+  "all_day": false,
+  "cats": [
+   "Christmas",
+   "Comedy",
+   "Drag"
+  ],
+  "date": "2026-12-23",
+  "desc": "CHRISTMAS EVE EVE AT PARADISE! Get ready for a holly jolly night of holiday cheer, fierce performances, and plenty of festive fun! The Wednesday Franchise is bringing the Christmas magic with an incredible lineup! Featuring: Crystal Envy \u2013 RuPaul\u2019s Drag\u2026",
+  "end": "2026-12-23T23:45:00",
+  "id": 47902,
+  "performers": "Crystal Envy, E. LicksHer, Mimi Sashimi",
+  "start": "2026-12-23T20:00:00",
+  "ticket": "https://www.paradisenj.com",
+  "time": "3:00 PM \u2013 6:45 PM",
+  "title": "Christmas Eve Eve @ Paradise",
+  "url": "https://phillygaycalendar.com/events/christmas-eve-eve-paradise/",
+  "venue": "Paradise"
+ },
+ "47904-2026-12-20": {
+  "address": "101 Asbury Avenue, Asbury Park, NJ, USA",
+  "all_day": false,
+  "cats": [
+   "Karaoke"
+  ],
+  "date": "2026-12-20",
+  "desc": "SUNDAY KARAOKE CONTEST! Sunday, December 20th | 8:30PM \u2013 Midnight Grab the mic, bring your best vocals, and own the spotlight! $25 GIFT CARD awarded to the BEST PERFORMER OF THE NIGHT! Hosted by DJ NICK PETERS! Sing it loud,\u2026",
+  "end": "2026-12-20T23:45:00",
+  "id": 47904,
+  "performers": "",
+  "start": "2026-12-20T20:30:00",
+  "ticket": "https://www.paradisenj.com",
+  "time": "3:30 PM \u2013 6:45 PM",
+  "title": "Sunday Karaoke Contest",
+  "url": "https://phillygaycalendar.com/events/sunday-karaoke-contest/",
+  "venue": "Paradise"
  }
 }

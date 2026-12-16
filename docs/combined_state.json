@@ -100,6 +100,10 @@
 "events": [],
 "fetched": "2026-12-13"
 },
+"https://statesidelive.com/Events-and-Entertainment/Events/R_B-Block-Party-2027-01-17": {
+"events": [],
+"fetched": "2026-12-16"
+},
 "https://statesidelive.com/Events-and-Entertainment/Events/Santas-Social-Holiday-Market-12-15": {
 "events": [],
 "fetched": "2026-12-06"
@@ -2581,14 +2585,14 @@
 }
 ],
 "fetched": "2026-12-16",
-"lastmod": "2026-12-08T16:02:19Z",
+"lastmod": "2026-12-16T14:19:39Z",
 "occ": [
 [
 "2027-01-15T17:30:00",
 "2027-01-15T20:30:00"
 ]
 ],
-"read": "2026-12-08"
+"read": "2026-12-16"
 },
 "https://www.philamuseum.org/events/friday-nights-halloween-eve": {
 "events": [],
@@ -4743,7 +4747,7 @@
 "fetched": "2026-12-07"
 }
 },
-"last_run": "2026-12-16T05:06:44.036991+00:00",
+"last_run": "2026-12-16T20:07:06.201295+00:00",
 "sources": {
 "2ndstfestival": {
 "checked": "2026-12-16",
@@ -4788,7 +4792,7 @@
 "barnes": {
 "checked": "2026-12-16",
 "error": "",
-"events": 37
+"events": 36
 },
 "beautyiscultureevents": {
 "checked": "2026-12-16",
@@ -4868,7 +4872,7 @@
 "curtis": {
 "checked": "2026-12-16",
 "error": "",
-"events": 38
+"events": 43
 },
 "dahlak_paradise": {
 "checked": "2026-12-16",
@@ -4883,7 +4887,7 @@
 "dice_theavelive": {
 "checked": "2026-12-16",
 "error": "",
-"events": 25
+"events": 27
 },
 "discoverypathways": {
 "checked": "2026-12-16",
@@ -5013,7 +5017,7 @@
 "eventbrite_peoplescinemaclub": {
 "checked": "2026-12-16",
 "error": "",
-"events": 0
+"events": 3
 },
 "eventbrite_riverfrontnorthpartner": {
 "checked": "2026-12-16",
@@ -5088,7 +5092,7 @@
 "freelibraryfdn": {
 "checked": "2026-12-16",
 "error": "",
-"events": 0
+"events": 13
 },
 "friendsofcolumbussq": {
 "checked": "2026-12-16",
@@ -5178,7 +5182,7 @@
 "lovecitymanayunk": {
 "checked": "2026-12-16",
 "error": "",
-"events": 25
+"events": 29
 },
 "luma_clubsatucitysquare": {
 "checked": "2026-12-16",
@@ -5313,12 +5317,12 @@
 "pennmuseum": {
 "checked": "2026-12-16",
 "error": "",
-"events": 13
+"events": 14
 },
 "philaathenaeum": {
 "checked": "2026-12-16",
 "error": "",
-"events": 7
+"events": 23
 },
 "philaholidays": {
 "checked": "2026-12-16",
@@ -5338,7 +5342,7 @@
 "phillygoatproject": {
 "checked": "2026-12-16",
 "error": "",
-"events": 4
+"events": 5
 },
 "phillyistheculture": {
 "checked": "2026-12-16",
@@ -5348,7 +5352,7 @@
 "phillyjazzscene": {
 "checked": "2026-12-16",
 "error": "",
-"events": 191
+"events": 194
 },
 "phillyorchards": {
 "checked": "2026-12-16",
@@ -5433,7 +5437,7 @@
 "sciencehistory": {
 "checked": "2026-12-16",
 "error": "",
-"events": 57
+"events": 58
 },
 "sidequesttheater": {
 "checked": "2026-12-16",
@@ -5473,7 +5477,7 @@
 "tattooedmom": {
 "checked": "2026-12-16",
 "error": "",
-"events": 26
+"events": 30
 },
 "theloganhotel": {
 "checked": "2026-12-16",
