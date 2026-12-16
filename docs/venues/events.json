@@ -1,20 +1,5 @@
 [
  {
-  "venue": "Sellersville Theater",
-  "title": "Greg Sover and Brian Quinn Band",
-  "subtitle": null,
-  "date": "2026-12-15",
-  "show_time": "19:30",
-  "doors_time": "19:00",
-  "set_times": [],
-  "url": "https://www.st94.com/events/greg-sover-and-brian-quinn-band/",
-  "ticket_url": "https://www.etix.com/ticket/p/95265286/greg-sover-and-brian-quinn-band-sellersville-sellersville-theater-1894",
-  "price": "$25 to $42",
-  "source": "html",
-  "needs_manual": false,
-  "room": "Sellersville Theater 1894"
- },
- {
   "venue": "Parx Casino",
   "title": "Sway Duo featuring Joanne Farrell",
   "subtitle": null,
@@ -124,7 +109,7 @@
   "subtitle": null,
   "date": "2026-12-17",
   "show_time": "20:00",
-  "doors_time": "19:00",
+  "doors_time": "18:00",
   "set_times": [],
   "url": "https://thequeenwilmington.com/events/ski-mask-the-slump-god/",
   "ticket_url": "https://www.ticketmaster.com/ski-mask-the-slump-god-wilmington-delaware-12-17-2026/event/0200655D8B024130",
@@ -325,18 +310,18 @@
  },
  {
   "venue": "The Queen",
-  "title": "Santa Brunch",
+  "title": "Santa?s Holiday Party",
   "subtitle": null,
   "date": "2026-12-19",
   "show_time": "11:30",
   "doors_time": "10:30",
   "set_times": [],
   "url": "https://thequeenwilmington.com/events/santa-brunch/",
-  "ticket_url": "https://www.ticketmaster.com/santa-brunch-wilmington-delaware-12-19-2026/event/0200655E9A127D00",
+  "ticket_url": "https://www.ticketmaster.com/santas-holiday-party-wilmington-delaware-12-19-2026/event/0200655E9A127D00",
   "price": null,
   "source": "html",
   "needs_manual": false,
-  "room": "The Main Hall"
+  "room": "The Crown"
  },
  {
   "venue": "Sellersville Theater",
@@ -901,6 +886,23 @@
   "needs_manual": true
  },
  {
+  "venue": "SOUTH Jazz Club",
+  "title": "The Arpeggio Jazz Ensemble featuring Sherry Butler & Roy Richardson",
+  "subtitle": null,
+  "date": "2027-01-02",
+  "show_time": "19:00",
+  "doors_time": null,
+  "set_times": [
+   "19:00",
+   "21:30"
+  ],
+  "url": "https://www.southjazzkitchen.com/event/late-dinner-jazz-show-new-years-eve-thurs-dec-31-2026-the-arpeggio-jazz-ensemble-featuring-sherry-butler-warren-cooper-seatings-at-930-1000pm-copy/",
+  "ticket_url": null,
+  "price": null,
+  "source": "html-detail",
+  "needs_manual": false
+ },
+ {
   "venue": "Sellersville Theater",
   "title": "The Gathering Gloom - The Cure Tribute",
   "subtitle": null,
@@ -1080,6 +1082,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "Sellersville Theater 1894"
+ },
+ {
+  "venue": "The Queen",
+  "title": "Rocks This Way with Lady Zeppelin",
+  "subtitle": null,
+  "date": "2027-01-08",
+  "show_time": "20:00",
+  "doors_time": "19:00",
+  "set_times": [],
+  "url": "https://thequeenwilmington.com/events/rocks-this-way-with-lady-zeppelin/",
+  "ticket_url": "https://www.ticketmaster.com/rocks-this-way-with-lady-zeppelin-wilmington-delaware-01-08-2027/event/0200658EE956BDB4",
+  "price": null,
+  "source": "html",
+  "needs_manual": false,
+  "room": "The Crown"
  },
  {
   "venue": "Parx Casino",
@@ -1814,6 +1831,21 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "The Queen",
+  "title": "Boozewa / Bad Eyesight / Heavy Shrug",
+  "subtitle": null,
+  "date": "2027-01-29",
+  "show_time": "20:00",
+  "doors_time": "19:00",
+  "set_times": [],
+  "url": "https://thequeenwilmington.com/events/boozewa-bad-eyesight-heavy-shrug/",
+  "ticket_url": "https://www.ticketmaster.com/boozewa-bad-eyesight-heavy-shrug-wilmington-delaware-01-29-2027/event/0200658E9A934E89",
+  "price": null,
+  "source": "html",
+  "needs_manual": false,
+  "room": "The Crown"
+ },
+ {
   "venue": "Parx Casino",
   "title": "Radio Royalty",
   "subtitle": null,
@@ -2098,6 +2130,21 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "The Queen",
+  "title": "Folk Night Out (18+)",
+  "subtitle": null,
+  "date": "2027-02-06",
+  "show_time": "20:30",
+  "doors_time": "20:00",
+  "set_times": [],
+  "url": "https://thequeenwilmington.com/events/folk-night-out-18/",
+  "ticket_url": "https://www.ticketmaster.com/folk-night-out-18-wilmington-delaware-02-06-2027/event/020065727A562BE4",
+  "price": null,
+  "source": "html",
+  "needs_manual": false,
+  "room": "The Crown"
+ },
+ {
   "venue": "Parx Casino",
   "title": "Flip Like Wilson",
   "subtitle": null,
@@ -2249,13 +2296,13 @@
  },
  {
   "venue": "Sellersville Theater",
-  "title": "Mariposas GalÃ¡cticas",
+  "title": "Mariposas Galácticas",
   "subtitle": null,
   "date": "2027-02-11",
   "show_time": "19:30",
   "doors_time": "19:00",
   "set_times": [],
-  "url": "https://www.st94.com/events/mariposas-galÃ¡cticas/",
+  "url": "https://www.st94.com/events/mariposas-galácticas/",
   "ticket_url": "https://www.etix.com/ticket/p/74007854/mariposas-gal%C3%A1cticas-sellersville-sellersville-theater-1894",
   "price": "$25 to $32",
   "source": "html",
@@ -2264,13 +2311,13 @@
  },
  {
   "venue": "Sellersville Theater",
-  "title": "LIVESTREAM: Mariposas GalÃ¡cticas",
+  "title": "LIVESTREAM: Mariposas Galácticas",
   "subtitle": null,
   "date": "2027-02-11",
   "show_time": "19:35",
   "doors_time": null,
   "set_times": [],
-  "url": "https://www.st94.com/events/livestream-mariposas-galÃ¡cticas/",
+  "url": "https://www.st94.com/events/livestream-mariposas-galácticas/",
   "ticket_url": "https://www.etix.com/ticket/p/32099183/livestreammariposas-gal%C3%A1cticas-sellersville-sellersville-theater-1894",
   "price": "$10 to $13.5",
   "source": "html",
@@ -2396,6 +2443,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "Sellersville Theater 1894"
+ },
+ {
+  "venue": "The Queen",
+  "title": "The Zheroes",
+  "subtitle": null,
+  "date": "2027-02-13",
+  "show_time": "20:00",
+  "doors_time": "19:00",
+  "set_times": [],
+  "url": "https://thequeenwilmington.com/events/the-zheroes/",
+  "ticket_url": "https://www.ticketmaster.com/the-zheroes-wilmington-delaware-02-13-2027/event/0200658ED1F19916",
+  "price": null,
+  "source": "html",
+  "needs_manual": false,
+  "room": "The Crown"
  },
  {
   "venue": "Parx Casino",
@@ -2921,6 +2983,21 @@
   "room": "360"
  },
  {
+  "venue": "The Queen",
+  "title": "Blade Rave (18+)",
+  "subtitle": null,
+  "date": "2027-02-27",
+  "show_time": "21:00",
+  "doors_time": "20:30",
+  "set_times": [],
+  "url": "https://thequeenwilmington.com/events/blade-rave-18/",
+  "ticket_url": "https://www.ticketmaster.com/blade-rave-18-wilmington-delaware-02-27-2027/event/0200658EE3B7B4C7",
+  "price": null,
+  "source": "html",
+  "needs_manual": false,
+  "room": "The Main Hall"
+ },
+ {
   "venue": "Sellersville Theater",
   "title": "Rhonda Vincent & The Rage",
   "subtitle": null,
@@ -3011,6 +3088,21 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "Sellersville Theater",
+  "title": "Blues Beatles",
+  "subtitle": null,
+  "date": "2027-03-05",
+  "show_time": "20:00",
+  "doors_time": "19:30",
+  "set_times": [],
+  "url": "https://www.st94.com/events/blues-beatles-2/",
+  "ticket_url": "https://www.etix.com/ticket/p/70292733/blues-beatles-sellersville-sellersville-theater-1894",
+  "price": "$29.5 to $56.5",
+  "source": "html",
+  "needs_manual": false,
+  "room": "Sellersville Theater 1894"
+ },
+ {
   "venue": "The Queen",
   "title": "David Nihill: Taking Tangents Tour",
   "subtitle": null,
@@ -3084,6 +3176,21 @@
   "source": "json",
   "needs_manual": false,
   "room": "Xlounge"
+ },
+ {
+  "venue": "Sellersville Theater",
+  "title": "Yacht Lobsters",
+  "subtitle": null,
+  "date": "2027-03-07",
+  "show_time": "19:30",
+  "doors_time": "19:00",
+  "set_times": [],
+  "url": "https://www.st94.com/events/yacht-lobsters-4/",
+  "ticket_url": "https://www.etix.com/ticket/p/58788658/yacht-lobsters-sellersville-sellersville-theater-1894",
+  "price": "$35 to $42",
+  "source": "html",
+  "needs_manual": false,
+  "room": "Sellersville Theater 1894"
  },
  {
   "venue": "The Queen",
@@ -3536,6 +3643,21 @@
   "room": "Liberty Bell Gastropub"
  },
  {
+  "venue": "Sellersville Theater",
+  "title": "Jim Messina",
+  "subtitle": null,
+  "date": "2027-03-24",
+  "show_time": "20:00",
+  "doors_time": "19:30",
+  "set_times": [],
+  "url": "https://www.st94.com/events/jim-messina-3/",
+  "ticket_url": "https://www.etix.com/ticket/p/33726294/jim-messina-sellersville-sellersville-theater-1894",
+  "price": "$55 to $112",
+  "source": "html",
+  "needs_manual": false,
+  "room": "Sellersville Theater 1894"
+ },
+ {
   "venue": "Parx Casino",
   "title": "Sway Duo",
   "subtitle": null,
@@ -3762,6 +3884,21 @@
  },
  {
   "venue": "Sellersville Theater",
+  "title": "Alastair Greene",
+  "subtitle": null,
+  "date": "2027-04-03",
+  "show_time": "20:00",
+  "doors_time": "19:30",
+  "set_times": [],
+  "url": "https://www.st94.com/events/alastair-greene/",
+  "ticket_url": "https://www.etix.com/ticket/p/35195870/alastair-greene-sellersville-sellersville-theater-1894",
+  "price": null,
+  "source": "html",
+  "needs_manual": false,
+  "room": "Sellersville Theater 1894"
+ },
+ {
+  "venue": "Sellersville Theater",
   "title": "Hotel California: \"A Salute To The Eagles\"",
   "subtitle": null,
   "date": "2027-04-05",
@@ -3786,6 +3923,21 @@
   "url": "https://www.st94.com/events/hotel-california-a-salute-to-the-eagles-12/",
   "ticket_url": "https://www.etix.com/ticket/p/75309492/hotel-californiaa-salute-to-the-eagles-sellersville-sellersville-theater-1894",
   "price": "$40 to $82",
+  "source": "html",
+  "needs_manual": false,
+  "room": "Sellersville Theater 1894"
+ },
+ {
+  "venue": "Sellersville Theater",
+  "title": "EXTC - XTC'S Terry Chambers And Friends",
+  "subtitle": null,
+  "date": "2027-04-08",
+  "show_time": "19:30",
+  "doors_time": "19:00",
+  "set_times": [],
+  "url": "https://www.st94.com/events/extc-xtcs-terry-chambers-and-friends/",
+  "ticket_url": "https://www.etix.com/ticket/p/83630104/extc-xtcs-terry-chambers-and-friends-sellersville-sellersville-theater-1894",
+  "price": "$29.5 to $66.5",
   "source": "html",
   "needs_manual": false,
   "room": "Sellersville Theater 1894"
@@ -3836,6 +3988,21 @@
   "room": "Xcite Center"
  },
  {
+  "venue": "Sellersville Theater",
+  "title": "QUUBE ft. Chad Wackerman, Alex Machacek, Jimmy Haslip and Steve Hunt",
+  "subtitle": null,
+  "date": "2027-04-10",
+  "show_time": "20:00",
+  "doors_time": "19:30",
+  "set_times": [],
+  "url": "https://www.st94.com/events/quube-ft-chad-wackerman-alex-machacek-jimmy-haslip-and-steve-hunt/",
+  "ticket_url": "https://www.etix.com/ticket/p/64922502/quube-ftchad-wackermanalex-machacekjimmy-haslip-and-steve-hunt-sellersville-sellersville-theater-1894",
+  "price": "$29.5 to $56.5",
+  "source": "html",
+  "needs_manual": false,
+  "room": "Sellersville Theater 1894"
+ },
+ {
   "venue": "The Queen",
   "title": "The Dead Milkmen",
   "subtitle": null,
@@ -3849,6 +4016,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "The Crown"
+ },
+ {
+  "venue": "Sellersville Theater",
+  "title": "LIVESTREAM: QUUBE ft. Chad Wackerman, Alex Machacek, Jimmy Haslip and Steve Hunt",
+  "subtitle": null,
+  "date": "2027-04-10",
+  "show_time": "20:05",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.st94.com/events/livestream-quube-ft-chad-wackerman-alex-machacek-jimmy-haslip-and-steve-hunt/",
+  "ticket_url": "https://www.etix.com/ticket/p/80316750/livestreamquube-ftchad-wackermanalex-machacekjimmy-haslip-and-steve-hunt-sellersville-sellersville-theater-1894",
+  "price": "$15 to $18.5",
+  "source": "html",
+  "needs_manual": false,
+  "room": "Sellersville Theater 1894"
  },
  {
   "venue": "Sellersville Theater",
@@ -4001,6 +4183,21 @@
   "room": "Xcite Center"
  },
  {
+  "venue": "Sellersville Theater",
+  "title": "The Lovin' Spoonful (3 PM)",
+  "subtitle": null,
+  "date": "2027-04-24",
+  "show_time": "15:00",
+  "doors_time": "14:30",
+  "set_times": [],
+  "url": "https://www.st94.com/events/the-lovin-spoonful-3-pm-2/",
+  "ticket_url": "https://www.etix.com/ticket/p/35020008/the-lovinspoonful-3-pm-sellersville-sellersville-theater-1894",
+  "price": "$39.5 to $76.5",
+  "source": "html",
+  "needs_manual": false,
+  "room": "Sellersville Theater 1894"
+ },
+ {
   "venue": "Highmark Mann",
   "title": "Fontaines DC",
   "subtitle": null,
@@ -4029,6 +4226,21 @@
   "source": "json",
   "needs_manual": false,
   "room": "Xcite Center"
+ },
+ {
+  "venue": "Sellersville Theater",
+  "title": "The Lovin' Spoonful (7:30 PM)",
+  "subtitle": null,
+  "date": "2027-04-24",
+  "show_time": "19:30",
+  "doors_time": "19:00",
+  "set_times": [],
+  "url": "https://www.st94.com/events/the-lovin-spoonful-730-pm/",
+  "ticket_url": "https://www.etix.com/ticket/p/82898760/the-lovinspoonful-730-pm-sellersville-sellersville-theater-1894",
+  "price": "$39.5 to $76.5",
+  "source": "html",
+  "needs_manual": false,
+  "room": "Sellersville Theater 1894"
  },
  {
   "venue": "The Queen",
@@ -4269,5 +4481,20 @@
   "source": "html",
   "needs_manual": false,
   "room": "TD Pavilion"
+ },
+ {
+  "venue": "Sellersville Theater",
+  "title": "Greg Sover and Brian Quinn Band",
+  "subtitle": null,
+  "date": "2027-12-15",
+  "show_time": "19:30",
+  "doors_time": "19:00",
+  "set_times": [],
+  "url": "https://www.st94.com/events/greg-sover-and-brian-quinn-band/",
+  "ticket_url": "https://www.etix.com/ticket/p/95265286/greg-sover-and-brian-quinn-band-sellersville-sellersville-theater-1894",
+  "price": "$25 to $42",
+  "source": "html",
+  "needs_manual": false,
+  "room": "Sellersville Theater 1894"
  }
 ]

@@ -7290,7 +7290,7 @@
   "desc": "A burlesque variety show with a holiday theme, hosted by Victoria Reno, featuring Dimestore Bobby, Susie Dahl, the DTF: Darryl & Timaree Fun Hour and kitten Violet Volatile.",
   "end": "2026-12-19T02:00:00",
   "id": 47736,
-  "performers": "Darryl, Dimestore Bobby, Susie Dahl, Timaree, Victoria Reno, Violet Volatile",
+  "performers": "Darryl, Dimestore Bobby, HoneyTree EvilEye, Susie Dahl, Victoria Reno, Violet Volatile",
   "start": "2026-12-18T21:00:00",
   "ticket": "https://www.instagram.com/p/DgaJxK0RsUB/",
   "time": "4:00 PM \u2013 9:00 PM",
@@ -7417,5 +7417,82 @@
   "title": "Homo For The Holigays",
   "url": "https://phillygaycalendar.com/events/homo-for-the-holigays-2/",
   "venue": "Punch Line Philadelphia"
+ },
+ "47811-2026-12-15": {
+  "address": "254, South 12th Street, Philadelphia, PA",
+  "all_day": false,
+  "cats": [
+   "Comedy"
+  ],
+  "date": "2026-12-15",
+  "desc": "Award-winning gay comedian Jack Sullivan brings Coming Clean to 254, joined by Finessica and Jules Posner for an evening of stand-up that gets personal. Built around coming out, getting sober, and the experiences behind those turning points, Sullivan\u2019s show finds\u2026",
+  "end": "2026-12-15T22:30:00",
+  "id": 47811,
+  "performers": "Finessica, Jack Sullivan, Jules Posner",
+  "start": "2026-12-15T19:30:00",
+  "ticket": "https://tickets.taverngroupevents.com/jack-sullivan-comedy-feature-29f0f189?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAacB7jwELqmksIQZCJ7SBAw-WMGFWX3t7N4KAZk71giGXTSXCZ3gEEpL9HUL_Q_aem_siT9IL9xPRajrxZA4fZT-w",
+  "time": "2:30 PM \u2013 5:30 PM",
+  "title": "Jack Sullivan is Coming Clean",
+  "url": "https://phillygaycalendar.com/events/jack-sullivan-is-coming-clean/",
+  "venue": "254"
+ },
+ "47821-2026-12-16": {
+  "address": "243 S Camac St, Philadelphia, PA 19107, USA",
+  "all_day": false,
+  "cats": [
+   "Dance Party"
+  ],
+  "date": "2026-12-16",
+  "desc": "A free dance party with new talent. R&B night with DJ Miipmiip and DJ Shay_DNA, making their Tavern debut. Bring your boo or find one there.",
+  "end": "2026-12-17T01:00:00",
+  "id": 47821,
+  "performers": "DJ Shay_DNA, miip miip",
+  "start": "2026-12-16T22:00:00",
+  "ticket": "https://www.instagram.com/p/Dg8mZsktxlS/",
+  "time": "5:00 PM \u2013 8:00 PM",
+  "title": "EMERGE: R&B Night Vol. 1",
+  "url": "https://phillygaycalendar.com/events/emerge-rb-night-vol-1/",
+  "venue": "Tavern on Camac"
+ },
+ "47829-2026-12-17": {
+  "address": "1831 Frankford Ave, Philadelphia, PA 19125, USA",
+  "all_day": false,
+  "cats": [
+   "Christmas",
+   "Drag",
+   "Performance",
+   "Seasonal / Holiday"
+  ],
+  "date": "2026-12-17",
+  "desc": "Wine & Dandy Cabaret returns for its annual Holiday Party at Mural City Cellars. Come dressed in your best (or worst) holiday gear to be entered for a prize. The show is free to attend; grab a bottle for you\u2026",
+  "end": "2026-12-17T23:00:00",
+  "id": 47829,
+  "performers": "Bear Trap, Iris Spectre, Leila Delicious",
+  "start": "2026-12-17T20:00:00",
+  "ticket": "https://www.instagram.com/p/Dg726ZrEX0V/",
+  "time": "3:00 PM \u2013 6:00 PM",
+  "title": "Wine & Dandy Cabaret: Annual Holiday Party",
+  "url": "https://phillygaycalendar.com/events/wine-dandy-cabaret-annual-holiday-party/",
+  "venue": "Mural City Cellars"
+ },
+ "47831-2026-12-17": {
+  "address": "3025 Market St, Philadelphia, PA 19104, USA",
+  "all_day": false,
+  "cats": [
+   "Drag",
+   "Karaoke",
+   "People of Color"
+  ],
+  "date": "2026-12-17",
+  "desc": "Philadelphia Asian & Queer and Sahbyy Food host a night of karaoke and board games at Gather Food Hall. Yari is the karaoke host and performs a few drag numbers. Sing, play games, enjoy raffle prizes and food and drink\u2026",
+  "end": "2026-12-17T21:00:00",
+  "id": 47831,
+  "performers": "Yari",
+  "start": "2026-12-17T18:00:00",
+  "ticket": "https://www.instagram.com/p/Dg5bRI8IApm/",
+  "time": "1:00 PM \u2013 4:00 PM",
+  "title": "Queer-aoke & Game Night",
+  "url": "https://phillygaycalendar.com/events/queer-aoke-game-night/",
+  "venue": "Gather Food Hall"
  }
 }

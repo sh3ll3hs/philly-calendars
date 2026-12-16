@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d6e8e6acf05e5510bbf987c67f11a83b218f1917@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:IBA Holiday Party!
@@ -39,46 +39,8 @@ URL:https://members.thinkiba.com/ap/Events/Register/jKFVWXvHZCkCE
 CATEGORIES:Independence Business Alliance (Philadelphia LGBTQ+ chamber)
 END:VEVENT
 BEGIN:VEVENT
-UID:1282e8df47bb78bf994ff8ab0bbee8270034b4f1@combined.philly-calendars
-DTSTAMP:20261215T081327Z
-DTSTART;TZID=America/New_York:20261215T100000
-DTEND;TZID=America/New_York:20261215T120000
-SUMMARY:Quarterly Global Webinar: LATAM Focus
-LOCATION:Online
-DESCRIPTION:Partner Exclusive\, Webinar\n\nSource: Out & Equal\nEvent page:
-  https://outandequal.org/event/q4-global-webinar-latam-focus-2026/\nRSVP: 
- on the event page
-URL:https://outandequal.org/event/q4-global-webinar-latam-focus-2026/
-CATEGORIES:Out & Equal
-END:VEVENT
-BEGIN:VEVENT
-UID:ba7fe9a59cb39abfd6823cf0461c546a3709f668@combined.philly-calendars
-DTSTAMP:20261215T081327Z
-DTSTART;TZID=America/New_York:20261215T190000
-DTEND;TZID=America/New_York:20261215T210000
-SUMMARY:Out in Tech NY x Automattic Holiday Social
-LOCATION:Automattic\, 166 Crosby Street\, New York\, NY\, USA
-DESCRIPTION:Source: Out in Tech\nEvent page: https://events.outintech.com/e
- /out-in-tech-nyc-holiday-social\nRSVP: https://events.outintech.com/e/out-
- in-tech-nyc-holiday-social
-URL:https://events.outintech.com/e/out-in-tech-nyc-holiday-social
-CATEGORIES:Out in Tech
-END:VEVENT
-BEGIN:VEVENT
-UID:fbd8c8a39decb4c11320ac771527df917ef4008b@combined.philly-calendars
-DTSTAMP:20261215T081327Z
-DTSTART;TZID=America/New_York:20261215T193000
-DTEND;TZID=America/New_York:20261215T213000
-SUMMARY:Out in Tech Denver | December Monthly Mixer
-LOCATION:Town Hall Collaborative\, 525 Santa Fe Dr\, Denver\, CO\, USA
-DESCRIPTION:Source: Out in Tech\nEvent page: https://events.outintech.com/e
- /denver122026\nRSVP: https://events.outintech.com/e/denver122026
-URL:https://events.outintech.com/e/denver122026
-CATEGORIES:Out in Tech
-END:VEVENT
-BEGIN:VEVENT
 UID:b296562eda2cc851e75a4d6422837cb76a09af16@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;TZID=America/New_York:20261215T200000
 DTEND;TZID=America/New_York:20261215T220000
 SUMMARY:Out in Tech Austin | Monthly Mixer 2026
@@ -93,7 +55,7 @@ CATEGORIES:Out in Tech
 END:VEVENT
 BEGIN:VEVENT
 UID:816fa6d819f4a032036cd637a4ef880f7221acb0@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;TZID=America/New_York:20261217T120000
 DTEND;TZID=America/New_York:20261217T143000
 SUMMARY:Out in Tech Amsterdam | Third Thursdays
@@ -107,8 +69,24 @@ URL:https://outintech.com/event/out-in-tech-amsterdam-third-thursdays-38/
 CATEGORIES:Out in Tech
 END:VEVENT
 BEGIN:VEVENT
+UID:959be634df2401f885b7f8cf7ec515e5afd8df39@combined.philly-calendars
+DTSTAMP:20261216T050748Z
+DTSTART;TZID=America/New_York:20261217T133000
+DTEND;TZID=America/New_York:20261217T160000
+SUMMARY:🎄 ProudHR Christmas Cheer 2026! 🌈🥂
+LOCATION:GMT
+DESCRIPTION:Join us for ProudHR Christmas Cheer 2026\, our festive get-toge
+ ther to celebrate another incredible year of connection\, community and sh
+ ared achievements.\n\nSource: myGwork\nEvent page: https://mygwork.com/eve
+ nts/f09f8e84-proudhr-christmas-cheer-2026-f09f8c88f09fa582\nRSVP: https://
+ mygwork.com/events/f09f8e84-proudhr-christmas-cheer-2026-f09f8c88f09fa582
+URL:https://mygwork.com/events/f09f8e84-proudhr-christmas-cheer-2026-f09f8c
+ 88f09fa582
+CATEGORIES:myGwork
+END:VEVENT
+BEGIN:VEVENT
 UID:e16354e92b3b8ed90f106df8abc2f8b17de6bdf6@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;TZID=America/New_York:20261217T180000
 DTEND;TZID=America/New_York:20261217T200000
 SUMMARY:New York City: Annual Holiday Happy Hour
@@ -125,7 +103,7 @@ CATEGORIES:Build Out Alliance
 END:VEVENT
 BEGIN:VEVENT
 UID:0d6c7e57fde1328a3d856f22e8bc0488f84c4e85@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;TZID=America/New_York:20261217T180000
 DTEND;TZID=America/New_York:20261217T200000
 SUMMARY:Washington DC: Annual Holiday Celebration
@@ -143,7 +121,7 @@ CATEGORIES:Build Out Alliance
 END:VEVENT
 BEGIN:VEVENT
 UID:42991806ad943f9d07e750c8fd9d25b6eb5f065f@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;TZID=America/New_York:20261217T210000
 DTEND;TZID=America/New_York:20261218T000000
 SUMMARY:Out in Tech PDX | December '26 Mixer
@@ -155,8 +133,42 @@ URL:https://events.outintech.com/e/out-in-tech-pdx-december-26-mixer
 CATEGORIES:Out in Tech
 END:VEVENT
 BEGIN:VEVENT
+UID:0db94aa8043ae0e634ca654b1dfba62a19fda352@combined.philly-calendars
+DTSTAMP:20261216T050748Z
+DTSTART;TZID=America/New_York:20261218T130000
+DTEND;TZID=America/New_York:20261218T170000
+SUMMARY:Queer Creative Connections: The Festive Edit
+LOCATION:Home House Studio\, Private Members' Club 44 Great Cumberland Plac
+ e London W1H 7BS
+DESCRIPTION:Adorn The Common × Joyeux Bordel return to Home House Studio f
+ or a merry evening of drinks\, mingling and new creative sparks!\n\nSource
+ : myGwork\nEvent page: https://mygwork.com/events/queer-creative-connectio
+ ns-the-festive-edit\nRSVP: https://mygwork.com/events/queer-creative-conne
+ ctions-the-festive-edit
+URL:https://mygwork.com/events/queer-creative-connections-the-festive-edit
+CATEGORIES:myGwork
+END:VEVENT
+BEGIN:VEVENT
+UID:1c35e37bb94a8e3e1a9a9b8b93fe135cadd108cb@combined.philly-calendars
+DTSTAMP:20261216T050748Z
+DTSTART;TZID=America/New_York:20270109T070000
+DTEND;TZID=America/New_York:20270109T100000
+SUMMARY:Blossom LGBT+ Guildford Hub: Social Space\, Soft Skills & Support S
+ ession
+LOCATION:The Guildford Institute Guildford\, England
+DESCRIPTION:Join our Saturday afternoon hub in Guildford for LGBT+ 18–30s
+ ! Social connection\, soft skills workshops & support in a safe space.\n\n
+ Source: myGwork\nEvent page: https://mygwork.com/events/blossom-lgbt-guild
+ ford-hub-social-space-soft-skills-support-session\nRSVP: https://mygwork.c
+ om/events/blossom-lgbt-guildford-hub-social-space-soft-skills-support-sess
+ ion
+URL:https://mygwork.com/events/blossom-lgbt-guildford-hub-social-space-soft
+ -skills-support-session
+CATEGORIES:myGwork
+END:VEVENT
+BEGIN:VEVENT
 UID:70587e2ad9a902f7ff848f43ddbce81bc242ba59@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;TZID=America/New_York:20270112T170000
 DTEND;TZID=America/New_York:20270112T190000
 SUMMARY:Networking Social for LGBTQ+ Professionals - Ft Lauderdale
@@ -171,7 +183,7 @@ CATEGORIES:Out Professionals
 END:VEVENT
 BEGIN:VEVENT
 UID:55b04e4db5b655caa9861dd9c1d55b4d089efa84@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;TZID=America/New_York:20270112T173000
 DTEND;TZID=America/New_York:20270112T193000
 SUMMARY:Networking for the New Year: Making Connections That Matter
@@ -186,8 +198,26 @@ URL:https://www.lgbteachesco.org/event-details/networking-for-the-new-year-
 CATEGORIES:Independence Business Alliance (Philadelphia LGBTQ+ chamber)
 END:VEVENT
 BEGIN:VEVENT
+UID:879683381dfc9ea4f29c64df044519af3454415a@combined.philly-calendars
+DTSTAMP:20261216T050748Z
+DTSTART;TZID=America/New_York:20270113T140000
+DTEND;TZID=America/New_York:20270113T160000
+SUMMARY:Evening drinks - meet people in Tech! (developers\, PMs\, designers
+ \, UX etc)
+LOCATION:Slug & Lettuce - George Street Edinburgh Edinburgh\, Edinburgh
+DESCRIPTION:We organise friendly informal networking events for people in T
+ ech to share ideas\, learn from each other\, and make new connections.\n\n
+ Source: myGwork\nEvent page: https://mygwork.com/events/evening-drinks-mee
+ t-people-in-tech-developers-pms-designers-ux-etc\nRSVP: https://mygwork.co
+ m/events/evening-drinks-meet-people-in-tech-developers-pms-designers-ux-et
+ c
+URL:https://mygwork.com/events/evening-drinks-meet-people-in-tech-developer
+ s-pms-designers-ux-etc
+CATEGORIES:myGwork
+END:VEVENT
+BEGIN:VEVENT
 UID:811fce29d674676470e3884559aeba9d4464d791@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;TZID=America/New_York:20270113T170000
 DTEND;TZID=America/New_York:20270113T180000
 SUMMARY:THRIVE 2027: Information Session
@@ -205,7 +235,7 @@ CATEGORIES:Pride at Work Canada
 END:VEVENT
 BEGIN:VEVENT
 UID:4a147a6054305c7a9232f7dfa5c0797db8a10994@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;TZID=America/New_York:20270114T120000
 DTEND;TZID=America/New_York:20270114T140000
 SUMMARY:Signal Through the Noise January Webinar
@@ -219,7 +249,7 @@ CATEGORIES:Out & Equal
 END:VEVENT
 BEGIN:VEVENT
 UID:86284b3114d401ad59acc516788b873bda8356ba@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;TZID=America/New_York:20270116T160000
 DTEND;TZID=America/New_York:20270116T170000
 SUMMARY:Chicago: Cosmic Bowling Social
@@ -236,24 +266,39 @@ URL:https://buildoutalliance.org/upcoming-events/2027-01-chi-cosmic-bowling
 CATEGORIES:Build Out Alliance
 END:VEVENT
 BEGIN:VEVENT
+UID:40939770e998d56e9abace05e37575f8f28ca065@combined.philly-calendars
+DTSTAMP:20261216T050748Z
+DTSTART;TZID=America/New_York:20270119T090000
+DTEND;TZID=America/New_York:20270119T100000
+SUMMARY:Training - Neurodiversity 101
+LOCATION:Online
+DESCRIPTION:This webinar provides a foundation of knowledge on neurodiversi
+ ty in the workplace and explores the benefits of developing a neurodiversi
+ ty inclusive workplace environment.\n\nSource: myGwork\nEvent page: https:
+ //mygwork.com/events/training-neurodiversity-101\nRSVP: https://mygwork.co
+ m/events/training-neurodiversity-101
+URL:https://mygwork.com/events/training-neurodiversity-101
+CATEGORIES:myGwork
+END:VEVENT
+BEGIN:VEVENT
 UID:422d1f277f71197961b7e42b6356f64428fe40db@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;TZID=America/New_York:20270119T210000
 DTEND;TZID=America/New_York:20270119T230000
-SUMMARY:OutPro LGBTQ+ Networking - New Year\, New Connections - SF
+SUMMARY:OutPro LGBTQ+ Networking | 7 Orgs | New Year\, New Connections | SF
 LOCATION:Hotel Zeppelin San Francisco\, 545 Post Street\, San Francisco\, C
  A 94102
 DESCRIPTION:Source: Out Professionals\nEvent page: https://www.eventbrite.c
- om/e/outpro-lgbtq-networking-new-year-new-connections-sf-tickets-200463210
- 7597\nRSVP: https://www.eventbrite.com/e/outpro-lgbtq-networking-new-year-
- new-connections-sf-tickets-2004632107597
-URL:https://www.eventbrite.com/e/outpro-lgbtq-networking-new-year-new-conne
- ctions-sf-tickets-2004632107597
+ om/e/outpro-lgbtq-networking-7-orgs-new-year-new-connections-sf-tickets-20
+ 04632107597\nRSVP: https://www.eventbrite.com/e/outpro-lgbtq-networking-7-
+ orgs-new-year-new-connections-sf-tickets-2004632107597
+URL:https://www.eventbrite.com/e/outpro-lgbtq-networking-7-orgs-new-year-ne
+ w-connections-sf-tickets-2004632107597
 CATEGORIES:Out Professionals
 END:VEVENT
 BEGIN:VEVENT
 UID:bf0adc9ba1e8cbfa11f4cfdafdfa23c7b56bc6c3@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;TZID=America/New_York:20270120T180000
 DTEND;TZID=America/New_York:20270120T200000
 SUMMARY:OutPro Meaningful LGBTQ+ Networking - Philly
@@ -267,8 +312,55 @@ URL:https://www.eventbrite.com/e/outpro-meaningful-lgbtq-networking-philly-
 CATEGORIES:Out Professionals
 END:VEVENT
 BEGIN:VEVENT
+UID:91de1487e907e8c9eed29facfe338283c15eabf5@combined.philly-calendars
+DTSTAMP:20261216T050748Z
+DTSTART;TZID=America/New_York:20270120T180000
+DTEND;TZID=America/New_York:20270120T200000
+SUMMARY:OutPro x StartOut - LGBTQ+ Professionals & Allies Networking - NYC
+LOCATION:5th&Mad\, 7 East 36th Street\, New York\, NY 10016
+DESCRIPTION:Source: Out Professionals\nEvent page: https://www.eventbrite.c
+ om/e/outpro-x-startout-lgbtq-professionals-allies-networking-nyc-tickets-2
+ 006568151356\nRSVP: https://www.eventbrite.com/e/outpro-x-startout-lgbtq-p
+ rofessionals-allies-networking-nyc-tickets-2006568151356
+URL:https://www.eventbrite.com/e/outpro-x-startout-lgbtq-professionals-alli
+ es-networking-nyc-tickets-2006568151356
+CATEGORIES:Out Professionals
+END:VEVENT
+BEGIN:VEVENT
+UID:6a29cca493a8694d319267df5c1754b79970e992@combined.philly-calendars
+DTSTAMP:20261216T050748Z
+DTSTART;TZID=America/New_York:20270121T110000
+DTEND;TZID=America/New_York:20270121T120000
+SUMMARY:Workshop - Performing Under Pressure Masterclass
+LOCATION:Online
+DESCRIPTION:An engaging\, story-led session on the science of stress: what 
+ happens to the nervous system under pressure\, and how it affects inclusiv
+ e behavior\, decision-making\, communication\, creativity\, team cohesion\
+ , etc. Participants leave with simple tools to regulate their nervous syst
+ em\, followed by a guid...\n\nSource: myGwork\nEvent page: https://mygwork
+ .com/events/workshop-performing-under-pressure-masterclass\nRSVP: https://
+ mygwork.com/events/workshop-performing-under-pressure-masterclass
+URL:https://mygwork.com/events/workshop-performing-under-pressure-mastercla
+ ss
+CATEGORIES:myGwork
+END:VEVENT
+BEGIN:VEVENT
+UID:dda92e9f72d830ab1731c69b9d0a7476d561cebf@combined.philly-calendars
+DTSTAMP:20261216T050748Z
+DTSTART;TZID=America/New_York:20270121T120000
+DTEND;TZID=America/New_York:20270121T143000
+SUMMARY:Out in Tech Amsterdam | Third Thursdays
+LOCATION:Cafe Saarein
+DESCRIPTION:Join our monthly after work drinks event\, hosted the third Thu
+ rsday of every month at Cafe Saarein.\n\nSource: myGwork\nEvent page: http
+ s://mygwork.com/events/out-in-tech-amsterdam-third-thursdays-2\nRSVP: http
+ s://mygwork.com/events/out-in-tech-amsterdam-third-thursdays-2
+URL:https://mygwork.com/events/out-in-tech-amsterdam-third-thursdays-2
+CATEGORIES:myGwork
+END:VEVENT
+BEGIN:VEVENT
 UID:3d46f091de97020a0a857caa9d1a45d470f066d1@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;TZID=America/New_York:20270121T203000
 DTEND;TZID=America/New_York:20270122T000000
 SUMMARY:Greater Los Angeles: New Year\, New Connections
@@ -287,8 +379,8 @@ URL:https://buildoutalliance.org/upcoming-events/2027-01-la-newyearnewconne
 CATEGORIES:Build Out Alliance
 END:VEVENT
 BEGIN:VEVENT
-UID:b1c3c545dc43c41979188a5d5eafa25108db097a@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+UID:8274649621b19f606bf115de0d5ab0b017785972@combined.philly-calendars
+DTSTAMP:20261216T050748Z
 DTSTART;TZID=America/New_York:20270121T210000
 DTEND;TZID=America/New_York:20270121T230000
 SUMMARY:San Francisco Bay Area: Kick-off Happy Hour
@@ -299,16 +391,35 @@ DESCRIPTION:Join our San Francisco Bay Area group to kick off the new year
  eal estate industry! Mingle in Blu Dot’s showroom\, play interactive net
  working bingo for prizes\, and get an exclusive sneak peek at our exciting
   calendar ahead.\n\nSource: Build Out Alliance\nEvent page: https://buildo
- utalliance.org/upcoming-events/2026-12-sf-kick-off-happy-hour\nRSVP: https
+ utalliance.org/upcoming-events/2027-01-sf-kick-off-happy-hour\nRSVP: https
  ://www.eventbrite.com/e/san-francisco-bay-area-kick-off-happy-hour-tickets
  -2006812014758?aff=oddtdtcreator&keep_tld=true
-URL:https://buildoutalliance.org/upcoming-events/2026-12-sf-kick-off-happy-
+URL:https://buildoutalliance.org/upcoming-events/2027-01-sf-kick-off-happy-
  hour
 CATEGORIES:Build Out Alliance
 END:VEVENT
 BEGIN:VEVENT
+UID:645f22ac22cb2f066dd0c9bb682af363a9208a8b@combined.philly-calendars
+DTSTAMP:20261216T050748Z
+DTSTART;TZID=America/New_York:20270126T133000
+DTEND;TZID=America/New_York:20270126T163000
+SUMMARY:GPN with Martin Bartsch Founder\, SoBermo and HappyCodes - Networki
+ ng evening and dinner
+LOCATION:The Civil Service Club Great Scotland Yard\, London\, SW1A 2HJ
+DESCRIPTION:Join us for an inspiring evening of social and business network
+ ing\, followed by an optional dinner—hosted by Jean-François Dor\, foun
+ der of the Gay Professional Network\, since 2010.\n\nSource: myGwork\nEven
+ t page: https://mygwork.com/events/gpn-with-martin-bartsch-founder-sobermo
+ -and-happycodes-networking-evening-and-dinner\nRSVP: https://mygwork.com/e
+ vents/gpn-with-martin-bartsch-founder-sobermo-and-happycodes-networking-ev
+ ening-and-dinner
+URL:https://mygwork.com/events/gpn-with-martin-bartsch-founder-sobermo-and-
+ happycodes-networking-evening-and-dinner
+CATEGORIES:myGwork
+END:VEVENT
+BEGIN:VEVENT
 UID:50a1d52bec62a4fe92eba96875f3d08cec0229b7@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;TZID=America/New_York:20270126T173000
 DTEND;TZID=America/New_York:20270126T193000
 SUMMARY:LGBTQ+ Health and Wellness Fair 2027
@@ -327,8 +438,39 @@ URL:https://members.thinkiba.com/calendar/Details/lgbtq-health-and-wellness
 CATEGORIES:Independence Business Alliance (Philadelphia LGBTQ+ chamber)
 END:VEVENT
 BEGIN:VEVENT
+UID:a2a5d20591ba1245654408251f2565ce41af8d7a@combined.philly-calendars
+DTSTAMP:20261216T050748Z
+DTSTART;TZID=America/New_York:20270127T123000
+DTEND;TZID=America/New_York:20270127T160000
+SUMMARY:#SheMeets - A Network for Women in Tech
+LOCATION:BOX Piccadilly London\, England
+DESCRIPTION:Join the #SheMeets networking evening in London which celebrate
+ s\, connects\, and empowers Women in Tech!\n\nSource: myGwork\nEvent page:
+  https://mygwork.com/events/shemeets-a-network-for-women-in-tech\nRSVP: ht
+ tps://mygwork.com/events/shemeets-a-network-for-women-in-tech
+URL:https://mygwork.com/events/shemeets-a-network-for-women-in-tech
+CATEGORIES:myGwork
+END:VEVENT
+BEGIN:VEVENT
+UID:8a10d4616ea689ecb1986c3af70942e880188570@combined.philly-calendars
+DTSTAMP:20261216T050748Z
+DTSTART;TZID=America/New_York:20270128T110000
+DTEND;TZID=America/New_York:20270128T120000
+SUMMARY:Level 2: ERG Leadership Essentials - Employee Resource Group Leader
+ ship Programme
+LOCATION:Online
+DESCRIPTION:Core Focus: Strategic planning\, executive engagement\, and mea
+ surable impact\n\nSource: myGwork\nEvent page: https://mygwork.com/events/
+ level-2-erg-leadership-essentials-employee-resource-group-leadership-progr
+ amme\nRSVP: https://mygwork.com/events/level-2-erg-leadership-essentials-e
+ mployee-resource-group-leadership-programme
+URL:https://mygwork.com/events/level-2-erg-leadership-essentials-employee-r
+ esource-group-leadership-programme
+CATEGORIES:myGwork
+END:VEVENT
+BEGIN:VEVENT
 UID:93f92bdf7f0e05fc215013bfe977f90a5ed16a2d@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;TZID=America/New_York:20270130T110000
 DTEND;TZID=America/New_York:20270130T130000
 SUMMARY:LGBTQ+ Secrets of the Met Museum Tour • NYC
@@ -344,7 +486,7 @@ CATEGORIES:Out Professionals
 END:VEVENT
 BEGIN:VEVENT
 UID:d7b9e4f8e04ad08e1dd83dea5c254ae91424632c@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;TZID=America/New_York:20270130T143000
 DTEND;TZID=America/New_York:20270130T163000
 SUMMARY:Unhung Heroes of the Met Museum Tour • NYC
@@ -359,8 +501,26 @@ URL:https://www.eventbrite.com/e/unhung-heroes-of-the-met-museum-tour-nyc-t
 CATEGORIES:Out Professionals
 END:VEVENT
 BEGIN:VEVENT
+UID:1d79e35aba00458232b70f5335ad66e64d0fc64c@combined.philly-calendars
+DTSTAMP:20261216T050748Z
+DTSTART;TZID=America/New_York:20270210T140000
+DTEND;TZID=America/New_York:20270210T160000
+SUMMARY:Evening drinks - meet people in Tech! (developers\, PMs\, designers
+ \, UX etc)
+LOCATION:Slug & Lettuce - George Street Edinburgh Edinburgh\, Edinburgh
+DESCRIPTION:We organise friendly informal networking events for people in T
+ ech to share ideas\, learn from each other\, and make new connections.\n\n
+ Source: myGwork\nEvent page: https://mygwork.com/events/evening-drinks-mee
+ t-people-in-tech-developers-pms-designers-ux-etc-1\nRSVP: https://mygwork.
+ com/events/evening-drinks-meet-people-in-tech-developers-pms-designers-ux-
+ etc-1
+URL:https://mygwork.com/events/evening-drinks-meet-people-in-tech-developer
+ s-pms-designers-ux-etc-1
+CATEGORIES:myGwork
+END:VEVENT
+BEGIN:VEVENT
 UID:a0c9735f6a0ae4ec0eae73096042a86b60b9ab71@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;TZID=America/New_York:20270210T170000
 DTEND;TZID=America/New_York:20270210T180000
 SUMMARY:THRIVE 2027: Information Session
@@ -377,8 +537,26 @@ URL:https://qcal.app/event/thrive-2027-information-session
 CATEGORIES:Pride at Work Canada
 END:VEVENT
 BEGIN:VEVENT
+UID:145aa01be055a32201a610da1019c6c84d5c1c43@combined.philly-calendars
+DTSTAMP:20261216T050748Z
+DTSTART;TZID=America/New_York:20270211T110000
+DTEND;TZID=America/New_York:20270211T120000
+SUMMARY:Innovation & Inclusion: LGBTQ+ Pioneers & Progress Quiz
+LOCATION:Online
+DESCRIPTION:This online quiz\, on Thursday 11 February 2027\, celebrates LG
+ BTQ+ innovation. Teams and individuals answer questions on LGBTQ+ pioneers
+ \, research and workplace progress\, followed by a short discussion of wha
+ t sits behind the answers.\n\nSource: myGwork\nEvent page: https://mygwork
+ .com/events/innovation-inclusion-lgbtq-pioneers-progress-quiz-1\nRSVP: htt
+ ps://mygwork.com/events/innovation-inclusion-lgbtq-pioneers-progress-quiz-
+ 1
+URL:https://mygwork.com/events/innovation-inclusion-lgbtq-pioneers-progress
+ -quiz-1
+CATEGORIES:myGwork
+END:VEVENT
+BEGIN:VEVENT
 UID:1e89f98f66ba94b35eef67899427a39cd7e087b0@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;TZID=America/New_York:20270211T120000
 DTEND;TZID=America/New_York:20270211T140000
 SUMMARY:Signal Through the Noise February Webinar
@@ -392,7 +570,7 @@ CATEGORIES:Out & Equal
 END:VEVENT
 BEGIN:VEVENT
 UID:28be60ca1b3714b0f5e410f8d610dff4f1c094a4@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;TZID=America/New_York:20270211T183000
 DTEND;TZID=America/New_York:20270211T203000
 SUMMARY:Wine Night LGBTQ+ Networking: Wine & Chocolate Pairings - NYC
@@ -407,7 +585,7 @@ CATEGORIES:Out Professionals
 END:VEVENT
 BEGIN:VEVENT
 UID:e56d60a3695d903734c391c92aeae74d9800009f@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;TZID=America/New_York:20270212T123000
 DTEND;TZID=America/New_York:20270212T143000
 SUMMARY:2027 APAC LGBTQ+ Workplace Inclusion Forum
@@ -420,7 +598,7 @@ CATEGORIES:Out & Equal
 END:VEVENT
 BEGIN:VEVENT
 UID:c6092eb82872af6711dc711d2b3171379204a352@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;TZID=America/New_York:20270219T090000
 DTEND;TZID=America/New_York:20270219T110000
 SUMMARY:2027 India Roundtable: Gurugram
@@ -433,7 +611,7 @@ CATEGORIES:Out & Equal
 END:VEVENT
 BEGIN:VEVENT
 UID:102ec888bbfad5efb75fb5d2ef55427f9d6198e6@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;TZID=America/New_York:20270220T160000
 DTEND;TZID=America/New_York:20270220T180000
 SUMMARY:Valley of the Queens - LGBTQ+ History of Polk & Tenderloin Walking 
@@ -450,7 +628,7 @@ CATEGORIES:Out Professionals
 END:VEVENT
 BEGIN:VEVENT
 UID:ff464d2091d4c6f7a320669828099e5144467235@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;TZID=America/New_York:20270223T183000
 DTEND;TZID=America/New_York:20270223T203000
 SUMMARY:Make Sandwiches to Support At-Risk LGBTQ+ Youth and Others - NYC
@@ -464,8 +642,27 @@ URL:https://www.eventbrite.com/e/make-sandwiches-to-support-at-risk-lgbtq-y
 CATEGORIES:Out Professionals
 END:VEVENT
 BEGIN:VEVENT
+UID:2a7438cecf7ff77f6a915e316ba280f16cf53322@combined.philly-calendars
+DTSTAMP:20261216T050748Z
+DTSTART;TZID=America/New_York:20270224T160000
+DTEND;TZID=America/New_York:20270224T203000
+SUMMARY:Winter Pride 2027 (Fierté des neiges)
+LOCATION:RBC QUAD
+DESCRIPTION:Pride at Work Canada's Winter Pride (Fierté des neiges) return
+ s to Montréal for an evening of learning and networking with other LGBTQ2
+ + professionals and allies\, hosted by RBC at RBC QUAD. • 4 to 5 PM: pan
+ el\, "The Power of Stories" • 5:30 to 8:30 PM: networking reception\, dr
+ inks and appetizers included Tickets in Canadian dollars on Eventbrite…\
+ n\nSource: Pride at Work Canada\nEvent page: https://qcal.app/event/winter
+ -pride-2027-fiert-des-neiges-montr-al-qc-ca\nRSVP: https://qcal.app/event/
+ winter-pride-2027-fiert-des-neiges-montr-al-qc-ca
+URL:https://qcal.app/event/winter-pride-2027-fiert-des-neiges-montr-al-qc-c
+ a
+CATEGORIES:Pride at Work Canada
+END:VEVENT
+BEGIN:VEVENT
 UID:924d21d1dd869b4c6e9ef38038354150b17d4785@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;TZID=America/New_York:20270306T110000
 DTEND;TZID=America/New_York:20270306T130000
 SUMMARY:Courageous Women of the Met Museum Tour • NYC
@@ -481,7 +678,7 @@ CATEGORIES:Out Professionals
 END:VEVENT
 BEGIN:VEVENT
 UID:d7aefe7ebf3cd6276deba93c3ad5d72c0ea82df7@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;TZID=America/New_York:20270311T120000
 DTEND;TZID=America/New_York:20270311T140000
 SUMMARY:Signal Through the Noise March Webinar
@@ -495,7 +692,7 @@ CATEGORIES:Out & Equal
 END:VEVENT
 BEGIN:VEVENT
 UID:c2f4c09a13a37c0e2a0d287fb552b4603ec6a67f@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;TZID=America/New_York:20270315T083000
 DTEND;TZID=America/New_York:20270315T103000
 SUMMARY:2027 Leadership Forum
@@ -507,7 +704,7 @@ CATEGORIES:Out & Equal
 END:VEVENT
 BEGIN:VEVENT
 UID:12c9fe0886e00a94257f1328b809133e77dac6a8@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;TZID=America/New_York:20270318T183000
 DTEND;TZID=America/New_York:20270318T203000
 SUMMARY:Wine Night LGBTQ+ Networking: Innovative Women Winemakers - NYC
@@ -522,7 +719,7 @@ CATEGORIES:Out Professionals
 END:VEVENT
 BEGIN:VEVENT
 UID:a9364e3f26d4f2cae3dcecc66860ecce3fad3ba4@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;TZID=America/New_York:20270323T120000
 DTEND;TZID=America/New_York:20270323T133000
 SUMMARY:Matrices: Trans\, Non-Binary & Agender Digital Connect
@@ -541,7 +738,7 @@ CATEGORIES:Pride at Work Canada
 END:VEVENT
 BEGIN:VEVENT
 UID:e8443f83a72400fa375860f6e8eb35e253f43f0c@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Club Leadership Summit
@@ -553,7 +750,7 @@ CATEGORIES:Reaching Out MBA (ROMBA)
 END:VEVENT
 BEGIN:VEVENT
 UID:901461a1ecc0f4e1c16fb93105f412ab30ff781f@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;TZID=America/New_York:20270415T120000
 DTEND;TZID=America/New_York:20270415T140000
 SUMMARY:Signal Through the Noise April Webinar
@@ -567,7 +764,7 @@ CATEGORIES:Out & Equal
 END:VEVENT
 BEGIN:VEVENT
 UID:bf55cb72a3676857a69940975e8b7bea41347c23@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;TZID=America/New_York:20270513T120000
 DTEND;TZID=America/New_York:20270513T140000
 SUMMARY:Signal Through the Noise May Webinar
@@ -581,7 +778,7 @@ CATEGORIES:Out & Equal
 END:VEVENT
 BEGIN:VEVENT
 UID:1c16221a4b492156e74af285331cbcb25d8629a6@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270608
 SUMMARY:LWT Summit (Lesbians Who Tech & Allies) (through Jun 9)
@@ -593,7 +790,7 @@ CATEGORIES:Lesbians Who Tech & Allies
 END:VEVENT
 BEGIN:VEVENT
 UID:f1f93aa0dbd761330ef975b49af24f9436a0b0a6@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;TZID=America/New_York:20270607T123000
 DTEND;TZID=America/New_York:20270607T203000
 SUMMARY:2027 Bay Area SF/Oakland Camp (through Jun 18)
@@ -607,8 +804,22 @@ URL:https://www.mavenyouth.org/event-details/2027-bay-area-sf-oakland-camp
 CATEGORIES:Maven Youth
 END:VEVENT
 BEGIN:VEVENT
+UID:6f746ac9ab1bbebbc8a051ea1483dafa0f2c3167@combined.philly-calendars
+DTSTAMP:20261216T050748Z
+DTSTART;TZID=America/New_York:20270610T120000
+DTEND;TZID=America/New_York:20270610T140000
+SUMMARY:Signal Through the Noise June Webinar
+LOCATION:Online
+DESCRIPTION:Partner Exclusive\, Webinar\n\nSource: Out & Equal\nEvent page:
+  https://outandequal.org/event/signal-through-the-noise-june-webinar-2027/
+ \nRSVP: on the event page
+URL:https://outandequal.org/event/signal-through-the-noise-june-webinar-202
+ 7/
+CATEGORIES:Out & Equal
+END:VEVENT
+BEGIN:VEVENT
 UID:6c00e9367dd03eb09bc9360d21f89c990e3a627c@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;TZID=America/New_York:20270711T103000
 DTEND;TZID=America/New_York:20270711T173000
 SUMMARY:2027 Online Summer Tech Camp (through Jul 23)
@@ -623,7 +834,7 @@ CATEGORIES:Maven Youth
 END:VEVENT
 BEGIN:VEVENT
 UID:42ec7f03ad38bce651e34b161845a18bc8cc19be@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;TZID=America/New_York:20270712T103000
 DTEND;TZID=America/New_York:20270712T183000
 SUMMARY:2027 Austin Summer Tech Camp (through Jul 23)
@@ -638,7 +849,7 @@ CATEGORIES:Maven Youth
 END:VEVENT
 BEGIN:VEVENT
 UID:0ac223b69f2e41a808e063c9885fff9ddc126532@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;TZID=America/New_York:20270802T103000
 DTEND;TZID=America/New_York:20270802T183000
 SUMMARY:2027 NYC Summer Camp (through Aug 13)
@@ -653,7 +864,7 @@ CATEGORIES:Maven Youth
 END:VEVENT
 BEGIN:VEVENT
 UID:3bef154f8131995cbdab9291363ad0b3c3566cd1@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;VALUE=DATE:20270909
 DTEND;VALUE=DATE:20270910
 SUMMARY:O4U Business (through Sep 11)
@@ -665,7 +876,7 @@ CATEGORIES:Out for Undergrad (O4U)
 END:VEVENT
 BEGIN:VEVENT
 UID:c3ed2793a45cd8b31c4e7f28ecd831849fff2a79@combined.philly-calendars
-DTSTAMP:20261215T081327Z
+DTSTAMP:20261216T050748Z
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270917
 SUMMARY:Engineering & Sciences (through Sep 18)
