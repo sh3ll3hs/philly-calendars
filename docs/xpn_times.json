@@ -4073,18 +4073,6 @@
   "time": "19:30",
   "url": "https://www.jambase.com/show/yasmin-williams-perelman-theater-20270403"
  },
- "519074": {
-  "checked": "2026-12-17",
-  "source": "http:202",
-  "time": null,
-  "url": "https://etix.prf.hn/click/camref:1101lGKCg/destination:https://www.etix.com/ticket/p/98983328/david-brightons-space-oddity-lansdowne-lansdowne-theater"
- },
- "519075": {
-  "checked": "2026-12-17",
-  "source": "http:202",
-  "time": null,
-  "url": "https://etix.prf.hn/click/camref:1101lGKCg/destination:https://www.etix.com/ticket/p/57063445/marshall-charloff-purple-xperience-lansdowne-lansdowne-theater?utm_source=jambase"
- },
  "519076": {
   "checked": "2026-12-17",
   "source": "http:202",
@@ -6670,5 +6658,17 @@
   "source": "jsonld",
   "time": "19:00",
   "url": "https://kungfunecktie.com/event/bruvvy/kung-fu-necktie/philadelphia-pennsylvania/"
+ },
+ "522881": {
+  "checked": "2026-12-19",
+  "source": "jsonld",
+  "time": "19:00",
+  "url": "https://kungfunecktie.com/event/rodeo-hyber/kung-fu-necktie/philadelphia-pennsylvania/"
+ },
+ "522883": {
+  "checked": "2026-12-19",
+  "source": "jsonld",
+  "time": "19:00",
+  "url": "https://kungfunecktie.com/event/birds-lower-coaster-afloat/kung-fu-necktie/philadelphia-pennsylvania/"
  }
 }
