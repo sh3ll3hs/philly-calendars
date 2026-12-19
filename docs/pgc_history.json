@@ -259,6 +259,25 @@
   "url": "https://phillygaycalendar.com/events/philadelphia-front-runners/",
   "venue": "Lloyd Hall Recreation Center"
  },
+ "30290-2026-12-26": {
+  "address": "1 Boathouse Row, Philadelphia, PA 19130",
+  "all_day": false,
+  "cats": [
+   "Sports",
+   "Sober"
+  ],
+  "date": "2026-12-26",
+  "desc": "Philadelphia Front Runners is a Philadelphia-based running/walking club for all LGBTQIA+ athletes & allies of all paces founded in 1983. Join us every Saturday Morning at 9:40 am at Lloyd Hall Recreation Center. This run/walk is on the Schuylkill River\u2026",
+  "end": "2026-12-26T10:40:00",
+  "id": 30290,
+  "performers": "",
+  "start": "2026-12-26T09:40:00",
+  "ticket": "https://www.strava.com/clubs/philadelphia-frontrunners-290917/",
+  "time": "4:40 AM \u2013 5:40 AM",
+  "title": "Philadelphia Front Runners",
+  "url": "https://phillygaycalendar.com/events/philadelphia-front-runners/",
+  "venue": "Lloyd Hall Recreation Center"
+ },
  "32685-2026-11-03": {
   "address": "255 S Camac St, Philadelphia, PA 19107, USA",
   "all_day": false,
@@ -4518,6 +4537,47 @@
   "title": "Syd: Beard Tour",
   "url": "https://phillygaycalendar.com/events/syd-beard-tour/",
   "venue": "The Fillmore Philadelphia"
+ },
+ "46388-2026-12-26": {
+  "address": "33 West Laurel Street, Philadelphia, PA, USA",
+  "all_day": false,
+  "cats": [
+   "Brunch",
+   "Celebrity",
+   "Drag",
+   "Performance"
+  ],
+  "date": "2026-12-26",
+  "desc": "Big Wig Brunch: The Ultimate Drag Experience brings brunch and show-stopping drag numbers to Punch Line Philly. The brunch runs on many Saturdays, with themed shows on select dates. This listing is for the Saturday, December 26 show at noon.LGBT+\u2026",
+  "end": "2026-12-26T14:00:00",
+  "id": 46388,
+  "performers": "",
+  "start": "2026-12-26T12:00:00",
+  "ticket": "https://www.ticketmaster.com/big-wig-brunch-the-ultimate-drag-philadelphia-pennsylvania-12-26-2026/event/02006557091F96B5",
+  "time": "7:00 AM",
+  "title": "Big Wig Brunch: The Ultimate Drag Experience",
+  "url": "https://phillygaycalendar.com/events/big-wig-brunch-the-ultimate-drag-experience-6/",
+  "venue": "Punch Line Philadelphia"
+ },
+ "46391-2026-12-26": {
+  "address": "33 West Laurel Street, Philadelphia, PA, USA",
+  "all_day": false,
+  "cats": [
+   "Celebrity",
+   "Comedy",
+   "People of Color"
+  ],
+  "date": "2026-12-26",
+  "desc": "Comedian Darren Fleet comes to Punch Line Philly for a night of stand-up. He is known for fast, playful comedy and a big online following. A second show is also listed nearby on the Live Nation page.LGBT+ connection: Darren Fleet\u2026",
+  "end": "2026-12-26T21:00:00",
+  "id": 46391,
+  "performers": "",
+  "start": "2026-12-26T19:00:00",
+  "ticket": "https://www.ticketmaster.com/darren-fleet-philadelphia-pennsylvania-12-26-2026/event/0200654A0A9484F6",
+  "time": "2:00 PM",
+  "title": "Darren Fleet",
+  "url": "https://phillygaycalendar.com/events/darren-fleet/",
+  "venue": "Punch Line Philadelphia"
  },
  "46453-2026-11-23": {
   "address": "1123 S Broad St, Philadelphia, PA 19147, USA",

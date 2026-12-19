@@ -4729,7 +4729,7 @@
 "fetched": "2026-12-07"
 }
 },
-"last_run": "2026-12-19T05:38:30.790312+00:00",
+"last_run": "2026-12-19T12:28:57.282207+00:00",
 "sources": {
 "2ndstfestival": {
 "checked": "2026-12-19",
@@ -4823,8 +4823,8 @@
 },
 "chconservancy": {
 "checked": "2026-12-19",
-"error": "error: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-"events": 0
+"error": "",
+"events": 24
 },
 "cherrystreetpier": {
 "checked": "2026-12-19",
@@ -4843,12 +4843,12 @@
 },
 "chinatownpcdc": {
 "checked": "2026-12-19",
-"error": "blocked: BlockedError: 403 from chinatown-pcdc.org",
+"error": "",
 "events": 0
 },
 "circularphiladelphia": {
 "checked": "2026-12-19",
-"error": "error: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+"error": "",
 "events": 0
 },
 "curtis": {
@@ -4869,11 +4869,11 @@
 "dice_theavelive": {
 "checked": "2026-12-19",
 "error": "",
-"events": 27
+"events": 26
 },
 "discoverypathways": {
 "checked": "2026-12-19",
-"error": "blocked: BlockedError: 403 from discoverypathways.org",
+"error": "",
 "events": 0
 },
 "dockstreetbeer": {
@@ -5009,7 +5009,7 @@
 "eventbrite_sincitycabaret": {
 "checked": "2026-12-19",
 "error": "",
-"events": 2
+"events": 1
 },
 "eventbrite_survivorwatchpartiesph": {
 "checked": "2026-12-19",
@@ -5074,7 +5074,7 @@
 "freelibraryfdn": {
 "checked": "2026-12-19",
 "error": "",
-"events": 0
+"events": 14
 },
 "friendsofcolumbussq": {
 "checked": "2026-12-19",
@@ -5119,7 +5119,7 @@
 "icaphila": {
 "checked": "2026-12-19",
 "error": "",
-"events": 0
+"events": 1
 },
 "inliquidart": {
 "checked": "2026-12-19",
@@ -5233,8 +5233,8 @@
 },
 "mtairycdc": {
 "checked": "2026-12-19",
-"error": "blocked: BlockedError: 403 from mtairycdc.org",
-"events": 0
+"error": "",
+"events": 5
 },
 "muralarts": {
 "checked": "2026-12-19",
@@ -5278,7 +5278,7 @@
 },
 "olneyculturelab": {
 "checked": "2026-12-19",
-"error": "error: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+"error": "",
 "events": 0
 },
 "paflaxproject": {
@@ -5299,7 +5299,7 @@
 "pennmuseum": {
 "checked": "2026-12-19",
 "error": "",
-"events": 14
+"events": 13
 },
 "philaathenaeum": {
 "checked": "2026-12-19",
@@ -5334,7 +5334,7 @@
 "phillyjazzscene": {
 "checked": "2026-12-19",
 "error": "",
-"events": 157
+"events": 153
 },
 "phillyorchards": {
 "checked": "2026-12-19",
@@ -5343,7 +5343,7 @@
 },
 "phillyrollerderby": {
 "checked": "2026-12-19",
-"error": "error: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+"error": "",
 "events": 0
 },
 "pistolasdelsur": {
@@ -5353,8 +5353,8 @@
 },
 "pleasetouchmuseum": {
 "checked": "2026-12-19",
-"error": "error: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-"events": 0
+"error": "",
+"events": 300
 },
 "popupplay": {
 "checked": "2026-12-19",
@@ -5413,8 +5413,8 @@
 },
 "schuylkillcenter": {
 "checked": "2026-12-19",
-"error": "blocked: BlockedError: 403 from schuylkillcenter.org",
-"events": 0
+"error": "",
+"events": 54
 },
 "sciencehistory": {
 "checked": "2026-12-19",
