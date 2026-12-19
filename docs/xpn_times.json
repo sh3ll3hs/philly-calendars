@@ -2909,12 +2909,6 @@
   "time": "20:00",
   "url": "https://www.tixr.com/groups/milkboy/events/the-jack-wharff-band-215227?utm_campaign=jambase&amp;utm_source=jambase"
  },
- "518748": {
-  "checked": "2026-11-19",
-  "source": "venue-site:milkboyphilly.com",
-  "time": "20:30",
-  "url": "https://www.tixr.com/groups/milkboy/events/huge-in-europe-208461?utm_campaign=jambase&amp;utm_source=jambase"
- },
  "518750": {
   "checked": "2026-11-19",
   "source": "venue-site:milkboyphilly.com",
@@ -6670,5 +6664,23 @@
   "source": "jsonld",
   "time": "19:00",
   "url": "https://kungfunecktie.com/event/birds-lower-coaster-afloat/kung-fu-necktie/philadelphia-pennsylvania/"
+ },
+ "522892": {
+  "checked": "2026-12-19",
+  "source": "venue-site:milkboyphilly.com",
+  "time": "20:00",
+  "url": "https://www.tixr.com/groups/milkboy/events/carla-gamble-live-album-recording-218610"
+ },
+ "522895": {
+  "checked": "2026-12-19",
+  "source": "venue-site:milkboyphilly.com",
+  "time": "19:00",
+  "url": "https://www.tixr.com/groups/milkboy/events/hue-219327"
+ },
+ "522898": {
+  "checked": "2026-12-19",
+  "source": "venue-site:milkboyphilly.com",
+  "time": "19:00",
+  "url": "https://www.tixr.com/groups/milkboy/events/sum-sun-219205"
  }
 }
