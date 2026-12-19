@@ -22,7 +22,7 @@
   },
   "154406|2026-12-19": {
    "branch": "Parkway Central Library",
-   "category": 5,
+   "category": null,
    "desc": "Habari Gani? (What's the news?)\n\nJoin us for a celebration of Kwanzaa led by miss honey!\n\nParticipants will explore the Nguzo Saba (the seven principles of Kwanzaa) by connecting each principle to the daily lives, behaviors, and functions of honey bees. Afterward, we will craft beeswax candles in the traditional colors of Kwanzaa(red, black, and green) and discuss the symbolism of each color as it relates to the principles.\n This event will take place in the Central Children's Department's\u2026",
    "id": "154406",
    "start": "2026-12-19T14:00:00",
@@ -590,16 +590,6 @@
    "title": "Baby Storytime",
    "url": "https://libwww.freelibrary.org/calendar/event/176053"
   },
-  "176091|2026-12-04": {
-   "branch": "Charles Santore Library",
-   "category": null,
-   "desc": "We've filled our meeting room with toys good for a range of ages. Come and socialize in the comfort of the library!\n Groups can call to arrange a separate visit at 215-686-1766.",
-   "id": "176091",
-   "start": "2026-12-04T10:00:00",
-   "timed": true,
-   "title": "Library Playgroup",
-   "url": "https://libwww.freelibrary.org/calendar/event/176091"
-  },
   "176092|2026-12-11": {
    "branch": "Charles Santore Library",
    "category": null,
@@ -649,6 +639,16 @@
    "timed": true,
    "title": "Chair Yoga with Lindsey",
    "url": "https://libwww.freelibrary.org/calendar/event/176118"
+  },
+  "176119|2026-12-28": {
+   "branch": "Charles Santore Library",
+   "category": null,
+   "desc": "Chair Yoga is a form of yoga that uses a chair as the main prop versus a traditional mat. This makes the practice more accessible to those that have trouble putting pressure on the knees and wrists, and is suitable for all levels and ages. The program will be taught by Lindsey Gill, a certified yoga teacher with 4 years of experience teaching in the Philadelphia area. Please wear comfortable clothing and be prepared to have fun and try something new!",
+   "id": "176119",
+   "start": "2026-12-28T17:45:00",
+   "timed": true,
+   "title": "Chair Yoga with Lindsey",
+   "url": "https://libwww.freelibrary.org/calendar/event/176119"
   },
   "176131|2026-12-07": {
    "branch": "Charles Santore Library",
@@ -860,16 +860,6 @@
    "title": "Read, Baby, Read Baby Storytime",
    "url": "https://libwww.freelibrary.org/calendar/event/177491"
   },
-  "178551|2026-12-04": {
-   "branch": "Independence Library",
-   "category": null,
-   "desc": "Join Ms. Chen on Fridays at 10:30am for stories, songs, rhymes, and bounces! Bubbles will end storytime. Then stay after for our playgroup! This program is for babies and toddlers with their caregivers. Siblings are welcome.",
-   "id": "178551",
-   "start": "2026-12-04T10:30:00",
-   "timed": true,
-   "title": "Read, Baby, Read: Storytime  Playgroup",
-   "url": "https://libwww.freelibrary.org/calendar/event/178551"
-  },
   "178552|2026-12-11": {
    "branch": "Independence Library",
    "category": null,
@@ -889,16 +879,6 @@
    "timed": true,
    "title": "Read, Baby, Read: Storytime  Playgroup",
    "url": "https://libwww.freelibrary.org/calendar/event/178553"
-  },
-  "178569|2026-12-04": {
-   "branch": "Lillian Marrero Library",
-   "category": null,
-   "desc": "Fridays 10:30 am - 1:30 pm (November 6 - December 18, 2026)\n Adults are invited to this FREE class for English language learners. Each week we read, write, and speak in English - and cook a meal together.\n To sign up, visit www.bit.ly/EAEnglish\n Questions? Email us at kitchenfreelibrary.org",
-   "id": "178569",
-   "start": "2026-12-04T10:30:00",
-   "timed": true,
-   "title": "Edible Alphabet: Learn English Through Cooking",
-   "url": "https://libwww.freelibrary.org/calendar/event/178569"
   },
   "178570|2026-12-18": {
    "branch": "Lillian Marrero Library",
@@ -1002,7 +982,7 @@
   },
   "179872|2026-12-29": {
    "branch": "Lucien E. Blackwell West Philadelphia Regional Library",
-   "category": 5,
+   "category": null,
    "desc": "This program is an opportunity for students to practice their reading skills, with one-on-one support from your local librarian! Drop in for a 20-minute session, pick out a book (or two) and read aloud with a librarian to build your skills and level up your reading comprehension. This program is designed to support, but not replace, curriculum in school, as practicing reading skills is the best way to build reading skills. Pre-K through 3rd grade encouraged, 4th grade through 6th grade welcome.",
    "id": "179872",
    "start": "2026-12-29T17:00:00",
@@ -1049,16 +1029,6 @@
    "timed": true,
    "title": "Sew What?! Donatucci Evening Sewcial",
    "url": "https://libwww.freelibrary.org/calendar/event/179997"
-  },
-  "180006|2026-12-04": {
-   "branch": "Thomas F. Donatucci, Sr. Library",
-   "category": null,
-   "desc": "Sew What?! Is a clever and creative get together for crafters who do crochet, knitting, sewing, embroidery, quilting, felting, and more. \n\nWant to share what you're making with other fabric crafters? Join us to collaborate and learn. \n\nIn-person, Fridays from 2-4pm. Bring in your project, or use one of ours. \n\nFor any skill, craft or technique level....Sew What?!",
-   "id": "180006",
-   "start": "2026-12-04T14:00:00",
-   "timed": true,
-   "title": "Sew What?! Donatucci Afternoon Sewcial",
-   "url": "https://libwww.freelibrary.org/calendar/event/180006"
   },
   "180007|2026-12-11": {
    "branch": "Thomas F. Donatucci, Sr. Library",
@@ -1109,16 +1079,6 @@
    "timed": true,
    "title": "How to Talk with Kids about Books (for grownups)",
    "url": "https://libwww.freelibrary.org/calendar/event/181068"
-  },
-  "181118|2026-12-04": {
-   "branch": "Northeast Regional Library",
-   "category": null,
-   "desc": "Fun Fridays\n Fridays at 3 PM\n Join us on Fridays for crafts, science experiments, or games! This program is for school age children, beginning at 3 p.m\n https://www.facebook.com/northeast.childrens/",
-   "id": "181118",
-   "start": "2026-12-04T15:00:00",
-   "timed": true,
-   "title": "Fun Fridays",
-   "url": "https://libwww.freelibrary.org/calendar/event/181118"
   },
   "181119|2026-12-11": {
    "branch": "Northeast Regional Library",
@@ -1392,7 +1352,7 @@
   },
   "181393|2026-12-29": {
    "branch": "South Philadelphia Library",
-   "category": 10,
+   "category": null,
    "desc": "Join us for Super Smash Bros on the Switch! New players and experienced pros are all welcome. Hang out, play games, make new friends.\n From 3:30 to 5:00 p.m. in the Computer Lab. Snacks provided.",
    "id": "181393",
    "start": "2026-12-29T15:30:00",
@@ -1422,13 +1382,23 @@
   },
   "181404|2026-12-28": {
    "branch": "South Philadelphia Library",
-   "category": 1,
+   "category": null,
    "desc": "Folks of all ages who knit, sew, crochet, weave, or stitch are welcome to bring their projects and join us to work on them in the company of other crafty people!\n Some materials and assistance may be provided based on availability.\n Note: this program does not meet the 3rd Monday of each month due to the South Philly Friends meeting.",
    "id": "181404",
    "start": "2026-12-28T17:00:00",
    "timed": true,
    "title": "Stitch Craft: Crafting Circle",
    "url": "https://libwww.freelibrary.org/calendar/event/181404"
+  },
+  "181430|2026-12-22": {
+   "branch": "Parkway Central Library",
+   "category": null,
+   "desc": "There is a critical need for blood donations in the region and in the nation in general. The need for blood is constant and only volunteer donors can fulfill that need for patients in our community. Nationwide, someone needs a unit of blood every 2 to 3 seconds and most of us will need blood in our lifetime. Can you help?\n The event will be held in the Skyline Room 1:00-6:00 PM. To schedule an appointment, click:\u2026",
+   "id": "181430",
+   "start": "2026-12-22T13:00:00",
+   "timed": true,
+   "title": "Red Cross Blood Drive",
+   "url": "https://libwww.freelibrary.org/calendar/event/181430"
   },
   "181473|2026-12-19": {
    "branch": "Fishtown Community Library",
@@ -1479,16 +1449,6 @@
    "timed": true,
    "title": "Guitar Lessons with a Librarian",
    "url": "https://libwww.freelibrary.org/calendar/event/181536"
-  },
-  "181542|2026-12-04": {
-   "branch": "Independence Library",
-   "category": null,
-   "desc": "Join our monthly diamond painting club for kids! Bedazzle new projects each month like stickers, keychains, ornaments, books, canvasses, and more. You are also welcome to bring your own things to bedazzle!\n This program meets on the first Friday of each month from 3:00 - 4:30 p.m.: October 2, November 6, December 4. Please note this program is for children and their accompanying caregivers only.",
-   "id": "181542",
-   "start": "2026-12-04T15:00:00",
-   "timed": true,
-   "title": "Diamond Painting Club",
-   "url": "https://libwww.freelibrary.org/calendar/event/181542"
   },
   "181547|2026-12-07": {
    "branch": "Katharine Drexel Library",
@@ -1592,7 +1552,7 @@
   },
   "181684|2026-12-29": {
    "branch": "Thomas F. Donatucci, Sr. Library",
-   "category": 3,
+   "category": null,
    "desc": "Mobile Constituent Services with State Rep Regina Young Every Tuesday from 12:00 P.M.-4.00 P.M.\n\nThe Office of PA State Representative Regina Young provides constituent services at the Donatucci Library every Tuesday from 12:00 p.m. to 4:00 p.m. Representatives provide assistance with SEPTA senior I.D., disability placards, unemployment claims, consumer complaints and more.",
    "id": "181684",
    "start": "2026-12-29T12:00:00",
@@ -1652,7 +1612,7 @@
   },
   "181822|2026-12-22": {
    "branch": "Parkway Central Library",
-   "category": 1,
+   "category": null,
    "desc": "Stop by the Art Department between 12 and 2pm to work on collage, drawing, painting and more in this self-led, informal art making group! Art supplies are available any time the Art Department is open. Our community collage station has scissors, glue and lots of paper and magazines donated especially for the purpose of collage making. We also have drawing and watercolor supplies available upon request at the reference desk. \n A note about magazines: Our collage materials are donated; we do not\u2026",
    "id": "181822",
    "start": "2026-12-22T12:00:00",
@@ -1960,16 +1920,6 @@
    "title": "Twilight Tales Family Story Time",
    "url": "https://libwww.freelibrary.org/calendar/event/182075"
   },
-  "182089|2026-12-04": {
-   "branch": "Lucien E. Blackwell West Philadelphia Regional Library",
-   "category": null,
-   "desc": "Join us every Friday for lap time with stories, songs, rhymes, and bounces! Stay after storytime for playgroup. This program is for babies and their caregivers. Siblings are welcome. Read, Baby, Read is made possible by a generous grant from the William Penn Foundation.",
-   "id": "182089",
-   "start": "2026-12-04T11:00:00",
-   "timed": true,
-   "title": "Read, Baby, Read Storytime  Playgroup",
-   "url": "https://libwww.freelibrary.org/calendar/event/182089"
-  },
   "182090|2026-12-11": {
    "branch": "Lucien E. Blackwell West Philadelphia Regional Library",
    "category": null,
@@ -2110,16 +2060,6 @@
    "title": "Crafty Wednesdays at the Fumo Family Library",
    "url": "https://libwww.freelibrary.org/calendar/event/182258"
   },
-  "182271|2026-12-04": {
-   "branch": "Fumo Family Library",
-   "category": null,
-   "desc": "Move with greater ease, build strength, and feel better in your body.\n Join us for a free, welcoming chair yoga class that combines accessible yoga postures, functional strengthening, balance exercises, and mindful breathing. Practice seated or standing with chair support, using resistance and movement to improve mobility, stability, and body awareness.\n Whether you're new to yoga or looking for a supportive way to stay active, you'll find options to meet you where you are, with opportunities\u2026",
-   "id": "182271",
-   "start": "2026-12-04T15:00:00",
-   "timed": true,
-   "title": "Chair Yoga for Strength, Balance  Mobility",
-   "url": "https://libwww.freelibrary.org/calendar/event/182271"
-  },
   "182272|2026-12-11": {
    "branch": "Fumo Family Library",
    "category": null,
@@ -2139,16 +2079,6 @@
    "timed": true,
    "title": "Chair Yoga for Strength, Balance  Mobility",
    "url": "https://libwww.freelibrary.org/calendar/event/182273"
-  },
-  "182286|2026-12-04": {
-   "branch": "Fumo Family Library",
-   "category": null,
-   "desc": "Come join us at the Fumo Family Library for multiplayer Nintendo Switch 2 gaming on the big screen! This is a family-friendly event open to children and their caregivers.",
-   "id": "182286",
-   "start": "2026-12-04T15:30:00",
-   "timed": true,
-   "title": "Nintendo Thursdays!",
-   "url": "https://libwww.freelibrary.org/calendar/event/182286"
   },
   "182287|2026-12-11": {
    "branch": "Fumo Family Library",
@@ -2209,16 +2139,6 @@
    "timed": true,
    "title": "Monday Teen Hangout",
    "url": "https://libwww.freelibrary.org/calendar/event/182304"
-  },
-  "182315|2026-12-04": {
-   "branch": "Philadelphia City Institute",
-   "category": null,
-   "desc": "Looking for something to do on a Friday afternoon? Come play video games with us! There will be snacks along with random banter--just drop in!\n This program runs every Friday the library is open from 3:00 p.m. to 4:45 p.m. Located in the meeting room on the ground floor.",
-   "id": "182315",
-   "start": "2026-12-04T15:00:00",
-   "timed": true,
-   "title": "Teen Video Game Hangouts",
-   "url": "https://libwww.freelibrary.org/calendar/event/182315"
   },
   "182316|2026-12-11": {
    "branch": "Philadelphia City Institute",
@@ -2520,16 +2440,6 @@
    "title": "Tuesday Night Yoga",
    "url": "https://libwww.freelibrary.org/calendar/event/183074"
   },
-  "183105|2026-12-04": {
-   "branch": "Tacony Library",
-   "category": null,
-   "desc": "Fridays 9-10 am (Oct. 2, 16, 30, Nov. 6, 20 and Dec. 4, 2026)\n Join us for a series of six meetings, hosted by the Tacony Library, in which we'll discuss excerpts from two books: We Beat the Street: How a Friendship Pact Led to Success, and Living and Dying in Brick City. The first book tells the inspiring story of Sampson Davis and two friends from a poor inner-city neighborhood in Newark, NJ. Despite the challenges and negative peer pressure they faced, they made a pact in high school to go\u2026",
-   "id": "183105",
-   "start": "2026-12-04T09:00:00",
-   "timed": true,
-   "title": "English Language Learners Book Club - Online",
-   "url": "https://libwww.freelibrary.org/calendar/event/183105"
-  },
   "183111|2026-12-31": {
    "branch": "Northeast Regional Library",
    "category": 1,
@@ -2562,7 +2472,7 @@
   },
   "183132|2026-12-23": {
    "branch": "Northeast Regional Library",
-   "category": 3,
+   "category": null,
    "desc": "English Conversation Practice\n Build your confidence in listening to and speaking English in a welcoming atmosphere with other adult learners. The session is free. All are welcome! Wednesdays at 2:00 PM. No registration required.",
    "id": "183132",
    "start": "2026-12-23T14:00:00",
@@ -2639,16 +2549,6 @@
    "timed": true,
    "title": "Holmesburg Library Book Club",
    "url": "https://libwww.freelibrary.org/calendar/event/183258"
-  },
-  "183296|2026-12-04": {
-   "branch": "Walnut Street West Library",
-   "category": null,
-   "desc": "Build your confidence in speaking English while meeting other adults in a casual learning environment. No registration is required. This group is for intermediate/advanced English speakers and is led by Free Library volunteer Candice.\n Questions? Email adultlearningfreelibrary.org or call 215-686-8664.",
-   "id": "183296",
-   "start": "2026-12-04T12:00:00",
-   "timed": true,
-   "title": "English Conversation Group - Intermediate+",
-   "url": "https://libwww.freelibrary.org/calendar/event/183296"
   },
   "183297|2026-12-11": {
    "branch": "Walnut Street West Library",
@@ -2970,16 +2870,6 @@
    "title": "\u4e2d\u6587\u6545\u4e8b\u6642\u9593 (Chinese Storytime)",
    "url": "https://libwww.freelibrary.org/calendar/event/183536"
   },
-  "183540|2026-12-04": {
-   "branch": "Walnut Street West Library",
-   "category": 5,
-   "desc": "Bring a blanket snack and meet us at 43rd St. Chester Ave. near the Clark Park playground for stories, songs, fun bubbles! In case of rain, storytime will be held at the Walnut Street West library at 201 South 40th Street; please check our socials for day-of updates. All ages welcome!",
-   "id": "183540",
-   "start": "2026-12-04T10:00:00",
-   "timed": true,
-   "title": "Clark Park Storytime",
-   "url": "https://libwww.freelibrary.org/calendar/event/183540"
-  },
   "183547|2026-12-05": {
    "branch": "Walnut Street West Library",
    "category": null,
@@ -3032,7 +2922,7 @@
   },
   "183582|2026-12-29": {
    "branch": "Walnut Street West Library",
-   "category": 3,
+   "category": null,
    "desc": "Join us after school for anime, conversation, and fun! Each month we'll feature a different anime series to binge and discuss, from popular favorites to series you may have missed.\n\nHelp choose what we watch next by voting on our monthly series! Come discover something new and meet other fans! No registration is required. \n This Month: Spy X Family",
    "id": "183582",
    "start": "2026-12-29T15:15:00",
@@ -3660,16 +3550,6 @@
    "title": "Toddler Storytime",
    "url": "https://libwww.freelibrary.org/calendar/event/184001"
   },
-  "184013|2026-12-04": {
-   "branch": "Whitman Library",
-   "category": null,
-   "desc": "Join Whitman Librarian Ms. Rachel for storytime in the library meeting room!\n Sharing songs, stories, and rhymes will help develop a love of reading from an early age.\n This storytime is geared towards toddlers, preschoolers and their caregivers, but babies and older siblings are welcome. After storytime, attendees are welcome to stay and play with the library's toys in the children's area.\n For day-of event cancellation or updates please check Facebook or call us at 215-685-1754. No school or\u2026",
-   "id": "184013",
-   "start": "2026-12-04T10:15:00",
-   "timed": true,
-   "title": "Storytime",
-   "url": "https://libwww.freelibrary.org/calendar/event/184013"
-  },
   "184014|2026-12-11": {
    "branch": "Whitman Library",
    "category": 5,
@@ -3890,6 +3770,16 @@
    "title": "ID Clinic",
    "url": "https://libwww.freelibrary.org/calendar/event/184083"
   },
+  "184085|2026-12-31": {
+   "branch": "Parkway Central Library",
+   "category": 4,
+   "desc": "PHILADELPHIA'S BLACK DREAMKEEPERS, 1976-2026\n Public Exhibit: Extended through December 31, 2026\n In collaboration with the Center for Black Educator Development, Free Library Exhibitions presents a history of Black educators and the education of Black students in Philadelphia.\n Drawing on the \"Dreamkeepers\" framework developed by Dr. Gloria Ladson-Billings, the project honors generations of Black Philly educators who have sustained Black pedagogical traditions grounded in cultural pride,\u2026",
+   "id": "184085",
+   "start": "2026-12-31T13:00:00",
+   "timed": true,
+   "title": "Teaching Freedom: PHILADELPHIA'S BLACK DREAMKEEPERS, 1976-2026",
+   "url": "https://libwww.freelibrary.org/calendar/event/184085"
+  },
   "184101|2026-12-05": {
    "branch": "Widener Library",
    "category": null,
@@ -4010,16 +3900,6 @@
    "title": "Author Talk Paul Prescod",
    "url": "https://libwww.freelibrary.org/calendar/event/184164"
   },
-  "184193|2026-12-04": {
-   "branch": "Walnut Street West Library",
-   "category": null,
-   "desc": "Do you love LEGOS, blocks, Magna-Tiles, Lincoln Logs or anything you can build? If so, then stop by Builder Club to construct your wildest dreams! All ages welcome; toddlers will have their own space to build with age-appropriate blocks.",
-   "id": "184193",
-   "start": "2026-12-04T15:00:00",
-   "timed": true,
-   "title": "Builder Club: For Kids of All ages",
-   "url": "https://libwww.freelibrary.org/calendar/event/184193"
-  },
   "184194|2026-12-11": {
    "branch": "Walnut Street West Library",
    "category": null,
@@ -4049,6 +3929,16 @@
    "timed": true,
    "title": "Builder Club: For Kids of All ages",
    "url": "https://libwww.freelibrary.org/calendar/event/184196"
+  },
+  "184197|2027-01-22": {
+   "branch": "Walnut Street West Library",
+   "category": 5,
+   "desc": "Do you love LEGOS, blocks, Magna-Tiles, Lincoln Logs or anything you can build? If so, then stop by Builder Club to construct your wildest dreams! All ages welcome; toddlers will have their own space to build with age-appropriate blocks.",
+   "id": "184197",
+   "start": "2027-01-22T15:00:00",
+   "timed": true,
+   "title": "Builder Club: For Kids of All ages",
+   "url": "https://libwww.freelibrary.org/calendar/event/184197"
   },
   "184207|2026-12-15": {
    "branch": "Northeast Regional Library",
@@ -4330,16 +4220,6 @@
    "title": "Stitching Legacy: A Community Art Project",
    "url": "https://libwww.freelibrary.org/calendar/event/184433"
   },
-  "184436|2026-12-04": {
-   "branch": "Bustleton Library",
-   "category": null,
-   "desc": "Senator Picozzi's \"Scam Jam\" with the Office of the Pennsylvania Attorney General \n Friday, December 4, 2026 11 AM \n Scammers are constantly changing their stories, adopting the latest technology, and finding new ways to reach potential victims. With thousands of scams already circulating-and new ones emerging all the time-keeping up with every individual scam can feel impossible. Fortunately, while the scams may change, the strategies behind them are surprisingly predictable. Through engaging\u2026",
-   "id": "184436",
-   "start": "2026-12-04T11:00:00",
-   "timed": true,
-   "title": "Senator Picozzi's \"Scam Jam\" with the Office of the Pennsylvania Attorney General",
-   "url": "https://libwww.freelibrary.org/calendar/event/184436"
-  },
   "184438|2026-12-10": {
    "branch": "Parkway Central Library",
    "category": null,
@@ -4369,16 +4249,6 @@
    "timed": true,
    "title": "Author Event: Sophia Demas",
    "url": "https://libwww.freelibrary.org/calendar/event/184460"
-  },
-  "184495|2026-12-04": {
-   "branch": "Parkway Central Library",
-   "category": null,
-   "desc": "Join true crime author Kathryn Canavan as she discusses her book \"Killer in the House: Ten Days of Terror in the Pennsylvania Suburbs\" which chronicles one of the most shocking crimes in the history of Bucks County. \n This event will be held in Room 131/32 in the Heim Center.",
-   "id": "184495",
-   "start": "2026-12-04T11:00:00",
-   "timed": true,
-   "title": "\"Killer in the House\" by Kathryn Canavan",
-   "url": "https://libwww.freelibrary.org/calendar/event/184495"
   },
   "184496|2026-12-22": {
    "branch": "Wyoming Library",
@@ -4760,15 +4630,15 @@
    "title": "Read Baby Read Storytime  Playgroup",
    "url": "https://libwww.freelibrary.org/calendar/event/184614"
   },
-  "184626|2026-12-04": {
+  "184615|2027-01-06": {
    "branch": "Blanche A. Nixon/Cobbs Creek Library",
-   "category": null,
-   "desc": "Join us for Preschool Storytime every Friday! Enjoy stories, rhythms, and songs. Stay after Storytime for playgroup. This program is intended for ages 2 to 5 and their caregivers. Siblings are welcome.",
-   "id": "184626",
-   "start": "2026-12-04T11:00:00",
+   "category": 5,
+   "desc": "Join us every Wednesday at 2pm for stories, songs, rhymes, and bounces! Then stay after for our playgroup! This program is for babies and toddlers with their caregivers. Siblings are welcome.",
+   "id": "184615",
+   "start": "2027-01-06T14:00:00",
    "timed": true,
-   "title": "Preschool Storytime  Playgroup",
-   "url": "https://libwww.freelibrary.org/calendar/event/184626"
+   "title": "Read Baby Read Storytime  Playgroup",
+   "url": "https://libwww.freelibrary.org/calendar/event/184615"
   },
   "184627|2026-12-11": {
    "branch": "Blanche A. Nixon/Cobbs Creek Library",
@@ -5432,7 +5302,7 @@
   },
   "184969|2027-01-19": {
    "branch": "Widener Library",
-   "category": 1,
+   "category": null,
    "desc": "Are you interested in all things manga and anime? Do you want to hang out with others who feel the same? Then join Meghan Turbitt for a manga drawing class at the library. You will build some drawing skills, learn character design, and be able to experiment with new materials. Or, you can read manga and make new friends! Don't know how to draw? Come anyway. For ages 10-18.",
    "id": "184969",
    "start": "2027-01-19T15:30:00",
@@ -5580,36 +5450,6 @@
    "title": "Is This For Real? AI Scams",
    "url": "https://libwww.freelibrary.org/calendar/event/185011"
   },
-  "185013|2026-12-04": {
-   "branch": "Kingsessing Library",
-   "category": null,
-   "desc": "Kingsessing Library (1201 South 51st Street, 19143)\n Mondays and Fridays 2:30-4 pm (September 21- December 4, 2026)\n English for Daily Life - practice listening, speaking, reading, and writing to build your confidence in using English. For beginners. Class is free; no registration required. Sign-up for the interest list here: https://forms.gle/ZVUN1KxFbV3EcV7H9",
-   "id": "185013",
-   "start": "2026-12-04T14:30:00",
-   "timed": true,
-   "title": "Beginner English",
-   "url": "https://libwww.freelibrary.org/calendar/event/185013"
-  },
-  "185014|2026-12-04": {
-   "branch": "Paschalville Library",
-   "category": null,
-   "desc": "Paschalville Library (6942 Woodland Ave, 19142)\n Mondays and Fridays 10:30 am -12 pm (September 21- December 4, 2026)\n English for Daily Life - practice listening, speaking, reading, and writing to build your confidence in using English. For beginners. Class is free; no registration required. Sign-up for the interest list here: https://forms.gle/wfMRLb4Ly3HD91v67",
-   "id": "185014",
-   "start": "2026-12-04T10:30:00",
-   "timed": true,
-   "title": "Beginner English",
-   "url": "https://libwww.freelibrary.org/calendar/event/185014"
-  },
-  "185016|2026-12-04": {
-   "branch": "Walnut Street West Library",
-   "category": null,
-   "desc": "Walnut Street West Library (201 South 40th Street, 19104)\n Wednesdays and Fridays 10:30 am - 12 pm (September 23 - December 2, 2026)\n English for Daily Life - practice listening, speaking, reading, and writing to build your confidence in using English. For beginners. Class is free; no registration required. Sign-up for the interest list here: https://forms.gle/rkg1Rd3aDGHbVKRp7",
-   "id": "185016",
-   "start": "2026-12-04T10:30:00",
-   "timed": true,
-   "title": "Beginner English",
-   "url": "https://libwww.freelibrary.org/calendar/event/185016"
-  },
   "185033|2026-12-15": {
    "branch": "Parkway Central Library",
    "category": null,
@@ -5660,16 +5500,6 @@
    "title": "Baby and Toddler Playtime!",
    "url": "https://libwww.freelibrary.org/calendar/event/185040"
   },
-  "185044|2026-12-04": {
-   "branch": "Ramonita G. de Rodriguez Library",
-   "category": null,
-   "desc": "Join Miss Chelsea for storytime!\n This program is geared towards toddlers, but can be adapted for younger and older children. Read, sing, and play at the library!\n Every Friday at 11:00 AM - See you there!",
-   "id": "185044",
-   "start": "2026-12-04T11:00:00",
-   "timed": true,
-   "title": "Toddler Storytime with Miss Chelsea",
-   "url": "https://libwww.freelibrary.org/calendar/event/185044"
-  },
   "185045|2026-12-11": {
    "branch": "Ramonita G. de Rodriguez Library",
    "category": null,
@@ -5692,7 +5522,7 @@
   },
   "185047|2027-01-08": {
    "branch": "Ramonita G. de Rodriguez Library",
-   "category": 5,
+   "category": null,
    "desc": "Join Miss Chelsea for storytime!\n This program is geared towards toddlers, but can be adapted for younger and older children. Read, sing, and play at the library!\n Every Friday at 11:00 AM - See you there!",
    "id": "185047",
    "start": "2027-01-08T11:00:00",
@@ -6132,7 +5962,7 @@
   },
   "185170|2026-12-31": {
    "branch": "Andorra Library",
-   "category": 5,
+   "category": null,
    "desc": "Join us for a Noon Year's Eve celebration and countdown to noon, on the last day of 2026. Celebrate with crafts, dancing, balloon animals, games, and more! Don't miss the excitement as we ring in 2027. This program is best for children under 12 and their families. \n The party runs from 10:30 a.m. to about 12:30 p.m. - arrive whenever you would like.",
    "id": "185170",
    "start": "2026-12-31T10:30:00",
@@ -6390,16 +6220,6 @@
    "title": "Hibernation Storytime",
    "url": "https://libwww.freelibrary.org/calendar/event/185230"
   },
-  "185231|2026-12-04": {
-   "branch": "Haddington Library",
-   "category": null,
-   "desc": "Join Haddington Library for fun holiday cookie decorating. All supplies provided.",
-   "id": "185231",
-   "start": "2026-12-04T15:00:00",
-   "timed": true,
-   "title": "Cookie Decorating",
-   "url": "https://libwww.freelibrary.org/calendar/event/185231"
-  },
   "185234|2026-12-08": {
    "branch": "Haddington Library",
    "category": null,
@@ -6432,7 +6252,7 @@
   },
   "185237|2026-12-29": {
    "branch": "Haddington Library",
-   "category": 1,
+   "category": null,
    "desc": "Join us Tuesdays at 4pm in December and January. Choose a mystery craft kit and get creative! Complete your project for a chance to win a Visa gift card or gift basket in our Winter Giveaway Raffle.",
    "id": "185237",
    "start": "2026-12-29T16:00:00",
@@ -6559,16 +6379,6 @@
    "timed": true,
    "title": "Haddington Library Open House: Friends Group",
    "url": "https://libwww.freelibrary.org/calendar/event/185251"
-  },
-  "185252|2026-12-04": {
-   "branch": "Haddington Library",
-   "category": null,
-   "desc": "Wrap up your school week with us at the Haddington Library! Whether you need time to finish homework, enjoy a game of chess, complete a puzzle, or share ideas with other, this is a great opportunity to learn, relax, or socialize.",
-   "id": "185252",
-   "start": "2026-12-04T16:00:00",
-   "timed": true,
-   "title": "Teen Hangout",
-   "url": "https://libwww.freelibrary.org/calendar/event/185252"
   },
   "185253|2026-12-11": {
    "branch": "Haddington Library",
@@ -6759,16 +6569,6 @@
    "timed": true,
    "title": "Teen Performance: Drop-in Sessions with MB",
    "url": "https://libwww.freelibrary.org/calendar/event/185276"
-  },
-  "185277|2026-12-04": {
-   "branch": "Joseph E. Coleman Northwest Regional Library",
-   "category": null,
-   "desc": "Collage your family story!\n Drop in for an afternoon of fun, visual storytelling. Put your memories on the page with scissors, glue, photos, and imagery. Collage and scrapbook materials provided, and you are welcome to bring your own photos!\n Coleman Library patrons have been making art in community with Let's Art! for over a year now. If you are new to creative activities, we welcome you to join us. If you are a working artist, come on by and bring something you're working on. As part of our\u2026",
-   "id": "185277",
-   "start": "2026-12-04T15:00:00",
-   "timed": true,
-   "title": "Let's Art: Collage Your Family Story",
-   "url": "https://libwww.freelibrary.org/calendar/event/185277"
   },
   "185278|2026-12-11": {
    "branch": "Joseph E. Coleman Northwest Regional Library",
@@ -7082,7 +6882,7 @@
   },
   "185318|2026-12-29": {
    "branch": "Roxborough Library",
-   "category": 5,
+   "category": null,
    "desc": "All ages and skill levels are welcome, boards and clocks are provided.\n Join us for a 30 minute lecture from Coach Chris followed by free-play to practice, learn or prepare for one of our upcoming tournaments. Questions? Email RoxboroughChessClubgmail.com\n Meets most Tuesdays from 5:30 - 6:30 p.m.",
    "id": "185318",
    "start": "2026-12-29T17:30:00",
@@ -7119,6 +6919,16 @@
    "timed": true,
    "title": "Quiet Meditation at the Library",
    "url": "https://libwww.freelibrary.org/calendar/event/185327"
+  },
+  "185328|2026-12-30": {
+   "branch": "Roxborough Library",
+   "category": 10,
+   "desc": "Join us for an hour of calm, focused meditation in our meeting room. This series will provide an opportunity to explore several different meditation practices. You will be guided by Cameron McMillan, who has taught meditation since 2006, studied with many teachers, and attended numerous residential silent meditation retreats. She also graduated from the ISPP program at Barre Center for Buddhist Studies in 2010 and has continued her practice with her main meditation teacher for close to 30\u2026",
+   "id": "185328",
+   "start": "2026-12-30T11:30:00",
+   "timed": true,
+   "title": "Quiet Meditation at the Library",
+   "url": "https://libwww.freelibrary.org/calendar/event/185328"
   },
   "185331|2026-12-05": {
    "branch": "Walnut Street West Library",
@@ -7510,16 +7320,6 @@
    "title": "Beginner English",
    "url": "https://libwww.freelibrary.org/calendar/event/185395"
   },
-  "185397|2026-12-04": {
-   "branch": "Haverford Library",
-   "category": null,
-   "desc": "Haverford Library (5543 Haverford Ave, 19139)\n Wednesdays and Fridays 10:30 am - 12 pm (September 16 - December 11, 2026)\n English for Daily Life - practice listening, speaking, reading, and writing to build your confidence in using English. For beginners. Class is free; no registration required. Sign-up for the interest list here: https://forms.gle/WkEEroKMsoo9t4e8A\n\nBeginner English classes at Haverford Library are made possible through the generous support of Comcast NBCUniversal.",
-   "id": "185397",
-   "start": "2026-12-04T10:30:00",
-   "timed": true,
-   "title": "Beginner English",
-   "url": "https://libwww.freelibrary.org/calendar/event/185397"
-  },
   "185398|2026-12-09": {
    "branch": "Haverford Library",
    "category": null,
@@ -7539,16 +7339,6 @@
    "timed": true,
    "title": "Beginner English",
    "url": "https://libwww.freelibrary.org/calendar/event/185399"
-  },
-  "185401|2026-12-04": {
-   "branch": "Lucien E. Blackwell West Philadelphia Regional Library",
-   "category": null,
-   "desc": "Blackwell West Regional Library (125 South 52nd Street, 19139)\n Wednesdays and Fridays 2-3:30 pm (September 23 - December 11, 2026)\n English for Daily Life - practice listening, speaking, reading, and writing to build your confidence in using English. For beginners. Class is free, no registration required. Sign-up for the interest list here: https://forms.gle/fjbWzucTn7W2qFre7",
-   "id": "185401",
-   "start": "2026-12-04T14:00:00",
-   "timed": true,
-   "title": "Beginner English",
-   "url": "https://libwww.freelibrary.org/calendar/event/185401"
   },
   "185402|2026-12-09": {
    "branch": "Lucien E. Blackwell West Philadelphia Regional Library",
@@ -7770,16 +7560,6 @@
    "title": "English Conversation Group - Intermediate+",
    "url": "https://libwww.freelibrary.org/calendar/event/185428"
   },
-  "185429|2026-12-04": {
-   "branch": "Fumo Family Library",
-   "category": null,
-   "desc": "Join Mr. John for stories, songs, and fingerplays followed by a playgroup!\n This program takes place on Friday mornings, 10:00 - 11:00 a.m.\n December 4, 11, 18\n January 8, 15, 22, 29\n February 5, 12, 19, 26",
-   "id": "185429",
-   "start": "2026-12-04T10:00:00",
-   "timed": true,
-   "title": "Infant and Toddler Storytime and Playgroup",
-   "url": "https://libwww.freelibrary.org/calendar/event/185429"
-  },
   "185430|2026-12-14": {
    "branch": "Thomas F. Donatucci, Sr. Library",
    "category": null,
@@ -7872,7 +7652,7 @@
   },
   "185439|2027-01-15": {
    "branch": "Fumo Family Library",
-   "category": 5,
+   "category": null,
    "desc": "Join Mr. John for stories, songs, and fingerplays followed by a playgroup!\n This program takes place on Friday mornings, 10:00 - 11:00 a.m.\n December 4, 11, 18\n January 8, 15, 22, 29\n February 5, 12, 19, 26",
    "id": "185439",
    "start": "2027-01-15T10:00:00",
@@ -8060,15 +7840,15 @@
    "title": "English Conversation Group - Intermediate+",
    "url": "https://libwww.freelibrary.org/calendar/event/185464"
   },
-  "185465|2026-12-04": {
-   "branch": "Bushrod Library",
-   "category": null,
-   "desc": "Wednesdays and Fridays\n 11 am - 12 pm\n Build your confidence in speaking English while meeting other adults in a casual learning environment. This group is for intermediate/advanced English speakers and is led by Free Library volunteer Miriam.\n *No registration is required.\n Questions? Email adultlearningfreelibrary.org or call 215-686-8664.",
-   "id": "185465",
-   "start": "2026-12-04T11:00:00",
+  "185466|2026-12-29": {
+   "branch": "Parkway Central Library",
+   "category": 3,
+   "desc": "Build your confidence in speaking English while meeting other adults in a casual learning environment. No registration is required. This group is for intermediate/advanced English speakers and is led by Free Library volunteer John Michael. The group will meet in BRIC 60 on the ground floor. \n Questions? Email adultlearningfreelibrary.org or call 215-686-8664.",
+   "id": "185466",
+   "start": "2026-12-29T17:45:00",
    "timed": true,
-   "title": "English Conversation Group - Intermediate+*",
-   "url": "https://libwww.freelibrary.org/calendar/event/185465"
+   "title": "English Conversation Group - Intermediate+",
+   "url": "https://libwww.freelibrary.org/calendar/event/185466"
   },
   "185467|2026-12-09": {
    "branch": "Bushrod Library",
@@ -8220,6 +8000,16 @@
    "title": "English Conversation Group - Intermediate+",
    "url": "https://libwww.freelibrary.org/calendar/event/185483"
   },
+  "185484|2026-12-30": {
+   "branch": "Parkway Central Library",
+   "category": 3,
+   "desc": "5:30-6:30 pm\n Build your confidence in speaking English while meeting other adults in a casual learning environment. No registration is required. This group is for intermediate/advanced English speakers and is led by Free Library volunteer Yulia. \n The group will meet in BRIC 60 on the ground floor. \n Questions? Email adultlearningfreelibrary.org or call 215-686-8664.",
+   "id": "185484",
+   "start": "2026-12-30T17:30:00",
+   "timed": true,
+   "title": "English Conversation Group - Intermediate+",
+   "url": "https://libwww.freelibrary.org/calendar/event/185484"
+  },
   "185485|2026-12-24": {
    "branch": "Parkway Central Library",
    "category": 3,
@@ -8270,16 +8060,6 @@
    "title": "English Conversation Group - Intermediate+",
    "url": "https://libwww.freelibrary.org/calendar/event/185492"
   },
-  "185497|2026-12-04": {
-   "branch": "Parkway Central Library",
-   "category": null,
-   "desc": "12-1 pm\n Build your confidence in speaking English while meeting other adults in a casual learning environment. No registration is required. This group is for intermediate/advanced English speakers and is led by Free Library volunteer Philip.\n The group will meet in BRIC 60 on the ground floor. \n Questions? Email adultlearningfreelibrary.org or call 215-686-8664.",
-   "id": "185497",
-   "start": "2026-12-04T12:00:00",
-   "timed": true,
-   "title": "English Conversation Group - Intermediate+",
-   "url": "https://libwww.freelibrary.org/calendar/event/185497"
-  },
   "185498|2026-12-11": {
    "branch": "Parkway Central Library",
    "category": 3,
@@ -8289,16 +8069,6 @@
    "timed": true,
    "title": "English Conversation Group - Intermediate+",
    "url": "https://libwww.freelibrary.org/calendar/event/185498"
-  },
-  "185499|2026-12-04": {
-   "branch": "Chestnut Hill Library",
-   "category": null,
-   "desc": "Build your confidence in speaking English while meeting other adults in a casual learning environment. This group is for intermediate/advanced English speakers and no registration is required. Program is led by Erica, a library volunteer.\n Most Fridays, 3:30 - 4:30 p.m.",
-   "id": "185499",
-   "start": "2026-12-04T15:30:00",
-   "timed": true,
-   "title": "English Conversation Group - Intermediate +",
-   "url": "https://libwww.freelibrary.org/calendar/event/185499"
   },
   "185500|2026-12-18": {
    "branch": "Parkway Central Library",
@@ -8472,7 +8242,7 @@
   },
   "185519|2026-12-21": {
    "branch": "Parkway Central Library",
-   "category": 8,
+   "category": null,
    "desc": "Do you know an adult who wants to learn to read or write? We are offering FREE basic literacy courses for adults to help them improve their basic skills. For more information, call 215-686-8664 or email adultlearningfreelibrary.org.\n Class is held in Heim 131/132 or Room 108 on the first floor.\n *Adult Basic Literacy classes at Parkway Central Library are made possible through the generous support of Comcast.",
    "id": "185519",
    "start": "2026-12-21T17:30:00",
@@ -8509,16 +8279,6 @@
    "timed": true,
    "title": "Adult Basic Literacy Classes",
    "url": "https://libwww.freelibrary.org/calendar/event/185522"
-  },
-  "185528|2026-12-04": {
-   "branch": "Northeast Regional Library",
-   "category": null,
-   "desc": "Tuesdays 3:30 - 5:30 pm/Fridays 10:30 am -12:30 pm\n Do you know an adult who wants to learn to read or write? We are offering FREE basic literacy course for adults to help them improve their basic skills. For more information, call 215-686-8664 or email adultlearningfreelibrary.org.\n\nAdult Basic Literacy classes at Northeast Regional Library are made possible through the generous support of Comcast NBCUniversal.",
-   "id": "185528",
-   "start": "2026-12-04T15:30:00",
-   "timed": true,
-   "title": "Adult Basic Literacy Classes",
-   "url": "https://libwww.freelibrary.org/calendar/event/185528"
   },
   "185529|2026-12-08": {
    "branch": "Nicetown-Tioga Library",
@@ -8700,16 +8460,6 @@
    "title": "A Conversar! Spanish Conversation Group",
    "url": "https://libwww.freelibrary.org/calendar/event/185548"
   },
-  "185549|2026-12-04": {
-   "branch": "Lovett Memorial Library",
-   "category": null,
-   "desc": "Come play with blocks, floor puzzles, and other toys! This program is best for children ages 2 - 6 and older siblings are welcome.\n We'll meet from 10:00 - 11:30 a.m. on Fridays in December, in our Storytime Room.",
-   "id": "185549",
-   "start": "2026-12-04T10:00:00",
-   "timed": true,
-   "title": "Open Play at the Library",
-   "url": "https://libwww.freelibrary.org/calendar/event/185549"
-  },
   "185550|2026-12-11": {
    "branch": "Lovett Memorial Library",
    "category": null,
@@ -8819,16 +8569,6 @@
    "timed": true,
    "title": "PHL City ID Pop-Up",
    "url": "https://libwww.freelibrary.org/calendar/event/185562"
-  },
-  "185563|2026-12-04": {
-   "branch": "Holmesburg Library",
-   "category": null,
-   "desc": "Storytime with Mr. Paul!\n Select Fridays at 10:30 AM\n Join Mr. Paul for some seasonal stories! \n \"Bear Stays Up for Christmas\" by Karma Wilson\n This program is for Preschool age children.",
-   "id": "185563",
-   "start": "2026-12-04T10:30:00",
-   "timed": true,
-   "title": "Storytime with Mr. Paul",
-   "url": "https://libwww.freelibrary.org/calendar/event/185563"
   },
   "185564|2026-12-11": {
    "branch": "Holmesburg Library",
@@ -8992,13 +8732,23 @@
   },
   "185588|2027-01-09": {
    "branch": "Ramonita G. de Rodriguez Library",
-   "category": 10,
+   "category": null,
    "desc": "Come puzzle with us! \n We'll put out a new 500-1,000 piece puzzle each Saturday afternoon. Come relax, join your neighbors, and help us complete some fun and beautiful puzzles!",
    "id": "185588",
    "start": "2027-01-09T14:00:00",
    "timed": true,
    "title": "Puzzle Club for Adults and Teens",
    "url": "https://libwww.freelibrary.org/calendar/event/185588"
+  },
+  "185589|2027-01-16": {
+   "branch": "Ramonita G. de Rodriguez Library",
+   "category": 10,
+   "desc": "Come puzzle with us! \n We'll put out a new 500-1,000 piece puzzle each Saturday afternoon. Come relax, join your neighbors, and help us complete some fun and beautiful puzzles!",
+   "id": "185589",
+   "start": "2027-01-16T14:00:00",
+   "timed": true,
+   "title": "Puzzle Club for Adults and Teens",
+   "url": "https://libwww.freelibrary.org/calendar/event/185589"
   },
   "185593|2026-12-09": {
    "branch": "Ramonita G. de Rodriguez Library",
@@ -9059,16 +8809,6 @@
    "timed": true,
    "title": "Free Self-Service Laundry for Our Unhoused Neighbors",
    "url": "https://libwww.freelibrary.org/calendar/event/185598"
-  },
-  "185601|2026-12-04": {
-   "branch": "Parkway Central Library",
-   "category": null,
-   "desc": "Join Scout in Montgomery Auditorium for stories, songs, and rhymes, and stay for playtime afterwards! Intended for our friends ages 6 and under and their caregivers.",
-   "id": "185601",
-   "start": "2026-12-04T10:30:00",
-   "timed": true,
-   "title": "Preschool Storytime",
-   "url": "https://libwww.freelibrary.org/calendar/event/185601"
   },
   "185602|2026-12-11": {
    "branch": "Parkway Central Library",
@@ -9310,6 +9050,16 @@
    "title": "Digital Deputies in Central Senior Services",
    "url": "https://libwww.freelibrary.org/calendar/event/185651"
   },
+  "185652|2026-12-22": {
+   "branch": "Parkway Central Library",
+   "category": null,
+   "desc": "Have questions about your computer, tablet, or phone? The Digital Deputies are here to help! Stop by Central Senior Services on the first floor between 10:00 a.m. and 12:00 p.m. for free technology assistance and support.\n\nThese sessions are free and open to the public every Tuesday and Wednesday from 10:00 A.M. to 12:00 P.M.",
+   "id": "185652",
+   "start": "2026-12-22T10:00:00",
+   "timed": true,
+   "title": "Digital Deputies in Central Senior Services",
+   "url": "https://libwww.freelibrary.org/calendar/event/185652"
+  },
   "185657|2026-12-08": {
    "branch": "Bustleton Library",
    "category": null,
@@ -9379,16 +9129,6 @@
    "timed": true,
    "title": "Chair Yoga with Yoga4Philly",
    "url": "https://libwww.freelibrary.org/calendar/event/185664"
-  },
-  "185665|2026-12-04": {
-   "branch": "Bustleton Library",
-   "category": null,
-   "desc": "Fun Friday\n Fridays 3:30 PM\n Join us for crafts and games! This program is for school-age children, beginning at 3:30 p.m.",
-   "id": "185665",
-   "start": "2026-12-04T15:30:00",
-   "timed": true,
-   "title": "Fun Friday",
-   "url": "https://libwww.freelibrary.org/calendar/event/185665"
   },
   "185666|2026-12-11": {
    "branch": "Bustleton Library",
@@ -9660,6 +9400,16 @@
    "title": "Baby Storytime",
    "url": "https://libwww.freelibrary.org/calendar/event/185719"
   },
+  "185754|2027-01-08": {
+   "branch": "Charles Santore Library",
+   "category": 5,
+   "desc": "We've filled our meeting room with toys good for a range of ages. Come and socialize in the comfort of the library!\n Groups can call to arrange a separate visit at 215-686-1766.\n Fridays at 10:00 AM",
+   "id": "185754",
+   "start": "2027-01-08T10:00:00",
+   "timed": true,
+   "title": "Library Playgroup",
+   "url": "https://libwww.freelibrary.org/calendar/event/185754"
+  },
   "185775|2026-12-17": {
    "branch": "Parkway Central Library",
    "category": null,
@@ -9709,6 +9459,16 @@
    "timed": true,
    "title": "English Language Class Placement testing at the Wyoming Library",
    "url": "https://libwww.freelibrary.org/calendar/event/185778"
+  },
+  "185779|2027-01-14": {
+   "branch": "Wyoming Library",
+   "category": null,
+   "desc": "English Language Class Placement testing at the Wyoming Library\n\n10:00 AM - 12:30 PM \n\n- Thursday, January 14, 2027\n Community College of Philadelphia hosts a free English as a Second Language class at the Wyoming Library. Class starts on January 26 and will meet on Tuesdays and Thursdays, 10:00 AM - 12:30 PM.\n *A CASAS English Placement test is required to join the class.*\n\n*Registration for placement testing is required.*\n\nComplete the interest form here. \n Email Dorianna at destesccp.edu for\u2026",
+   "id": "185779",
+   "start": "2027-01-14T10:00:00",
+   "timed": true,
+   "title": "English Language Class Placement testing at the Wyoming Library",
+   "url": "https://libwww.freelibrary.org/calendar/event/185779"
   },
   "185781|2027-01-19": {
    "branch": "Lillian Marrero Library",
@@ -9852,7 +9612,7 @@
   },
   "185812|2026-12-23": {
    "branch": "Joseph E. Coleman Northwest Regional Library",
-   "category": 5,
+   "category": null,
    "desc": "Join us for stories, songs, rhymes and more! For children ages 2 to 5, along with an adult caregiver. Siblings are always welcome. 11:00 - 11:30 a.m.\n Daycares and other groups should call the library to arrange their own special appointment.",
    "id": "185812",
    "start": "2026-12-23T11:00:00",
@@ -10030,6 +9790,16 @@
    "title": "Kwanzaa Celebration for All Ages!",
    "url": "https://libwww.freelibrary.org/calendar/event/185831"
   },
+  "185832|2026-12-29": {
+   "branch": "Parkway Central Library",
+   "category": 10,
+   "desc": "2-DAY CELEBRATION! From 12:00-3:00 p.m. in the Auditorium (Ground Floor). Join the Kwanzaa Cooperative in this FREE Annual KWANZAA Celebration for all ages. Multicultural groups from around greater Philadelphia will perform dance, music, and share the history of the Kwanzaa holiday. Children and teens under 18 will receive a bagged lunch and gifts following the program.\n This event is supported in part by the Pan-African Sisterhoood Health Initiative, TCRC Community Healing Center, Just 4\u2026",
+   "id": "185832",
+   "start": "2026-12-29T12:00:00",
+   "timed": true,
+   "title": "Kwanzaa Celebration for All Ages!",
+   "url": "https://libwww.freelibrary.org/calendar/event/185832"
+  },
   "185835|2026-12-16": {
    "branch": "Northeast Regional Library",
    "category": null,
@@ -10039,16 +9809,6 @@
    "timed": true,
    "title": "PA CareerLink Job Search Assistance",
    "url": "https://libwww.freelibrary.org/calendar/event/185835"
-  },
-  "185837|2026-12-04": {
-   "branch": "Parkway Central Library",
-   "category": null,
-   "desc": "Join us for video games at the Field Teen Center on Fridays! We play a variety of games. New players and experienced pros welcome. \n\nPrograms at the Field Teen Center are open to individuals ages 12 to 18. Organized groups (including camp groups and school groups) must contact the Teen Center to see if special arrangements are possible.\n Contact TeenCenterfreelibrary.org or call 215-686-5395 for more info.\n Follow FLPTeenCenter on Instagram.\n Teen programming at the Field Teen Center is made\u2026",
-   "id": "185837",
-   "start": "2026-12-04T15:00:00",
-   "timed": true,
-   "title": "Teen Video Games",
-   "url": "https://libwww.freelibrary.org/calendar/event/185837"
   },
   "185838|2026-12-11": {
    "branch": "Parkway Central Library",
@@ -10082,7 +9842,7 @@
   },
   "185841|2027-02-08": {
    "branch": "Tacony Library",
-   "category": 1,
+   "category": null,
    "desc": "Artist Trading Cards with Bob Dix\n Mondays, February 1st 8th from 4:30 - 5:30 PM\n For tweens teens ages 10 to 14\n With just a few supplies and card stock, tweens and teens are invited to create your own Artist Trading Cards, then trade them amongst your fellow artists.\n *Picture used with permission from artist Bob Dix*",
    "id": "185841",
    "start": "2027-02-08T16:30:00",
@@ -10190,16 +9950,6 @@
    "title": "Neighborhood Community Action Center Pop Up",
    "url": "https://libwww.freelibrary.org/calendar/event/185859"
   },
-  "185860|2026-12-04": {
-   "branch": "Independence Library",
-   "category": null,
-   "desc": "Stop by for Open Office Hours with a Social Worker where you can receive help finding, navigating, and connecting to relevant community and government agencies. Our social worker is generally here for approximately 3 hours. \n If you have questions, you can email socialservicesfreelibrary.org. Social Workers are also available by phone, Monday - Friday. Please call 215-814-4492.",
-   "id": "185860",
-   "start": "2026-12-04T14:00:00",
-   "timed": true,
-   "title": "Social Services at the Library with a Social Worker",
-   "url": "https://libwww.freelibrary.org/calendar/event/185860"
-  },
   "185861|2026-12-09": {
    "branch": "David Cohen Ogontz Library",
    "category": null,
@@ -10240,16 +9990,6 @@
    "title": "Social Services at the Library with a Social Worker",
    "url": "https://libwww.freelibrary.org/calendar/event/185865"
   },
-  "185866|2026-12-04": {
-   "branch": "Logan Library",
-   "category": null,
-   "desc": "Stop by for Open Office Hours with a Social Worker where you can receive help finding, navigating, and connecting to relevant community and government agencies. This service will be available today from 10:00 a.m. - 12:00 p.m.\n If you have questions, you can email socialservicesfreelibrary.org. Social Workers are also available by phone, Monday - Friday. Please call 215-814-4492.",
-   "id": "185866",
-   "start": "2026-12-04T10:00:00",
-   "timed": true,
-   "title": "Social Services at the Library with a Social Worker",
-   "url": "https://libwww.freelibrary.org/calendar/event/185866"
-  },
   "185867|2026-12-11": {
    "branch": "Lovett Memorial Library",
    "category": null,
@@ -10259,16 +9999,6 @@
    "timed": true,
    "title": "Social Services at the Library with a Social Worker",
    "url": "https://libwww.freelibrary.org/calendar/event/185867"
-  },
-  "185868|2026-12-04": {
-   "branch": "Nicetown-Tioga Library",
-   "category": null,
-   "desc": "Stop by for Open Office Hours with a Social Worker where you can receive help finding, navigating, and connecting to relevant community and government agencies. This service will be available today from 2:00 p.m. - 5:00 p.m.\n If you have questions, you can email socialservicesfreelibrary.org. Social Workers are also available by phone, Monday - Friday. Please call 215-814-4492.",
-   "id": "185868",
-   "start": "2026-12-04T14:00:00",
-   "timed": true,
-   "title": "Social Services at the Library with a Social Worker",
-   "url": "https://libwww.freelibrary.org/calendar/event/185868"
   },
   "185869|2026-12-18": {
    "branch": "Roxborough Library",
@@ -10410,6 +10140,16 @@
    "title": "Introduction to Acting Workshop for Teens",
    "url": "https://libwww.freelibrary.org/calendar/event/185894"
   },
+  "185895|2026-12-29": {
+   "branch": "Kingsessing Library",
+   "category": null,
+   "desc": "Take a break and come join us in our Community Room for a family-friendly movie night!\n We'll provide the snacks, seats, and movie- all we need is YOU!",
+   "id": "185895",
+   "start": "2026-12-29T16:00:00",
+   "timed": true,
+   "title": "Family Movie Afternoon - The Nightmare Before Christmas",
+   "url": "https://libwww.freelibrary.org/calendar/event/185895"
+  },
   "185899|2026-12-10": {
    "branch": "Kingsessing Library",
    "category": null,
@@ -10550,16 +10290,6 @@
    "title": "Artsy Craftsy Storytime",
    "url": "https://libwww.freelibrary.org/calendar/event/185917"
   },
-  "185922|2026-12-04": {
-   "branch": "Kingsessing Library",
-   "category": null,
-   "desc": "Craft pom-poms and yarn dolls; learn the basics of crochet; finger knit; mushroom knit; or just get cozy with some yarn on a Friday afternoon. Yarn will be out in the children's area starting at 3:30pm and Librarian Rachel will provide a short fiber art craft starting at 4pm every week.\n Experienced crochet and knitting artists welcome to come and share their craft with the next generation. This intergenerational program welcomes all ages.",
-   "id": "185922",
-   "start": "2026-12-04T15:30:00",
-   "timed": true,
-   "title": "Fiber Craft Fridays",
-   "url": "https://libwww.freelibrary.org/calendar/event/185922"
-  },
   "185923|2026-12-11": {
    "branch": "Kingsessing Library",
    "category": null,
@@ -10610,6 +10340,16 @@
    "title": "Fiber Craft Fridays",
    "url": "https://libwww.freelibrary.org/calendar/event/185927"
   },
+  "185928|2027-02-05": {
+   "branch": "Kingsessing Library",
+   "category": 1,
+   "desc": "Craft pom-poms and yarn dolls; learn the basics of crochet; finger knit; mushroom knit; or just get cozy with some yarn on a Friday afternoon. Yarn will be out in the children's area starting at 3:30pm and Librarian Rachel will provide a short fiber art craft starting at 4pm every week.\n Experienced crochet and knitting artists welcome to come and share their craft with the next generation. This intergenerational program welcomes all ages.",
+   "id": "185928",
+   "start": "2027-02-05T15:30:00",
+   "timed": true,
+   "title": "Fiber Craft Fridays",
+   "url": "https://libwww.freelibrary.org/calendar/event/185928"
+  },
   "185933|2026-12-07": {
    "branch": "Parkway Central Library",
    "category": null,
@@ -10632,7 +10372,7 @@
   },
   "185935|2026-12-21": {
    "branch": "Parkway Central Library",
-   "category": 3,
+   "category": null,
    "desc": "The Literature department invites you to join us in the Skyline Room (on the 4th floor) for an evening of poetry with Gabriel Ramirez and Saskia Kercy.",
    "id": "185935",
    "start": "2026-12-21T18:00:00",
@@ -10702,7 +10442,7 @@
   },
   "185944|2026-12-26": {
    "branch": "Northeast Regional Library",
-   "category": 5,
+   "category": null,
    "desc": "Kwanzaa Storytime\n Saturday 12/26 at 11am\n Enjoy some Kwanzaa stories followed by a craft. This program is for families with young children.",
    "id": "185944",
    "start": "2026-12-26T11:00:00",
@@ -11010,16 +10750,6 @@
    "title": "PA CareerLink Job Search Assistance",
    "url": "https://libwww.freelibrary.org/calendar/event/186049"
   },
-  "186050|2026-12-04": {
-   "branch": "Widener Library",
-   "category": null,
-   "desc": "Meet with a Community Workforce Connector from 2:00 p.m. to 4:30 p.m. for one-on-one job search assistance.\n Get individualized support with resume development, career counseling, and professional development workshops.\n Call 1-833-750-5627 to learn more!\n PA CareerLinkreg; Philadelphia is an Equal Opportunity Employer/Program. Auxiliary aids and services are available upon request to individuals with disabilities.",
-   "id": "186050",
-   "start": "2026-12-04T14:00:00",
-   "timed": true,
-   "title": "PA CareerLink Job Search Assistance",
-   "url": "https://libwww.freelibrary.org/calendar/event/186050"
-  },
   "186051|2026-12-18": {
    "branch": "Widener Library",
    "category": null,
@@ -11049,16 +10779,6 @@
    "timed": true,
    "title": "ACCT Philly: Adoption 101",
    "url": "https://libwww.freelibrary.org/calendar/event/186053"
-  },
-  "186054|2026-12-04": {
-   "branch": "South Philadelphia Library",
-   "category": null,
-   "desc": "Meet with a Community Workforce Connector from 12:00 p.m. to 4:30 p.m. for one-on-one job search assistance.\n Get individualized support with resume development, career counseling, and professional development workshops.\n Call 1-833-750-5627 to learn more!\n PA CareerLinkreg; Philadelphia is an Equal Opportunity Employer/Program. Auxiliary aids and services are available upon request to individuals with disabilities.",
-   "id": "186054",
-   "start": "2026-12-04T12:00:00",
-   "timed": true,
-   "title": "PA CareerLink Job Search Assistance",
-   "url": "https://libwww.freelibrary.org/calendar/event/186054"
   },
   "186055|2026-12-11": {
    "branch": "South Philadelphia Library",
@@ -11392,7 +11112,7 @@
   },
   "186097|2027-01-19": {
    "branch": "Chestnut Hill Library",
-   "category": 8,
+   "category": null,
    "desc": "AI is seemingly everywhere these days. With increasing pushes towards adoption of AI across platforms, it's important to understand the numerous ethical issues with this technology. Join Alison Macrina of Library Freedom Project to examine AI from an ethics-based framework.\n Macrina will help us gain a better understanding of just what artificial intelligence actually is, providing an overview of the ethical issues with widespread AI adoption and an analysis of some major consumer-facing tools\u2026",
    "id": "186097",
    "start": "2027-01-19T17:00:00",
@@ -11449,6 +11169,16 @@
    "timed": true,
    "title": "PA CareerLink Job Search Assistance",
    "url": "https://libwww.freelibrary.org/calendar/event/186104"
+  },
+  "186105|2026-12-28": {
+   "branch": "Kingsessing Library",
+   "category": null,
+   "desc": "Meet with a Community Workforce Connector from 2:00 p.m. to 4:30 p.m. for one-on-one job search assistance.\n Get individualized support with resume development, career counseling, and professional development workshops.\n Call 1-833-750-5627 to learn more!\n PA CareerLinkreg; Philadelphia is an Equal Opportunity Employer/Program. Auxiliary aids and services are available upon request to individuals with disabilities.",
+   "id": "186105",
+   "start": "2026-12-28T14:00:00",
+   "timed": true,
+   "title": "PA CareerLink Job Search Assistance",
+   "url": "https://libwww.freelibrary.org/calendar/event/186105"
   },
   "186106|2026-12-07": {
    "branch": "Lucien E. Blackwell West Philadelphia Regional Library",
@@ -11529,6 +11259,16 @@
    "timed": true,
    "title": "PA CareerLink Job Search Assistance",
    "url": "https://libwww.freelibrary.org/calendar/event/186115"
+  },
+  "186117|2026-12-23": {
+   "branch": "Northeast Regional Library",
+   "category": null,
+   "desc": "Meet with a Community Workforce Connector from 11:00 a.m. to 4:30 p.m. for one-on-one job search assistance.\n Get individualized support with resume development, career counseling, and professional development workshops.\n Call 1-833-750-5627 to learn more!\n PA CareerLinkreg; Philadelphia is an Equal Opportunity Employer/Program. Auxiliary aids and services are available upon request to individuals with disabilities.",
+   "id": "186117",
+   "start": "2026-12-23T11:00:00",
+   "timed": true,
+   "title": "PA CareerLink Job Search Assistance",
+   "url": "https://libwww.freelibrary.org/calendar/event/186117"
   },
   "186120|2026-12-15": {
    "branch": "Holmesburg Library",
@@ -11870,16 +11610,6 @@
    "title": "Preschool Storytime",
    "url": "https://libwww.freelibrary.org/calendar/event/186199"
   },
-  "186200|2026-12-04": {
-   "branch": "Andorra Library",
-   "category": null,
-   "desc": "Join us for Fun Friday's Kitty Cat Club! We will be making cat themed crafts and doing other cat themed activities.\n *Live cats will not be present.\n 3:00 - 4:45 p.m.",
-   "id": "186200",
-   "start": "2026-12-04T15:00:00",
-   "timed": true,
-   "title": "Kitty Cat Club",
-   "url": "https://libwww.freelibrary.org/calendar/event/186200"
-  },
   "186202|2026-12-07": {
    "branch": "Andorra Library",
    "category": null,
@@ -12152,7 +11882,7 @@
   },
   "186251|2026-12-29": {
    "branch": "Lovett Memorial Library",
-   "category": 10,
+   "category": null,
    "desc": "Come join us for songs, stories, rhymes and lap time!\n Stick around for playtime afterward. This program is intended for ages 0 - 24 months, along with their caregivers.",
    "id": "186251",
    "start": "2026-12-29T11:30:00",
@@ -12229,16 +11959,6 @@
    "timed": true,
    "title": "Baby and Toddler Storytime",
    "url": "https://libwww.freelibrary.org/calendar/event/186260"
-  },
-  "186262|2026-12-04": {
-   "branch": "Wadsworth Library",
-   "category": null,
-   "desc": "Join us for LEAP crafting time! We'll try out a different craft every week. Stop in and see what we are doing today.\n For kids and teens.",
-   "id": "186262",
-   "start": "2026-12-04T15:30:00",
-   "timed": true,
-   "title": "LEAP: Crafternoon",
-   "url": "https://libwww.freelibrary.org/calendar/event/186262"
   },
   "186263|2026-12-10": {
    "branch": "Wadsworth Library",
@@ -12412,7 +12132,7 @@
   },
   "186280|2026-12-29": {
    "branch": "Wadsworth Library",
-   "category": 5,
+   "category": null,
    "desc": "Join us for a round of Scrabble, Uno, or another classic game. Trading card game players are also welcome. For all ages.",
    "id": "186280",
    "start": "2026-12-29T17:00:00",
@@ -12459,6 +12179,16 @@
    "timed": true,
    "title": "LEAP: Celebrate Winter Holidays",
    "url": "https://libwww.freelibrary.org/calendar/event/186284"
+  },
+  "186285|2026-12-30": {
+   "branch": "Wadsworth Library",
+   "category": null,
+   "desc": "Join us and spend some time reflecting on 2026. What can we accomplish in the new year? What are our goals for 2027? \n For kids and teens.",
+   "id": "186285",
+   "start": "2026-12-30T15:30:00",
+   "timed": true,
+   "title": "LEAP: New Year's Reflections",
+   "url": "https://libwww.freelibrary.org/calendar/event/186285"
   },
   "186286|2026-12-31": {
    "branch": "South Philadelphia Library",
@@ -12592,7 +12322,7 @@
   },
   "186313|2027-02-08": {
    "branch": "Holmesburg Library",
-   "category": null,
+   "category": 1,
    "desc": "COLLAGE INTRODUCTION\n Monday, February 8 at 4PM\n Instructor Doriana will guide you in learning the basic structures and foundation of collage. This class will be broken down into the simplest ways of collaging. The program is open to all ages.",
    "id": "186313",
    "start": "2027-02-08T16:00:00",
@@ -12810,16 +12540,6 @@
    "title": "Read Baby Read Storytime",
    "url": "https://libwww.freelibrary.org/calendar/event/186344"
   },
-  "186345|2026-12-04": {
-   "branch": "Wyoming Library",
-   "category": null,
-   "desc": "Friday After-school Junk Journaling\n First Friday of the month at 3:30 PM\n Spend an hour being creative. We provide the book, and a few supplies. You bring the idea and artistry.\n All ages welcome!",
-   "id": "186345",
-   "start": "2026-12-04T15:30:00",
-   "timed": true,
-   "title": "Friday After-school Junk Journaling",
-   "url": "https://libwww.freelibrary.org/calendar/event/186345"
-  },
   "186346|2027-01-08": {
    "branch": "Wyoming Library",
    "category": null,
@@ -12962,7 +12682,7 @@
   },
   "186362|2027-02-09": {
    "branch": "Holmesburg Library",
-   "category": null,
+   "category": 8,
    "desc": "Tai Chi!\n February 2, 9, 16, 23, 2027 at 2 PM\n Michael McCormack, a Tai Chi teacher with more than 40 years of experience, will lead a series of classes every Tuesday in February. See how this ancient art can improve your health. Classes last one hour. Wear comfortable clothes.",
    "id": "186362",
    "start": "2027-02-09T14:00:00",
@@ -13302,7 +13022,7 @@
   },
   "186418|2026-12-31": {
    "branch": "Blanche A. Nixon/Cobbs Creek Library",
-   "category": 5,
+   "category": null,
    "desc": "Join us for a festive celebration filled with stories, music, singing, and dancing! We'll countdown to noon together, make some noise, and celebrate with an exciting balloon drop when the clock strikes 12! Bring the whole family and join the fun!",
    "id": "186418",
    "start": "2026-12-31T11:30:00",
@@ -13532,7 +13252,7 @@
   },
   "186507|2027-01-21": {
    "branch": "Widener Library",
-   "category": 3,
+   "category": null,
    "desc": "Self-care isn't always about doing face masks and perfecting your skin care routine, but this session is! We'll be making toner and face scrubs, so you can level up your skin care routine.",
    "id": "186507",
    "start": "2027-01-21T15:30:00",
@@ -13659,6 +13379,16 @@
    "timed": true,
    "title": "Storytime",
    "url": "https://libwww.freelibrary.org/calendar/event/186524"
+  },
+  "186525|2027-02-26": {
+   "branch": "Widener Library",
+   "category": 5,
+   "desc": "Join Ms. Adrianna for stories, songs, and rhymes every Friday at 11am! This storytime is best for children ages 3-5, but all family members are welcome. Children must be accompanied by a caregiver.",
+   "id": "186525",
+   "start": "2027-02-26T11:00:00",
+   "timed": true,
+   "title": "Storytime",
+   "url": "https://libwww.freelibrary.org/calendar/event/186525"
   },
   "186542|2026-12-08": {
    "branch": "Tacony Library",
@@ -14432,7 +14162,7 @@
   },
   "186674|2027-01-25": {
    "branch": "South Philadelphia Library",
-   "category": 8,
+   "category": 3,
    "desc": "Build your confidence in speaking English while meeting other adults in a casual learning environment. No registration is required. This group is for intermediate/advanced English speakers and is led by Free Library volunteer James.",
    "id": "186674",
    "start": "2027-01-25T17:45:00",
@@ -14742,7 +14472,7 @@
   },
   "186729|2027-01-12": {
    "branch": "Thomas F. Donatucci, Sr. Library",
-   "category": 10,
+   "category": 8,
    "desc": "5:45-6:45 pm\n Build your confidence in speaking English while meeting other adults in a casual learning environment. No registration is required. This group is for intermediate/advanced English speakers and is led by Free Library volunteer Harper. \n Questions? Email adultlearningfreelibrary.org or call 215-686-8664.",
    "id": "186729",
    "start": "2027-01-12T17:45:00",
@@ -14822,7 +14552,7 @@
   },
   "186784|2027-01-28": {
    "branch": "Walnut Street West Library",
-   "category": 8,
+   "category": 3,
    "desc": "12-1 pm\n Build your confidence in speaking English while meeting other adults in a casual learning environment. No registration is required. This group is for intermediate/advanced English speakers and is led by Free Library volunteer Judy.\n Questions? Email adultlearningfreelibrary.org or call 215-686-8664.",
    "id": "186784",
    "start": "2027-01-28T12:00:00",
@@ -14830,9 +14560,19 @@
    "title": "English Conversation Group - Intermediate+",
    "url": "https://libwww.freelibrary.org/calendar/event/186784"
   },
+  "186785|2027-02-04": {
+   "branch": "Walnut Street West Library",
+   "category": 8,
+   "desc": "12-1 pm\n Build your confidence in speaking English while meeting other adults in a casual learning environment. No registration is required. This group is for intermediate/advanced English speakers and is led by Free Library volunteer Judy.\n Questions? Email adultlearningfreelibrary.org or call 215-686-8664.",
+   "id": "186785",
+   "start": "2027-02-04T12:00:00",
+   "timed": true,
+   "title": "English Conversation Group - Intermediate+",
+   "url": "https://libwww.freelibrary.org/calendar/event/186785"
+  },
   "186794|2027-01-07": {
    "branch": "Philadelphia City Institute",
-   "category": 3,
+   "category": null,
    "desc": "Build your confidence in speaking English while meeting other adults in a casual learning environment. No registration is required. This group is for intermediate/advanced English speakers and is led by Free Library volunteer Judith. Thursdays, 12:15-1:45\n Questions? Email adultlearningfreelibrary.org or call 215-686-8664.",
    "id": "186794",
    "start": "2027-01-07T12:15:00",
@@ -15012,7 +14752,7 @@
   },
   "186815|2027-01-25": {
    "branch": "Cecil B. Moore Library",
-   "category": 10,
+   "category": null,
    "desc": "*Please note that while Cecil B. Moore Library is undergoing renovations, this program will be hosted by library staff at their temporary location: Martin Luther King Recreation Center, 2101 Cecil B. Moore Ave., Philadelphia, PA 19121.*\n Construct buildings and anything you can imagine with Lego, cardboard, and other creative materials. \n This program is geared towards school aged children and teens.",
    "id": "186815",
    "start": "2027-01-25T16:00:00",
@@ -15192,7 +14932,7 @@
   },
   "186853|2027-01-22": {
    "branch": "Chestnut Hill Library",
-   "category": 3,
+   "category": null,
    "desc": "Build your confidence in speaking English while meeting other adults in a casual learning environment. This group is for intermediate/advanced English speakers and no registration is required. Program is led by Erica, a library volunteer.\n Most Fridays, 3:30 - 4:30 p.m.",
    "id": "186853",
    "start": "2027-01-22T15:30:00",
@@ -15262,7 +15002,7 @@
   },
   "186860|2027-03-05": {
    "branch": "Chestnut Hill Library",
-   "category": 8,
+   "category": 3,
    "desc": "Build your confidence in speaking English while meeting other adults in a casual learning environment. This group is for intermediate/advanced English speakers and no registration is required. Program is led by Erica, a library volunteer.\n Most Fridays, 3:30 - 4:30 p.m.",
    "id": "186860",
    "start": "2027-03-05T15:30:00",
@@ -15330,6 +15070,16 @@
    "title": "English Conversation Group - Intermediate+",
    "url": "https://libwww.freelibrary.org/calendar/event/186866"
   },
+  "186867|2027-01-23": {
+   "branch": "South Philadelphia Library",
+   "category": 3,
+   "desc": "English Conversation Group - Intermediate+\n\nSouth Philadelphia Library (1700 S. Broad Street, 19145)\n\nSaturdays 10-11:30 am\n\nBuild your confidence in speaking English while meeting other adults in a casual learning environment. No registration is required. This group is for intermediate/advanced English speakers and is led by Free Library volunteer Minh.",
+   "id": "186867",
+   "start": "2027-01-23T10:00:00",
+   "timed": true,
+   "title": "English Conversation Group - Intermediate+",
+   "url": "https://libwww.freelibrary.org/calendar/event/186867"
+  },
   "186869|2027-01-30": {
    "branch": "South Philadelphia Library",
    "category": 8,
@@ -15382,7 +15132,7 @@
   },
   "186879|2027-01-09": {
    "branch": "Independence Library",
-   "category": 3,
+   "category": null,
    "desc": "Saturdays 11 am - 12 pm\n Build your confidence in speaking English while meeting other adults in a casual learning environment. No registration is required. This group is for intermediate/advanced English speakers and is led by Free Library volunteer Gail.",
    "id": "186879",
    "start": "2027-01-09T11:00:00",
@@ -15419,6 +15169,16 @@
    "timed": true,
    "title": "English Conversation Group - Intermediate+",
    "url": "https://libwww.freelibrary.org/calendar/event/186905"
+  },
+  "186906|2027-01-02": {
+   "branch": "Parkway Central Library",
+   "category": 10,
+   "desc": "Saturdays 12-1\n Build your confidence in speaking English while meeting other adults in a casual learning environment. No registration is required. This group is for intermediate/advanced English speakers and is led by Free Library volunteers Sam and Jessica. The group will meet in BRIC 60 on the ground floor. \n Questions? Email adultlearningfreelibrary.org or call 215-686-8664.",
+   "id": "186906",
+   "start": "2027-01-02T12:00:00",
+   "timed": true,
+   "title": "English Conversation Group - Intermediate+",
+   "url": "https://libwww.freelibrary.org/calendar/event/186906"
   },
   "186919|2027-01-08": {
    "branch": "Philadelphia City Institute",
@@ -15690,6 +15450,26 @@
    "title": "Adult Basic Literacy Classes",
    "url": "https://libwww.freelibrary.org/calendar/event/187012"
   },
+  "187013|2027-01-08": {
+   "branch": "Northeast Regional Library",
+   "category": 8,
+   "desc": "Do you know an adult who wants to learn to read or write? We are offering FREE basic literacy course for adults to help them improve their basic skills. For more information, call 215-686-8664 or email adultlearningfreelibrary.org.\n Adult Basic Literacy classes at Northeast Regional Library are made possible through the generous support of Comcast NBCUniversal.",
+   "id": "187013",
+   "start": "2027-01-08T10:30:00",
+   "timed": true,
+   "title": "Adult Basic Literacy Classes",
+   "url": "https://libwww.freelibrary.org/calendar/event/187013"
+  },
+  "187014|2027-01-08": {
+   "branch": "Northeast Regional Library",
+   "category": 8,
+   "desc": "Do you know an adult who wants to learn to read or write? We are offering FREE basic literacy course for adults to help them improve their basic skills. For more information, call 215-686-8664 or email adultlearningfreelibrary.org.\n Adult Basic Literacy classes at Northeast Regional Library are made possible through the generous support of Comcast NBCUniversal.",
+   "id": "187014",
+   "start": "2027-01-08T10:30:00",
+   "timed": true,
+   "title": "Adult Basic Literacy Classes",
+   "url": "https://libwww.freelibrary.org/calendar/event/187014"
+  },
   "187026|2026-12-29": {
    "branch": "Northeast Regional Library",
    "category": 3,
@@ -15742,7 +15522,7 @@
   },
   "187042|2027-01-14": {
    "branch": "Paschalville Library",
-   "category": 8,
+   "category": null,
    "desc": "Basic English Literacy (for English Language Learners)\n\nPaschalville Library (6942 Woodland Ave, 19142)\n\nTuesdays and Thursdays 10 am - 12 pm\n Class will not meet December 22, 24, 29, 31\n\nDo you know an adult who wants to learn English and does not know how to read or write? The Free Library of Philadelphia is offering a FREE basic English literacy course for adults to help them improve their basic skills in English. For more information, call 215-686-8664 or email\u2026",
    "id": "187042",
    "start": "2027-01-14T10:00:00",
@@ -15812,7 +15592,7 @@
   },
   "187078|2027-01-08": {
    "branch": "Independence Library",
-   "category": 1,
+   "category": null,
    "desc": "Join our monthly diamond painting club for kids! Bedazzle new projects each month like stickers, keychains, ornaments, books, canvasses, and more. You are also welcome to bring your own things to bedazzle!\n This program meets on the first Friday of each month from 3:00 - 4:30 p.m.: January 8*, February 5, March 5. Please note this program is for children and their accompanying caregivers only.",
    "id": "187078",
    "start": "2027-01-08T15:00:00",
@@ -15922,7 +15702,7 @@
   },
   "187089|2026-12-29": {
    "branch": "Lovett Memorial Library",
-   "category": 1,
+   "category": null,
    "desc": "Spotlight on: DIY Toys\n Using rubber bands, bits of straws, and popsicle sticks, you can create your own harmonica! Best for children ages 7 and up.",
    "id": "187089",
    "start": "2026-12-29T16:00:00",
@@ -16292,7 +16072,7 @@
   },
   "187162|2026-12-30": {
    "branch": "Wynnefield Library",
-   "category": 10,
+   "category": null,
    "desc": "Come join Ms. Ethel for a sensory-filled program for adults with intellectual disabilities. Each session begins with a creative art activity, followed by a light activity such as chair kickball or chair volleyball. We'll end with a snack and prize for participation. Space is limited. Please call in advance to attend: 215-685-0298",
    "id": "187162",
    "start": "2026-12-30T10:00:00",
@@ -16349,6 +16129,16 @@
    "timed": true,
    "title": "Autism365: Activities for ID Adult Service Groups",
    "url": "https://libwww.freelibrary.org/calendar/event/187167"
+  },
+  "187168|2027-01-22": {
+   "branch": "Wynnefield Library",
+   "category": 10,
+   "desc": "Come join Ms. Ethel for a sensory-filled program for adults with intellectual disabilities. Each session begins with a creative art activity, followed by a light activity such as chair kickball or chair volleyball. We'll end with a snack and prize for participation. Space is limited. Please call in advance to attend: 215-685-0298",
+   "id": "187168",
+   "start": "2027-01-22T10:00:00",
+   "timed": true,
+   "title": "Autism365: Activities for ID Adult Service Groups",
+   "url": "https://libwww.freelibrary.org/calendar/event/187168"
   },
   "187187|2027-02-18": {
    "branch": "Parkway Central Library",
@@ -16442,7 +16232,7 @@
   },
   "187217|2027-04-02": {
    "branch": "Lillian Marrero Library",
-   "category": 3,
+   "category": null,
    "desc": "Fridays 10:30 am - 1:30 pm (February 19 - April 2, 2027) / Viernes 10:30 a. m. a 1:30 p. m. (19 de febrero al 2 de abril, 2027)\n\nAdults are invited to this FREE class for English language learners. Each week we read, write, and speak in English - and cook a meal together. \n To sign up, visit www.bit.ly/EAEnglish\n Invitamos a los adultos a participar en esta clase GRATUITA para personas que estaacute;n aprendiendo ingles. Cada semana hablamos en ingles, iexcl;y cocinamos un plato juntos! \n Para\u2026",
    "id": "187217",
    "start": "2027-04-02T10:30:00",
@@ -16712,7 +16502,7 @@
   },
   "187322|2026-12-19": {
    "branch": "Parkway Central Library",
-   "category": 8,
+   "category": null,
    "desc": "Saturdays, 2-4 PM\n Take a free 10 week course at the library! You will learn the basics of how to use your phone, the internet, transit apps, Zoom, and avoid scams. Please attend all 10 classes.\n We also ask that you wear a mask in this class. Masks will be provided if needed.\n To register call 215-686-8664\n Presented with the generous support of Comcast.\n This class will be held in Heim Conference Rooms 131/132, Room 108, or BRIC 60.\n Class Schedule:\n\nDecember 19\n\nSmartphone Basics\n\nDecember\u2026",
    "id": "187322",
    "start": "2026-12-19T14:00:00",
@@ -16772,7 +16562,7 @@
   },
   "187336|2027-02-25": {
    "branch": "Lawncrest Library",
-   "category": null,
+   "category": 10,
    "desc": "Philadelphia Department of Public Health Resource Table\n Staff from the Philadelphia Department of Public Health will be onsite distributing information on measles, vaccines, bird flu and COVID-19 guidance and other resources. Hand sanitizer, COVID test kits, and masks for adults and children will also be available.",
    "id": "187336",
    "start": "2027-02-25T14:00:00",
@@ -17212,7 +17002,7 @@
   },
   "187439|2027-01-08": {
    "branch": "Eastwick Library",
-   "category": 1,
+   "category": null,
    "desc": "Join us and learn basic crochet skills while working on a project. For children ages 5+ years",
    "id": "187439",
    "start": "2027-01-08T15:30:00",
@@ -17372,7 +17162,7 @@
   },
   "187478|2027-01-14": {
    "branch": "Fumo Family Library",
-   "category": 5,
+   "category": null,
    "desc": "Come join us at the Fumo Family Library for multiplayer Nintendo Switch 2 gaming on the big screen! This is a family-friendly event open to children and their caregivers.",
    "id": "187478",
    "start": "2027-01-14T15:30:00",
@@ -17399,6 +17189,16 @@
    "timed": true,
    "title": "Nintendo Thursdays!",
    "url": "https://libwww.freelibrary.org/calendar/event/187480"
+  },
+  "187481|2027-02-04": {
+   "branch": "Fumo Family Library",
+   "category": 5,
+   "desc": "Come join us at the Fumo Family Library for multiplayer Nintendo Switch 2 gaming on the big screen! This is a family-friendly event open to children and their caregivers.",
+   "id": "187481",
+   "start": "2027-02-04T15:30:00",
+   "timed": true,
+   "title": "Nintendo Thursdays!",
+   "url": "https://libwww.freelibrary.org/calendar/event/187481"
   },
   "187493|2027-01-08": {
    "branch": "Independence Library",
@@ -17480,6 +17280,26 @@
    "title": "Read, Baby, Read: Storytime  Playgroup",
    "url": "https://libwww.freelibrary.org/calendar/event/187500"
   },
+  "187501|2027-03-05": {
+   "branch": "Independence Library",
+   "category": 5,
+   "desc": "Join Ms. Chen on Fridays at 10:30 a.m. for stories, songs, rhymes, and bounces! Bubbles will end storytime. Then stay after for our playgroup! This program is for babies and toddlers with their caregivers. Siblings are welcome.",
+   "id": "187501",
+   "start": "2027-03-05T10:30:00",
+   "timed": true,
+   "title": "Read, Baby, Read: Storytime  Playgroup",
+   "url": "https://libwww.freelibrary.org/calendar/event/187501"
+  },
+  "187502|2027-03-12": {
+   "branch": "Independence Library",
+   "category": 5,
+   "desc": "Join Ms. Chen on Fridays at 10:30 a.m. for stories, songs, rhymes, and bounces! Bubbles will end storytime. Then stay after for our playgroup! This program is for babies and toddlers with their caregivers. Siblings are welcome.",
+   "id": "187502",
+   "start": "2027-03-12T10:30:00",
+   "timed": true,
+   "title": "Read, Baby, Read: Storytime  Playgroup",
+   "url": "https://libwww.freelibrary.org/calendar/event/187502"
+  },
   "187509|2027-01-05": {
    "branch": "Queen Memorial Library",
    "category": null,
@@ -17492,7 +17312,7 @@
   },
   "187510|2027-01-12": {
    "branch": "Queen Memorial Library",
-   "category": null,
+   "category": 10,
    "desc": "Neighbors of all ages are invited to play chess with us! All supplies provided. No experience is necessary, all skill levels welcome!\n Chess Club will be held inside the library in the meeting room.",
    "id": "187510",
    "start": "2027-01-12T16:00:00",
@@ -17642,7 +17462,7 @@
   },
   "187540|2027-02-04": {
    "branch": "Torresdale Library",
-   "category": 10,
+   "category": null,
    "desc": "Storytime for Adults\n Adults with intellectual disabilities and with a caregiver present are welcome to stop by for a storytime and to play bingo or another activity afterwards. This program will be about 30 minutes long.\n Space is limited and groups larger than four can call to arrange a separate visit at 215-685-0494.",
    "id": "187540",
    "start": "2027-02-04T10:30:00",
@@ -17659,6 +17479,16 @@
    "timed": true,
    "title": "Storytime for Adults",
    "url": "https://libwww.freelibrary.org/calendar/event/187541"
+  },
+  "187542|2027-04-09": {
+   "branch": "Torresdale Library",
+   "category": 10,
+   "desc": "Storytime for Adults\n Adults with intellectual disabilities and with a caregiver present are welcome to stop by for a storytime and to play bingo or another activity afterwards. This program will be about 30 minutes long.\n Space is limited and groups larger than four can call to arrange a separate visit at 215-685-0494.",
+   "id": "187542",
+   "start": "2027-04-09T10:30:00",
+   "timed": true,
+   "title": "Storytime for Adults",
+   "url": "https://libwww.freelibrary.org/calendar/event/187542"
   },
   "187543|2027-02-02": {
    "branch": "Torresdale Library",
@@ -17682,7 +17512,7 @@
   },
   "187557|2027-01-11": {
    "branch": "Queen Memorial Library",
-   "category": null,
+   "category": 10,
    "desc": "Join us for gaming and snacks! Come solo or with friends to play our Nintendo Switch on the big screen. We will pick multi-player games from our collection to play together. Open to anyone ages 12-18.\n Program Time: 4:00-5:30 p.m.",
    "id": "187557",
    "start": "2027-01-11T16:00:00",
@@ -17819,7 +17649,197 @@
    "timed": true,
    "title": "Countdown to Noon Dance Party with Bethlehem the Artist",
    "url": "https://libwww.freelibrary.org/calendar/event/187584"
+  },
+  "187589|2027-01-20": {
+   "branch": "Holmesburg Library",
+   "category": null,
+   "desc": "Holmesburg Library (7810 Frankford Avenue, 19136)\n Wednesdays and Thursdays 11 - 12:30 pm (January 20 - March 25, 2027)\n Practice listening, speaking, reading, and writing to build your confidence in using English. For beginners. Class is free; no registration required. Sign-up for the interest list here: https://forms.gle/pgajTJif6TgFVqvq8\n\nBeginner English classes at Holmesburg Library are made possible through the generous support of Comcast NBCUniversal.",
+   "id": "187589",
+   "start": "2027-01-20T11:00:00",
+   "timed": true,
+   "title": "English for Daily Life",
+   "url": "https://libwww.freelibrary.org/calendar/event/187589"
+  },
+  "187590|2027-01-05": {
+   "branch": "Queen Memorial Library",
+   "category": null,
+   "desc": "Do you love anime? Come watch anime with friends! Discuss your favorite manga, learn to draw anime-style characters, make anime crafts, and learn about Japanese language and culture! Don't forget to check out the library's anime and manga collections, too. \n This program runs from 4:00 - 5:00 p.m. Snacks provided!",
+   "id": "187590",
+   "start": "2027-01-05T16:00:00",
+   "timed": true,
+   "title": "Anime Club",
+   "url": "https://libwww.freelibrary.org/calendar/event/187590"
+  },
+  "187591|2027-01-12": {
+   "branch": "Queen Memorial Library",
+   "category": 10,
+   "desc": "Do you love anime? Come watch anime with friends! Discuss your favorite manga, learn to draw anime-style characters, make anime crafts, and learn about Japanese language and culture! Don't forget to check out the library's anime and manga collections, too. \n This program runs from 4:00 - 5:00 p.m. Snacks provided!",
+   "id": "187591",
+   "start": "2027-01-12T16:00:00",
+   "timed": true,
+   "title": "Anime Club",
+   "url": "https://libwww.freelibrary.org/calendar/event/187591"
+  },
+  "187611|2027-01-04": {
+   "branch": "Queen Memorial Library",
+   "category": null,
+   "desc": "Calling crafters of all kinds! Bring your own project (knitting, crocheting, collage, jewelry-making--you name it!) and relax while watching a film with your neighbors. Snacks provided, and some supplies available to use. Donations are always welcome! \n This adults-only program meets from 5:00 - 6:30 p.m. Films to be determined.",
+   "id": "187611",
+   "start": "2027-01-04T17:00:00",
+   "timed": true,
+   "title": "Crafting Movie Monday",
+   "url": "https://libwww.freelibrary.org/calendar/event/187611"
+  },
+  "187612|2027-01-11": {
+   "branch": "Queen Memorial Library",
+   "category": 1,
+   "desc": "Calling crafters of all kinds! Bring your own project (knitting, crocheting, collage, jewelry-making--you name it!) and relax while watching a film with your neighbors. Snacks provided, and some supplies available to use. Donations are always welcome! \n This adults-only program meets from 5:00 - 6:30 p.m. Films to be determined.",
+   "id": "187612",
+   "start": "2027-01-11T17:00:00",
+   "timed": true,
+   "title": "Crafting Movie Monday",
+   "url": "https://libwww.freelibrary.org/calendar/event/187612"
+  },
+  "187614|2027-01-04": {
+   "branch": "Queen Memorial Library",
+   "category": null,
+   "desc": "Join us to make buttons, bracelets, or other jewelry for yourself or as holiday gifts! Jewelry-making supplies include rubber bands, thread for braided bracelets, and charms for all kinds of jewelry or keychains. No experience needed. Open to middle school and high school students. This program runs from 4:00 - 5:30 p.m.",
+   "id": "187614",
+   "start": "2027-01-04T16:00:00",
+   "timed": true,
+   "title": "Jewelry and Button-making for Teens",
+   "url": "https://libwww.freelibrary.org/calendar/event/187614"
+  },
+  "187615|2027-02-01": {
+   "branch": "Queen Memorial Library",
+   "category": 1,
+   "desc": "Join us to make buttons, bracelets, or other jewelry for yourself or as holiday gifts! Jewelry-making supplies include rubber bands, thread for braided bracelets, and charms for all kinds of jewelry or keychains. No experience needed. Open to middle school and high school students. This program runs from 4:00 - 5:30 p.m.",
+   "id": "187615",
+   "start": "2027-02-01T16:00:00",
+   "timed": true,
+   "title": "Jewelry and Button-making for Teens",
+   "url": "https://libwww.freelibrary.org/calendar/event/187615"
+  },
+  "187621|2027-03-29": {
+   "branch": "Parkway Central Library",
+   "category": 6,
+   "desc": "Join us for a true love letter to Philadelphia, Quack Quack Philly follows Bell, a cheerful duck swept away from her Schuylkill River home during a storm. Lost on the other side of the city, Bell embarks on an exciting journey back, exploring Philly's neighborhoods, parks, and landmarks. Along the way, she meets unforgettable characters and discovers the many ways to travel through the city. This heartwarming, sensory adventure is filled with music, imagination, and local pride, with every\u2026",
+   "id": "187621",
+   "start": "2027-03-29T14:00:00",
+   "timed": true,
+   "title": "Quack Quack Philly: A Sensory Musical",
+   "url": "https://libwww.freelibrary.org/calendar/event/187621"
+  },
+  "187622|2027-01-21": {
+   "branch": "Holmesburg Library",
+   "category": null,
+   "desc": "Holmesburg Library (7810 Frankford Avenue, 19136)\n Wednesdays and Thursdays 11 - 12:30 pm (January 20 - March 25, 2027)\n Practice listening, speaking, reading, and writing to build your confidence in using English. For beginners. Class is free; no registration required. Sign-up for the interest list here: https://forms.gle/pgajTJif6TgFVqvq8\n\nBeginner English classes at Holmesburg Library are made possible through the generous support of Comcast NBCUniversal.",
+   "id": "187622",
+   "start": "2027-01-21T11:00:00",
+   "timed": true,
+   "title": "English for Daily Life",
+   "url": "https://libwww.freelibrary.org/calendar/event/187622"
+  },
+  "187623|2027-01-27": {
+   "branch": "Holmesburg Library",
+   "category": null,
+   "desc": "Holmesburg Library (7810 Frankford Avenue, 19136)\n Wednesdays and Thursdays 11 - 12:30 pm (January 20 - March 25, 2027)\n Practice listening, speaking, reading, and writing to build your confidence in using English. For beginners. Class is free; no registration required. Sign-up for the interest list here: https://forms.gle/pgajTJif6TgFVqvq8\n\nBeginner English classes at Holmesburg Library are made possible through the generous support of Comcast NBCUniversal.",
+   "id": "187623",
+   "start": "2027-01-27T11:00:00",
+   "timed": true,
+   "title": "English for Daily Life",
+   "url": "https://libwww.freelibrary.org/calendar/event/187623"
+  },
+  "187624|2027-01-28": {
+   "branch": "Holmesburg Library",
+   "category": null,
+   "desc": "Holmesburg Library (7810 Frankford Avenue, 19136)\n Wednesdays and Thursdays 11 - 12:30 pm (January 20 - March 25, 2027)\n Practice listening, speaking, reading, and writing to build your confidence in using English. For beginners. Class is free; no registration required. Sign-up for the interest list here: https://forms.gle/pgajTJif6TgFVqvq8\n\nBeginner English classes at Holmesburg Library are made possible through the generous support of Comcast NBCUniversal.",
+   "id": "187624",
+   "start": "2027-01-28T11:00:00",
+   "timed": true,
+   "title": "English for Daily Life",
+   "url": "https://libwww.freelibrary.org/calendar/event/187624"
+  },
+  "187625|2027-02-03": {
+   "branch": "Holmesburg Library",
+   "category": null,
+   "desc": "Holmesburg Library (7810 Frankford Avenue, 19136)\n Wednesdays and Thursdays 11 - 12:30 pm (January 20 - March 25, 2027)\n Practice listening, speaking, reading, and writing to build your confidence in using English. For beginners. Class is free; no registration required. Sign-up for the interest list here: https://forms.gle/pgajTJif6TgFVqvq8\n\nBeginner English classes at Holmesburg Library are made possible through the generous support of Comcast NBCUniversal.",
+   "id": "187625",
+   "start": "2027-02-03T11:00:00",
+   "timed": true,
+   "title": "English for Daily Life",
+   "url": "https://libwww.freelibrary.org/calendar/event/187625"
+  },
+  "187626|2027-02-04": {
+   "branch": "Holmesburg Library",
+   "category": null,
+   "desc": "Holmesburg Library (7810 Frankford Avenue, 19136)\n Wednesdays and Thursdays 11 - 12:30 pm (January 20 - March 25, 2027)\n Practice listening, speaking, reading, and writing to build your confidence in using English. For beginners. Class is free; no registration required. Sign-up for the interest list here: https://forms.gle/pgajTJif6TgFVqvq8\n\nBeginner English classes at Holmesburg Library are made possible through the generous support of Comcast NBCUniversal.",
+   "id": "187626",
+   "start": "2027-02-04T11:00:00",
+   "timed": true,
+   "title": "English for Daily Life",
+   "url": "https://libwww.freelibrary.org/calendar/event/187626"
+  },
+  "187627|2027-02-10": {
+   "branch": "Holmesburg Library",
+   "category": 3,
+   "desc": "Holmesburg Library (7810 Frankford Avenue, 19136)\n Wednesdays and Thursdays 11 - 12:30 pm (January 20 - March 25, 2027)\n Practice listening, speaking, reading, and writing to build your confidence in using English. For beginners. Class is free; no registration required. Sign-up for the interest list here: https://forms.gle/pgajTJif6TgFVqvq8\n\nBeginner English classes at Holmesburg Library are made possible through the generous support of Comcast NBCUniversal.",
+   "id": "187627",
+   "start": "2027-02-10T11:00:00",
+   "timed": true,
+   "title": "English for Daily Life",
+   "url": "https://libwww.freelibrary.org/calendar/event/187627"
+  },
+  "187628|2027-02-11": {
+   "branch": "Holmesburg Library",
+   "category": 3,
+   "desc": "Holmesburg Library (7810 Frankford Avenue, 19136)\n Wednesdays and Thursdays 11 - 12:30 pm (January 20 - March 25, 2027)\n Practice listening, speaking, reading, and writing to build your confidence in using English. For beginners. Class is free; no registration required. Sign-up for the interest list here: https://forms.gle/pgajTJif6TgFVqvq8\n\nBeginner English classes at Holmesburg Library are made possible through the generous support of Comcast NBCUniversal.",
+   "id": "187628",
+   "start": "2027-02-11T11:00:00",
+   "timed": true,
+   "title": "English for Daily Life",
+   "url": "https://libwww.freelibrary.org/calendar/event/187628"
+  },
+  "187629|2027-02-17": {
+   "branch": "Holmesburg Library",
+   "category": 3,
+   "desc": "Holmesburg Library (7810 Frankford Avenue, 19136)\n Wednesdays and Thursdays 11 - 12:30 pm (January 20 - March 25, 2027)\n Practice listening, speaking, reading, and writing to build your confidence in using English. For beginners. Class is free; no registration required. Sign-up for the interest list here: https://forms.gle/pgajTJif6TgFVqvq8\n\nBeginner English classes at Holmesburg Library are made possible through the generous support of Comcast NBCUniversal.",
+   "id": "187629",
+   "start": "2027-02-17T11:00:00",
+   "timed": true,
+   "title": "English for Daily Life",
+   "url": "https://libwww.freelibrary.org/calendar/event/187629"
+  },
+  "187640|2026-12-19": {
+   "branch": "Parkway Central Library",
+   "category": null,
+   "desc": "Join us to experience celebrate The Thread installation, an art storytelling project to honor grief connection in the main lobby from 2-4 PM.\n This event will include several incredible guest collaborators, including meditations by SpiritsUp, poetry by Alisha Berry, and beautiful music by Parallel Wave. See the Line up below to link to their respective offerings.\n\nThere will be time to experince the installation, opportunities to 'call' someone or something unreachable, contribute to our\u2026",
+   "id": "187640",
+   "start": "2026-12-19T14:00:00",
+   "timed": true,
+   "title": "The Thread's Gathering",
+   "url": "https://libwww.freelibrary.org/calendar/event/187640"
+  },
+  "187641|2027-01-07": {
+   "branch": "Lawncrest Library",
+   "category": null,
+   "desc": "Neighborhood Community Action Center Pop Up\n Thursdays as noted, from 1-5 PM\n Join us for a pop up Neighborhood City Hall! Bring your concerns.\n NCACDistrict9phila.gov",
+   "id": "187641",
+   "start": "2027-01-07T13:00:00",
+   "timed": true,
+   "title": "Neighborhood Community Action Center Pop Up",
+   "url": "https://libwww.freelibrary.org/calendar/event/187641"
+  },
+  "187642|2027-01-28": {
+   "branch": "Lawncrest Library",
+   "category": null,
+   "desc": "Neighborhood Community Action Center Pop Up\n Thursdays as noted, from 1-5 PM\n Join us for a pop up Neighborhood City Hall! Bring your concerns.\n NCACDistrict9phila.gov",
+   "id": "187642",
+   "start": "2027-01-28T13:00:00",
+   "timed": true,
+   "title": "Neighborhood Community Action Center Pop Up",
+   "url": "https://libwww.freelibrary.org/calendar/event/187642"
   }
  },
- "last_run": "2026-12-18T05:47:06.483037+00:00"
+ "last_run": "2026-12-19T05:38:22.944679+00:00"
 }
