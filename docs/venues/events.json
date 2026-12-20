@@ -3056,21 +3056,6 @@
  },
  {
   "venue": "The Queen",
-  "title": "Bring Out Yer Dead",
-  "subtitle": null,
-  "date": "2027-03-12",
-  "show_time": "20:00",
-  "doors_time": "19:00",
-  "set_times": [],
-  "url": "https://thequeenwilmington.com/events/bring-out-yer-dead/",
-  "ticket_url": "https://www.ticketmaster.com/bring-out-yer-dead-wilmington-delaware-03-12-2027/event/020065928857578A",
-  "price": null,
-  "source": "html",
-  "needs_manual": false,
-  "room": "The Main Hall"
- },
- {
-  "venue": "The Queen",
   "title": "Stephen Kellogg",
   "subtitle": null,
   "date": "2027-03-12",
@@ -3083,6 +3068,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "The Crown"
+ },
+ {
+  "venue": "The Queen",
+  "title": "Bring Out Yer Dead",
+  "subtitle": null,
+  "date": "2027-03-12",
+  "show_time": "20:00",
+  "doors_time": "19:00",
+  "set_times": [],
+  "url": "https://thequeenwilmington.com/events/bring-out-yer-dead/",
+  "ticket_url": "https://www.ticketmaster.com/bring-out-yer-dead-wilmington-delaware-03-12-2027/event/020065928857578A",
+  "price": null,
+  "source": "html",
+  "needs_manual": false,
+  "room": "The Main Hall"
  },
  {
   "venue": "Parx Casino",
