@@ -468,6 +468,25 @@
   "url": "https://phillygaycalendar.com/events/showtunes-sunday-at-tavern-on-camac/",
   "venue": "Tavern on Camac"
  },
+ "37804-2026-12-27": {
+  "address": "243 S Camac St, Philadelphia, PA 19107, USA",
+  "all_day": false,
+  "cats": [
+   "Performance",
+   "Karaoke"
+  ],
+  "date": "2026-12-27",
+  "desc": "EVERY SUNDAYShowtunes Sunday at Tavern on CamacEvery Sunday from 8pm-1am!Come see my cultivated collection of videos from the best of Broadway, Tv, and Movies-ALL SHOWTUNES! SING OUT LOUISE!Free event!T.O.C.TAVERN ON CAMAC PRESENTSShowtunes SundayVIDEO DJING BY BRITTANY LYNN\u201cCURATED COLLECTION OF THE\u2026",
+  "end": "2026-12-27T23:55:00",
+  "id": 37804,
+  "performers": "",
+  "start": "2026-12-27T20:00:00",
+  "ticket": "",
+  "time": "3:00 PM \u2013 6:55 PM",
+  "title": "Showtunes Sunday",
+  "url": "https://phillygaycalendar.com/events/showtunes-sunday-at-tavern-on-camac/",
+  "venue": "Tavern on Camac"
+ },
  "38809-2026-11-27": {
   "address": "254, South 12th Street, Philadelphia, PA",
   "all_day": false,
@@ -700,6 +719,24 @@
   "id": 41670,
   "performers": "",
   "start": "2026-11-22T17:00:00",
+  "ticket": "https://www.facebook.com/share/1DjpXHmSaE/?mibextid=wwXIfr",
+  "time": "12:00 PM \u2013 2:00 PM",
+  "title": "BLUF Philadelphia Leather & Cigar Social",
+  "url": "https://phillygaycalendar.com/events/bluf-philadelphia-leather-cigar-social/",
+  "venue": "The Bike Stop"
+ },
+ "41670-2026-12-27": {
+  "address": "206 Quince Street, Philadelphia, PA, USA",
+  "all_day": false,
+  "cats": [
+   "Leather"
+  ],
+  "date": "2026-12-27",
+  "desc": "Come to the Bike Stop for the monthly Leather and Cigar Social hosted by BLUF Philadelphia on the 4th Sunday of every month. Gear encouraged but never required.",
+  "end": "2026-12-27T19:00:00",
+  "id": 41670,
+  "performers": "",
+  "start": "2026-12-27T17:00:00",
   "ticket": "https://www.facebook.com/share/1DjpXHmSaE/?mibextid=wwXIfr",
   "time": "12:00 PM \u2013 2:00 PM",
   "title": "BLUF Philadelphia Leather & Cigar Social",
@@ -2775,6 +2812,25 @@
   "url": "https://phillygaycalendar.com/events/boyz-of-philly/",
   "venue": "Stir Lounge"
  },
+ "45036-2026-12-27": {
+  "address": "1705 Chancellor Street, Philadelphia, PA 19103, USA",
+  "all_day": false,
+  "cats": [
+   "Dance Party",
+   "Happy Hour"
+  ],
+  "date": "2026-12-27",
+  "desc": "Philly's sexiest men are dancing at Stir in Rittenhouse on Sundays starting at 5pm for Happy Hour.",
+  "end": "2026-12-27T22:00:00",
+  "id": 45036,
+  "performers": "Blake Banx, El Papi Chase",
+  "start": "2026-12-27T17:00:00",
+  "ticket": "",
+  "time": "12:00 PM \u2013 5:00 PM",
+  "title": "Boyz of Philly",
+  "url": "https://phillygaycalendar.com/events/boyz-of-philly/",
+  "venue": "Stir Lounge"
+ },
  "45115-2026-11-06": {
   "address": "206 Quince Street, Philadelphia, PA, USA",
   "all_day": false,
@@ -3533,6 +3589,25 @@
   "id": 45997,
   "performers": "",
   "start": "2026-12-20T12:00:00",
+  "ticket": "https://fabrikaphilly.com/events/drag-brunch-sunday?utm_source=phillygaycalendar&utm_medium=calendar&utm_campaign=drag-brunch",
+  "time": "7:00 AM \u2013 10:45 AM",
+  "title": "Drag Brunch at Fabrika",
+  "url": "https://phillygaycalendar.com/events/drag-brunch-at-fabrika-2/",
+  "venue": "Fabrika"
+ },
+ "45997-2026-12-27": {
+  "address": "1108 Frankford Ave, Philadelphia, PA 19125, USA",
+  "all_day": false,
+  "cats": [
+   "Brunch",
+   "Drag"
+  ],
+  "date": "2026-12-27",
+  "desc": "Drag Brunch at Fabrika, every Sunday in Fishtown. Brunch starts at 12:00 PM and the show begins at 1:00 PM: iconic queens, rotating guest performers and RuPaul's Drag Race alumni on Fabrika's 360\u00b0 hydraulic stage, with a full brunch menu\u2026",
+  "end": "2026-12-27T15:45:00",
+  "id": 45997,
+  "performers": "",
+  "start": "2026-12-27T12:00:00",
   "ticket": "https://fabrikaphilly.com/events/drag-brunch-sunday?utm_source=phillygaycalendar&utm_medium=calendar&utm_campaign=drag-brunch",
   "time": "7:00 AM \u2013 10:45 AM",
   "title": "Drag Brunch at Fabrika",

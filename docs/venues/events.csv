@@ -1,15 +1,8 @@
 venue,title,subtitle,date,show_time,doors_time,set_times,url,ticket_url,price,source,needs_manual,room
-Dawson Street Pub,Don Jones Band Christmas Show,,2026-12-18,,,,http://beta.dawsonstreetpub.com/index.php,,,html,True,
 SOUTH Jazz Club,Carol Riddick A Holiday To Remember,,2026-12-18,,,,https://www.southjazzkitchen.com/event/carol-riddick-a-holiday-to-remember-dec-18-20-showtimes-vary-by-day/,,,html,True,
 Dawson Street Pub,Bitchfork w/ Famous and Fallen,,2026-12-19,,,,http://beta.dawsonstreetpub.com/index.php,,,html,True,
 Dawson Street Pub,Philly Blind Pig BBQ!,,2026-12-19,,,,http://beta.dawsonstreetpub.com/index.php,,,html,True,
 SOUTH Jazz Club,Carol Riddick A Holiday To Remember,,2026-12-19,,,,https://www.southjazzkitchen.com/event/carol-riddick-a-holiday-to-remember-dec-18-20-showtimes-vary-by-day/,,,html,True,
-The Queen,Santa’s Holiday Party,,2026-12-19,11:30,10:30,,https://thequeenwilmington.com/events/santa-brunch/,https://www.ticketmaster.com/santas-holiday-party-wilmington-delaware-12-19-2026/event/0200655E9A127D00,,html,False,The Crown
-Sellersville Theater,Beatlemania Now is Fab Forever! (3 PM),,2026-12-19,15:00,14:30,,https://www.st94.com/events/beatlemania-now-is-fab-forever-3-pm/,https://www.etix.com/ticket/p/63697024/beatlemania-now-is-fab-forever3-pm-sellersville-sellersville-theater-1894,$15 to $57,html,False,Sellersville Theater 1894
-Parx Casino,Are You Garbage?,The Army of Garbage Tour,2026-12-19,20:00,,,https://www.parxcasino.com/bensalem/calendar,,,json,False,Xcite Center
-Sellersville Theater,Beatlemania Now is Fab Forever! (8 PM),,2026-12-19,20:00,19:30,,https://www.st94.com/events/beatlemania-now-is-fab-forever-8-pm/,https://www.etix.com/ticket/p/90221847/beatlemania-now-is-fab-forever8-pm-sellersville-sellersville-theater-1894,$30 to $57,html,False,Sellersville Theater 1894
-Parx Casino,Jolly Monroe,,2026-12-19,21:00,,,https://www.parxcasino.com/bensalem/calendar,,,json,False,360
-Parx Casino,Brandon Alex,,2026-12-19,21:00,,,https://www.parxcasino.com/bensalem/calendar,,,json,False,Xlounge
 Dawson Street Pub,Philly Blind Pig BBQ!,,2026-12-20,,,,http://beta.dawsonstreetpub.com/index.php,,,html,True,
 SOUTH Jazz Club,Carol Riddick A Holiday To Remember,,2026-12-20,,,,https://www.southjazzkitchen.com/event/carol-riddick-a-holiday-to-remember-dec-18-20-showtimes-vary-by-day/,,,html,True,
 Sellersville Theater,A Nutcracker Tap Dance Special by Musiquita,,2026-12-20,11:00,10:30,,https://www.st94.com/events/musiquitas-nutcracker-tap-dance-special/,https://www.etix.com/ticket/p/94349386/a-nutcracker-tap-dance-special-by-musiquita-sellersville-sellersville-theater-1894,$15 to $18.5,html,False,Sellersville Theater 1894
@@ -291,3 +284,6 @@ Parx Casino,Randy Houser,,2027-07-10,20:00,,,https://www.parxcasino.com/bensalem
 Highmark Mann,Matchbox Twenty,,2027-07-17,19:30,18:00,,https://highmarkmann.org/events/2027-07-17/matchbox-twenty,https://www.ticketmaster.com/event/02006541CDABDF32,,html,False,TD Pavilion
 Highmark Mann,Leon Bridges,,2027-07-28,19:30,18:00,,https://highmarkmann.org/events/2027-07-28/leon-bridges,https://www.ticketmaster.com/event/0200653EAA31A9CF,,html,False,TD Pavilion
 Highmark Mann,All Time Low,,2027-08-13,18:30,17:30,,https://highmarkmann.org/events/2027-08-13/all-time-low,https://www.ticketmaster.com/event/0200657DD50279CD,,html,False,TD Pavilion
+The Queen,Santa’s Holiday Party,,2027-12-19,11:30,10:30,,https://thequeenwilmington.com/events/santa-brunch/,https://www.ticketmaster.com/santas-holiday-party-wilmington-delaware-12-19-2026/event/0200655E9A127D00,,html,False,The Crown
+Sellersville Theater,Beatlemania Now is Fab Forever! (3 PM),,2027-12-19,15:00,14:30,,https://www.st94.com/events/beatlemania-now-is-fab-forever-3-pm/,https://www.etix.com/ticket/p/63697024/beatlemania-now-is-fab-forever3-pm-sellersville-sellersville-theater-1894,$15 to $57,html,False,Sellersville Theater 1894
+Sellersville Theater,Beatlemania Now is Fab Forever! (8 PM),,2027-12-19,20:00,19:30,,https://www.st94.com/events/beatlemania-now-is-fab-forever-8-pm/,https://www.etix.com/ticket/p/90221847/beatlemania-now-is-fab-forever8-pm-sellersville-sellersville-theater-1894,$30 to $57,html,False,Sellersville Theater 1894
