@@ -4762,7 +4762,7 @@
 "fetched": "2026-12-07"
 }
 },
-"last_run": "2026-12-20T05:27:37.645733+00:00",
+"last_run": "2026-12-20T12:36:35.466177+00:00",
 "sources": {
 "2ndstfestival": {
 "checked": "2026-12-20",
@@ -4797,7 +4797,7 @@
 "atticbrewing": {
 "checked": "2026-12-20",
 "error": "",
-"events": 17
+"events": 16
 },
 "awburyarboretum": {
 "checked": "2026-12-20",
@@ -4831,8 +4831,8 @@
 },
 "bowerbird": {
 "checked": "2026-12-20",
-"error": "",
-"events": 5
+"error": "error: ConnectTimeout: HTTPSConnectionPool(host='www.bowerbird.org', port=443): Max retries exceeded with url: /wp-json/tribe/events/v1/events?",
+"events": 0
 },
 "broadstreet_lovepark": {
 "checked": "2026-12-20",
@@ -4902,7 +4902,7 @@
 "dice_theavelive": {
 "checked": "2026-12-20",
 "error": "",
-"events": 26
+"events": 25
 },
 "discoverypathways": {
 "checked": "2026-12-20",
@@ -5332,7 +5332,7 @@
 "pennmuseum": {
 "checked": "2026-12-20",
 "error": "",
-"events": 14
+"events": 13
 },
 "philaathenaeum": {
 "checked": "2026-12-20",
