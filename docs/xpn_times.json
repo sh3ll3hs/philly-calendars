@@ -5154,9 +5154,9 @@
   "url": "https://etix.prf.hn/click/camref:1101lGKCg/destination:https://www.etix.com/ticket/p/32046838/chris-cohen-with-stephen-steinbrink-guests-philadelphia-johnny-brendas?partner_id=100"
  },
  "522276": {
-  "checked": "2026-12-16",
-  "source": "no-time-found",
-  "time": null,
+  "checked": "2026-12-21",
+  "source": "venue-site:johnnybrendas.com (name match)",
+  "time": "21:00",
   "url": "http://www.johnnybrendas.com/?utm_source=jambase"
  },
  "522277": {
