@@ -1,61 +1,5 @@
 [
  {
-  "venue": "SOUTH Jazz Club",
-  "title": "Carol Riddick A Holiday To Remember",
-  "subtitle": null,
-  "date": "2026-12-18",
-  "show_time": null,
-  "doors_time": null,
-  "set_times": [],
-  "url": "https://www.southjazzkitchen.com/event/carol-riddick-a-holiday-to-remember-dec-18-20-showtimes-vary-by-day/",
-  "ticket_url": null,
-  "price": null,
-  "source": "html",
-  "needs_manual": true
- },
- {
-  "venue": "Dawson Street Pub",
-  "title": "Bitchfork w/ Famous and Fallen",
-  "subtitle": null,
-  "date": "2026-12-19",
-  "show_time": null,
-  "doors_time": null,
-  "set_times": [],
-  "url": "http://beta.dawsonstreetpub.com/index.php",
-  "ticket_url": null,
-  "price": null,
-  "source": "html",
-  "needs_manual": true
- },
- {
-  "venue": "Dawson Street Pub",
-  "title": "Philly Blind Pig BBQ!",
-  "subtitle": null,
-  "date": "2026-12-19",
-  "show_time": null,
-  "doors_time": null,
-  "set_times": [],
-  "url": "http://beta.dawsonstreetpub.com/index.php",
-  "ticket_url": null,
-  "price": null,
-  "source": "html",
-  "needs_manual": true
- },
- {
-  "venue": "SOUTH Jazz Club",
-  "title": "Carol Riddick A Holiday To Remember",
-  "subtitle": null,
-  "date": "2026-12-19",
-  "show_time": null,
-  "doors_time": null,
-  "set_times": [],
-  "url": "https://www.southjazzkitchen.com/event/carol-riddick-a-holiday-to-remember-dec-18-20-showtimes-vary-by-day/",
-  "ticket_url": null,
-  "price": null,
-  "source": "html",
-  "needs_manual": true
- },
- {
   "venue": "Dawson Street Pub",
   "title": "Philly Blind Pig BBQ!",
   "subtitle": null,
@@ -68,35 +12,6 @@
   "price": null,
   "source": "html",
   "needs_manual": true
- },
- {
-  "venue": "SOUTH Jazz Club",
-  "title": "Carol Riddick A Holiday To Remember",
-  "subtitle": null,
-  "date": "2026-12-20",
-  "show_time": null,
-  "doors_time": null,
-  "set_times": [],
-  "url": "https://www.southjazzkitchen.com/event/carol-riddick-a-holiday-to-remember-dec-18-20-showtimes-vary-by-day/",
-  "ticket_url": null,
-  "price": null,
-  "source": "html",
-  "needs_manual": true
- },
- {
-  "venue": "Sellersville Theater",
-  "title": "A Nutcracker Tap Dance Special by Musiquita",
-  "subtitle": null,
-  "date": "2026-12-20",
-  "show_time": "11:00",
-  "doors_time": "10:30",
-  "set_times": [],
-  "url": "https://www.st94.com/events/musiquitas-nutcracker-tap-dance-special/",
-  "ticket_url": "https://www.etix.com/ticket/p/94349386/a-nutcracker-tap-dance-special-by-musiquita-sellersville-sellersville-theater-1894",
-  "price": "$15 to $18.5",
-  "source": "html",
-  "needs_manual": false,
-  "room": "Sellersville Theater 1894"
  },
  {
   "venue": "Dawson Street Pub",
@@ -111,21 +26,6 @@
   "price": null,
   "source": "html",
   "needs_manual": false
- },
- {
-  "venue": "Sellersville Theater",
-  "title": "Mary Fahl (formerly of October Project) - \"Wintersongs\"",
-  "subtitle": null,
-  "date": "2026-12-20",
-  "show_time": "19:30",
-  "doors_time": "19:00",
-  "set_times": [],
-  "url": "https://www.st94.com/events/mary-fahl-formerly-of-october-project-wintersongs/",
-  "ticket_url": "https://www.etix.com/ticket/p/60050082/mary-fahl-formerly-of-october-projectwintersongs-sellersville-sellersville-theater-1894",
-  "price": "$39.5 to $76.5",
-  "source": "html",
-  "needs_manual": false,
-  "room": "Sellersville Theater 1894"
  },
  {
   "venue": "Sellersville Theater",
@@ -1243,6 +1143,23 @@
   "source": "json",
   "needs_manual": false,
   "room": "Liberty Bell Gastropub"
+ },
+ {
+  "venue": "SOUTH Jazz Club",
+  "title": "Ellis Hamilton",
+  "subtitle": null,
+  "date": "2027-01-21",
+  "show_time": "18:30",
+  "doors_time": null,
+  "set_times": [
+   "18:30",
+   "21:00"
+  ],
+  "url": "https://www.southjazzkitchen.com/event/ellis-hamilton-thurs-jan-21-630pm-900pm-presented-by-unscripted-jazz/",
+  "ticket_url": null,
+  "price": null,
+  "source": "html",
+  "needs_manual": false
  },
  {
   "venue": "Parx Casino",

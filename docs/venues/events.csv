@@ -1,13 +1,6 @@
 venue,title,subtitle,date,show_time,doors_time,set_times,url,ticket_url,price,source,needs_manual,room
-SOUTH Jazz Club,Carol Riddick A Holiday To Remember,,2026-12-18,,,,https://www.southjazzkitchen.com/event/carol-riddick-a-holiday-to-remember-dec-18-20-showtimes-vary-by-day/,,,html,True,
-Dawson Street Pub,Bitchfork w/ Famous and Fallen,,2026-12-19,,,,http://beta.dawsonstreetpub.com/index.php,,,html,True,
-Dawson Street Pub,Philly Blind Pig BBQ!,,2026-12-19,,,,http://beta.dawsonstreetpub.com/index.php,,,html,True,
-SOUTH Jazz Club,Carol Riddick A Holiday To Remember,,2026-12-19,,,,https://www.southjazzkitchen.com/event/carol-riddick-a-holiday-to-remember-dec-18-20-showtimes-vary-by-day/,,,html,True,
 Dawson Street Pub,Philly Blind Pig BBQ!,,2026-12-20,,,,http://beta.dawsonstreetpub.com/index.php,,,html,True,
-SOUTH Jazz Club,Carol Riddick A Holiday To Remember,,2026-12-20,,,,https://www.southjazzkitchen.com/event/carol-riddick-a-holiday-to-remember-dec-18-20-showtimes-vary-by-day/,,,html,True,
-Sellersville Theater,A Nutcracker Tap Dance Special by Musiquita,,2026-12-20,11:00,10:30,,https://www.st94.com/events/musiquitas-nutcracker-tap-dance-special/,https://www.etix.com/ticket/p/94349386/a-nutcracker-tap-dance-special-by-musiquita-sellersville-sellersville-theater-1894,$15 to $18.5,html,False,Sellersville Theater 1894
 Dawson Street Pub,Slowey & The Boats,,2026-12-20,17:00,,,http://beta.dawsonstreetpub.com/index.php,,,html,False,
-Sellersville Theater,"Mary Fahl (formerly of October Project) - ""Wintersongs""",,2026-12-20,19:30,19:00,,https://www.st94.com/events/mary-fahl-formerly-of-october-project-wintersongs/,https://www.etix.com/ticket/p/60050082/mary-fahl-formerly-of-october-projectwintersongs-sellersville-sellersville-theater-1894,$39.5 to $76.5,html,False,Sellersville Theater 1894
 Sellersville Theater,Free Movie: It's A Wonderful Life,,2026-12-21,19:30,19:00,,https://www.st94.com/events/free-movie-its-a-wonderful-life-9/,,,html,False,Sellersville Theater 1894
 Sellersville Theater,An Evening of Charlie Brown Jazz with the Eric Mintel Quartet,,2026-12-22,19:30,19:00,,https://www.st94.com/events/an-evening-of-charlie-brown-jazz-with-the-eric-mintel-quartet-2/,https://www.etix.com/ticket/p/65814179/an-evening-of-charlie-brown-jazz-with-the-eric-mintel-quartet-sellersville-sellersville-theater-1894,$15 to $47,html,False,Sellersville Theater 1894
 Parx Casino,Sway Duo featuring Joanne Farrell,,2026-12-23,17:00,,,https://www.parxcasino.com/bensalem/calendar,,,json,False,Liberty Bell Gastropub
@@ -83,6 +76,7 @@ Sellersville Theater,LIVESTREAM: TAE & The Neighborly and Emily Drinker,,2027-01
 Parx Casino,Sway Duo featuring Joanne Farrell,,2027-01-20,17:30,,,https://www.parxcasino.com/bensalem/calendar,,,json,False,Liberty Bell Gastropub
 Sellersville Theater,The Youngers and Jack Murray & The Blue Tarp Wranglers,,2027-01-20,19:30,19:00,,https://www.st94.com/events/the-youngers-and-jack-murray-the-blue-tarp-wranglers/,https://www.etix.com/ticket/p/58863317/the-youngers-and-jack-murray-the-blue-tarp-wranglers-sellersville-sellersville-theater-1894,$25 to $46.5,html,False,Sellersville Theater 1894
 Parx Casino,The Quixote Project Duo,,2027-01-21,17:30,,,https://www.parxcasino.com/bensalem/calendar,,,json,False,Liberty Bell Gastropub
+SOUTH Jazz Club,Ellis Hamilton,,2027-01-21,18:30,,18:30 21:00,https://www.southjazzkitchen.com/event/ellis-hamilton-thurs-jan-21-630pm-900pm-presented-by-unscripted-jazz/,,,html,False,
 Parx Casino,360 Comedy Night hosted by Joe Conklin,"NJ 101.5 presents ""New Jersey Funny"" with Bill Spadea, Steve Trevalise & Jill Myra with comedians Fred Rubino & Gemini Lombardi",2027-01-21,20:00,,,https://www.parxcasino.com/bensalem/calendar,,,json,False,360
 Sellersville Theater,Gold Rush - The Ultimate Neil Young Celebration,,2027-01-21,20:00,19:30,,https://www.st94.com/events/gold-rush-the-ultimate-neil-young-celebration-3/,https://www.etix.com/ticket/p/91829998/gold-rush-the-ultimate-neil-young-celebration-sellersville-sellersville-theater-1894,$29.5 to $56.5,html,False,Sellersville Theater 1894
 Dawson Street Pub,James Kelly Quintet,,2027-01-22,,,,http://beta.dawsonstreetpub.com/index.php,,,html,True,
