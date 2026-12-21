@@ -7915,5 +7915,82 @@
   "title": "Gilmore Girls Trivia",
   "url": "https://phillygaycalendar.com/events/gilmore-girls-trivia/",
   "venue": "Little Gay Pub"
+ },
+ "48007-2026-12-21": {
+  "address": "254, South 12th Street, Philadelphia, PA",
+  "all_day": false,
+  "cats": [
+   "Comedy",
+   "Open Mic"
+  ],
+  "date": "2026-12-21",
+  "desc": "A judged open mic comedy competition hosted by Dominique Lee, celebrating Jackie Wills' 40th birthday. Comics get 5-minute sets, with sign-ups at 8 and list order. The funniest person of the night wins $100, and second place takes the \"LGP\"\u2026",
+  "end": "2026-12-21T23:30:00",
+  "id": 48007,
+  "performers": "Dominique Lee, Jackie Wills, Nichole Spain, Victoria Reno",
+  "start": "2026-12-21T20:30:00",
+  "ticket": "https://www.instagram.com/p/DhDTjHpRhwQ/",
+  "time": "3:30 PM \u2013 6:30 PM",
+  "title": "Standup Showdown: A Judged Open Mic Competition Show",
+  "url": "https://phillygaycalendar.com/events/standup-showdown-a-judged-open-mic-competition-show/",
+  "venue": "254"
+ },
+ "48014-2026-12-24": {
+  "address": "102 S 13th St, Philadelphia, PA 19107, USA",
+  "all_day": false,
+  "cats": [
+   "Christmas",
+   "Seasonal / Holiday"
+  ],
+  "date": "2026-12-24",
+  "desc": "Pajamas and Prosecco at The Little Gay Pub. Come hang around the Christmas tree on Christmas Eve for a cozy Strapped night in your pajamas.",
+  "end": "2026-12-24T22:00:00",
+  "id": 48014,
+  "performers": "",
+  "start": "2026-12-24T19:00:00",
+  "ticket": "https://www.instagram.com/p/Dg_L4rHy-dL/",
+  "time": "2:00 PM \u2013 5:00 PM",
+  "title": "Strapped: Pajama Party",
+  "url": "https://phillygaycalendar.com/events/strapped-pajama-party/",
+  "venue": "Little Gay Pub"
+ },
+ "48018-2026-12-25": {
+  "address": "330 South 13th Street, Philadelphia, PA, USA",
+  "all_day": false,
+  "cats": [
+   "Community",
+   "Dinner",
+   "Seasonal / Holiday"
+  ],
+  "date": "2026-12-25",
+  "desc": "Pick up a delicious catered holiday meal from Paynter's Platters, completely free, as William Way shares a little holiday warmth with the community. Meals are available until gone.",
+  "end": "2026-12-25T13:30:00",
+  "id": 48018,
+  "performers": "",
+  "start": "2026-12-25T12:00:00",
+  "ticket": "https://www.instagram.com/p/DhGDx4cjgUN/",
+  "time": "7:00 AM \u2013 8:30 AM",
+  "title": "Annual Holiday Dinner To-Go",
+  "url": "https://phillygaycalendar.com/events/annual-holiday-dinner-to-go/",
+  "venue": "Church of St Luke and the Epiphany"
+ },
+ "48046-2026-12-24": {
+  "address": "243 S Camac St, Philadelphia, PA 19107, USA",
+  "all_day": false,
+  "cats": [
+   "Christmas",
+   "Dance Party"
+  ],
+  "date": "2026-12-24",
+  "desc": "Thirsty Thursdays Christmas Eve Edition in the Ascend Lounge, with music by Hopifer. The dance floor is open with $5 well drinks until midnight. No cover.",
+  "end": "2026-12-25T02:00:00",
+  "id": 48046,
+  "performers": "hopifer",
+  "start": "2026-12-24T21:00:00",
+  "ticket": "https://www.instagram.com/p/DhJZhYMoUwV/",
+  "time": "4:00 PM \u2013 9:00 PM",
+  "title": "Thirsty Thursdays: Christmas Eve Edition",
+  "url": "https://phillygaycalendar.com/events/thirsty-thursdays-christmas-eve-edition/",
+  "venue": "Tavern on Camac"
  }
 }
