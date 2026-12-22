@@ -899,12 +899,6 @@
   "time": "19:15",
   "url": "https://www.tixr.com/groups/ardmoremusichall/events/marcy-playground-wheatus-213244"
  },
- "517253": {
-  "checked": "2026-11-11",
-  "source": "jsonld",
-  "time": "23:00",
-  "url": "https://tickets.citywinery.com/event/musiq-soulchild-z8unt8?_gl=1*1ruot44*_gcl_au*NjkzMTYxMTQwLjE3OTAwNDAxODguLS4tLjE3OTAwNDAxODguMTUzNjY4MjEwOS4xNzk0NDE1NDUwLjE3OTQ0MTU0NDk.*_ga*MTExNTcwNDMwOS4xNzgxOTIyMTQ4*_ga_4QGPZ6P9NP*czE3OTQ0MTUzMzUkbzE0JGcxJHQxNzk0NDE1NDQ5JGo1OCRsMCRoNzY1OTk1Njcy"
- },
  "517255": {
   "checked": "2026-11-11",
   "source": "jsonld",
@@ -3035,12 +3029,6 @@
   "time": null,
   "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fthe-psychedelic-furs-with-special-guests-bethlehem-pennsylvania-04-24-2027%2Fevent%2F0200652B938C9946&amp;utm_medium=affiliate&amp;utm_source=jambase"
  },
- "518822": {
-  "checked": "2026-12-17",
-  "source": "http:403",
-  "time": null,
-  "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fjonas-brothers-the-burning-up-tour-newark-new-jersey-12-21-2026%2Fevent%2F0200650E113D2CB5%3Futm_content%3Dhotevent&amp;utm_medium=affiliate&amp;utm_source=jambase"
- },
  "518823": {
   "checked": "2026-12-17",
   "source": "http:403",
@@ -4608,7 +4596,7 @@
   "url": "https://pennlivearts.org/event/DanBlacksberg"
  },
  "521201": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-22",
   "source": "no-time-found",
   "time": null,
   "url": "https://events.leapevents.com/tickets/NYEonthePier"
@@ -5663,18 +5651,6 @@
   "time": null,
   "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fsad-and-boujee-hellogoodbye-nikki-lopez-philly-tickets%2F15099553&amp;utm_medium=affiliate&amp;utm_source=jambase"
  },
- "522368": {
-  "checked": "2026-12-16",
-  "source": "http:530",
-  "time": null,
-  "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fcombust-step-2-this-lose-nikki-lopez-philly-tickets%2F15059173&amp;utm_medium=affiliate&amp;utm_source=jambase"
- },
- "522369": {
-  "checked": "2026-12-16",
-  "source": "http:530",
-  "time": null,
-  "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fdanny-byrd-jonas-loeb-polar-nikki-lopez-philly-tickets%2F15089173&amp;utm_medium=affiliate&amp;utm_source=jambase"
- },
  "522370": {
   "checked": "2026-12-16",
   "source": "http:530",
@@ -6460,5 +6436,167 @@
   "source": "venue-site:milkboyphilly.com",
   "time": "19:30",
   "url": "https://www.tixr.com/groups/milkboy/events/the-speed-of-sound-219187"
+ },
+ "523088": {
+  "checked": "2026-12-22",
+  "source": "http:530",
+  "time": null,
+  "url": "https://www.ticketweb.com/event/the-wrong-band-cellulose-nikki-lopez-philly-tickets/15103923"
+ },
+ "523092": {
+  "checked": "2026-12-22",
+  "source": "http:530",
+  "time": null,
+  "url": "https://www.ticketweb.com/event/false-tracks-secret-address-recorder-nikki-lopez-philly-tickets/15093663"
+ },
+ "523094": {
+  "checked": "2026-12-22",
+  "source": "http:530",
+  "time": null,
+  "url": "https://www.ticketweb.com/event/bleek-hot-manana-molasses-corpse-nikki-lopez-philly-tickets/15087363"
+ },
+ "523097": {
+  "checked": "2026-12-22",
+  "source": "http:530",
+  "time": null,
+  "url": "https://www.ticketweb.com/event/goings-lofting-cheer-up-nikki-lopez-philly-tickets/15092923"
+ },
+ "523110": {
+  "checked": "2026-12-22",
+  "source": "http:530",
+  "time": null,
+  "url": "https://www.ticketweb.com/event/clover-lynn-and-the-wild-nikki-lopez-philly-tickets/15116953"
+ },
+ "523112": {
+  "checked": "2026-12-22",
+  "source": "http:530",
+  "time": null,
+  "url": "https://www.ticketweb.com/event/drook-call-off-your-nikki-lopez-philly-tickets/15123433"
+ },
+ "523117": {
+  "checked": "2026-12-22",
+  "source": "http:530",
+  "time": null,
+  "url": "https://www.ticketweb.com/event/the-back-alley-moravian-nikki-lopez-philly-tickets/14413574"
+ },
+ "523120": {
+  "checked": "2026-12-22",
+  "source": "http:530",
+  "time": null,
+  "url": "https://www.ticketweb.com/event/morrissey-blvd-nikki-lopez-philly-tickets/15084563"
+ },
+ "523124": {
+  "checked": "2026-12-22",
+  "source": "http:530",
+  "time": null,
+  "url": "https://www.ticketweb.com/event/quail-nikki-lopez-philly-tickets/15084583"
+ },
+ "523126": {
+  "checked": "2026-12-22",
+  "source": "http:530",
+  "time": null,
+  "url": "https://www.ticketweb.com/event/shheri-nikki-lopez-philly-tickets/15113383"
+ },
+ "523129": {
+  "checked": "2026-12-22",
+  "source": "jsonld",
+  "time": "20:30",
+  "url": "https://dice.fm/event/g75k32-the-cusp-sweetbriar-prussian-kings-28th-dec-ortliebs-philadelphia-tickets?lng=en-US"
+ },
+ "523131": {
+  "checked": "2026-12-22",
+  "source": "jsonld",
+  "time": "19:00",
+  "url": "https://dice.fm/event/qnxp3a-nah-29th-dec-ortliebs-philadelphia-tickets?lng=en-US"
+ },
+ "523133": {
+  "checked": "2026-12-22",
+  "source": "jsonld",
+  "time": "20:00",
+  "url": "https://dice.fm/event/w8w5mr-airball-deerking-cut-slack-30th-dec-ortliebs-philadelphia-tickets?lng=en-US"
+ },
+ "523135": {
+  "checked": "2026-12-22",
+  "source": "jsonld",
+  "time": "20:00",
+  "url": "https://dice.fm/event/ekow52-johan-tavarez-cattail-bloom-waiting-for-mail-2nd-jan-ortliebs-philadelphia-tickets?lng=en-US"
+ },
+ "523137": {
+  "checked": "2026-12-22",
+  "source": "jsonld",
+  "time": "19:00",
+  "url": "https://dice.fm/event/lq8ekr-dirthog-newton-ornamental-jackson-pines-more-14th-jan-ortliebs-philadelphia-tickets?lng=en-US"
+ },
+ "523141": {
+  "checked": "2026-12-22",
+  "source": "jsonld",
+  "time": "19:00",
+  "url": "https://dice.fm/event/w8wlav-bunny-tonight-wonderful-life-datacats-more-15th-jan-ortliebs-philadelphia-tickets?lng=en-US"
+ },
+ "523143": {
+  "checked": "2026-12-22",
+  "source": "jsonld",
+  "time": "19:00",
+  "url": "https://dice.fm/event/dlkw3g-short-porch-civil-rats-classic-traffic-more-17th-jan-ortliebs-philadelphia-tickets?lng=en-US"
+ },
+ "523145": {
+  "checked": "2026-12-22",
+  "source": "jsonld",
+  "time": "19:00",
+  "url": "https://dice.fm/event/992ed9-dosser-doused-velvet-graves-and-justus-proffit-22nd-jan-ortliebs-philadelphia-tickets?lng=en-US"
+ },
+ "523150": {
+  "checked": "2026-12-22",
+  "source": "jsonld",
+  "time": "20:00",
+  "url": "https://dice.fm/event/x9e7o3-tiedyeky-full-band-w-guests-kyle-sparkman-band-28th-jan-ortliebs-philadelphia-tickets?lng=en-US"
+ },
+ "523152": {
+  "checked": "2026-12-22",
+  "source": "jsonld",
+  "time": "19:00",
+  "url": "https://dice.fm/event/eko3kd-femmeromancy-6th-feb-ortliebs-philadelphia-tickets?lng=en-US"
+ },
+ "523154": {
+  "checked": "2026-12-22",
+  "source": "jsonld",
+  "time": "20:00",
+  "url": "https://dice.fm/event/aavyr2-dan-white-16th-feb-ortliebs-philadelphia-tickets?lng=en-US"
+ },
+ "523158": {
+  "checked": "2026-12-22",
+  "source": "venue-site:Parx Casino",
+  "time": "17:00",
+  "url": "https://www.parxcasino.com/bensalem/calendar"
+ },
+ "523160": {
+  "checked": "2026-12-22",
+  "source": "venue-site:Parx Casino",
+  "time": "17:00",
+  "url": "https://www.parxcasino.com/bensalem/calendar"
+ },
+ "523162": {
+  "checked": "2026-12-22",
+  "source": "venue-site:Parx Casino",
+  "time": "17:00",
+  "url": "https://www.parxcasino.com/bensalem/calendar"
+ },
+ "523164": {
+  "checked": "2026-12-22",
+  "source": "venue-site:Parx Casino",
+  "time": "17:00",
+  "url": "https://www.parxcasino.com/bensalem/calendar"
+ },
+ "523166": {
+  "checked": "2026-12-22",
+  "source": "venue-site:Parx Casino",
+  "time": "17:00",
+  "url": "https://www.parxcasino.com/bensalem/calendar"
+ },
+ "523168": {
+  "checked": "2026-12-22",
+  "source": "venue-site:Parx Casino",
+  "time": "17:00",
+  "url": "https://www.parxcasino.com/bensalem/calendar"
  }
 }
