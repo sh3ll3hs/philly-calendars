@@ -6598,5 +6598,143 @@
   "source": "venue-site:Parx Casino",
   "time": "17:00",
   "url": "https://www.parxcasino.com/bensalem/calendar"
+ },
+ "523191": {
+  "checked": "2026-12-22",
+  "source": "blocked-site",
+  "time": null,
+  "url": "https://www.ticketmaster.com/event/0200658EAAAD61AC"
+ },
+ "523193": {
+  "checked": "2026-12-22",
+  "source": "blocked-site",
+  "time": null,
+  "url": "https://www.tixr.com/groups/thegrape/events/moustapha-noumbissi-with-keenan-o-meara-christina-ward-the-grape-218850"
+ },
+ "523195": {
+  "checked": "2026-12-22",
+  "source": "venue-site:milkboyphilly.com",
+  "time": "20:00",
+  "url": "https://www.tixr.com/groups/milkboy/events/carla-gamble-live-album-recording-218610"
+ },
+ "523197": {
+  "checked": "2026-12-22",
+  "source": "venue-site:118northwayne.com",
+  "time": "15:00",
+  "url": "https://www.tixr.com/groups/118north/events/tommy-conwell-the-house-rockers-matinee--219323?_gl=1*1d1bzw*_gcl_au*MTY2NTM4NjM0OS4xNzk3OTQ2Mjc0*_ga*MTY1MDAzNjU2LjE3OTc5NDYyNzQ.*_ga_7JEQKZV79D*czE3OTc5NDYyNzMkbzEkZzEkdDE3OTc5NDYyNzgkajU1JGwwJGgw"
+ },
+ "523205": {
+  "checked": "2026-12-22",
+  "source": "jsonld",
+  "time": "20:00",
+  "url": "https://www.ticketsmarter.com/e/john-pizzarelli-tickets-morristown-5-8-2027-mayo-performing-arts-center/3590358?utm_source=dmo&amp;utm_medium=wxpn&amp;utm_campaign=johnpizzarelli-3590358"
+ },
+ "523208": {
+  "checked": "2026-12-22",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://www.ticketsmarter.com/e/american-patchwork-quartet-tickets-south-orange-3-6-2027-south-orange-performing-arts-center/3559319?utm_source=dmo&amp;utm_medium=wxpn&amp;utm_campaign=americanpatchworkquartet-3559319"
+ },
+ "523214": {
+  "checked": "2026-12-22",
+  "source": "jsonld",
+  "time": "20:00",
+  "url": "https://www.ticketsmarter.com/e/judy-collins-tickets-wilmington-3-12-2027-grand-opera-house-wilmington/3486053?utm_source=dmo&amp;utm_medium=wxpn&amp;utm_campaign=judycollins-3486053"
+ },
+ "523216": {
+  "checked": "2026-12-22",
+  "source": "jsonld",
+  "time": "20:00",
+  "url": "https://www.ticketsmarter.com/e/bob-schneider-tickets-elkton-1-28-2027-elkton-music-hall/3529169?utm_source=dmo&amp;utm_medium=wxpn&amp;utm_campaign=bobschneider-3529169"
+ },
+ "523225": {
+  "checked": "2026-12-22",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://events.ticketleap.com/tickets/blacksquirrelclub/salter-street-superbonanza-the-spots-indestructible-water-bear?utm_source=artist&amp;utm_medium=referral&amp;utm_campaign=superbonanza_2027_01_23"
+ },
+ "523230": {
+  "checked": "2026-12-22",
+  "source": "show",
+  "time": "15:15",
+  "url": "https://wcmusicstore.com/pages/john-flynn-the-listeners-loft"
+ },
+ "523233": {
+  "checked": "2026-12-22",
+  "source": "blocked-site",
+  "time": null,
+  "url": "https://www.ticketmaster.com/event/00006583241EF03D?utm_source=ig&amp;utm_medium=social&amp;utm_content=link_in_bio&amp;fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAafeN87nrBCbTJDq6X4qA2YgvVm9expqGu_X5hSqcmInqH4WJMw0Mrf4QMPeMw_aem_8TMoUFhuCsMsWcM6VczUzw"
+ },
+ "523236": {
+  "checked": "2026-12-22",
+  "source": "blocked-site",
+  "time": null,
+  "url": "https://www.ticketmaster.com/what-a-wonderful-year-music-festival-asbury-park-new-jersey-12-26-2026/event/0000655EC303C6D1"
+ },
+ "523238": {
+  "checked": "2026-12-22",
+  "source": "blocked-site",
+  "time": null,
+  "url": "https://www.ticketmaster.com/what-a-wonderful-year-music-festival-asbury-park-new-jersey-12-27-2026/event/0000655EC56CCB7C"
+ },
+ "523240": {
+  "checked": "2026-12-22",
+  "source": "blocked-site",
+  "time": null,
+  "url": "https://www.tixr.com/groups/anchorrockclub/events/robyn-hitchcock-live-and-electric-full-band-214045"
+ },
+ "523242": {
+  "checked": "2026-12-22",
+  "source": "jsonld",
+  "time": "18:00",
+  "url": "https://www.midtownsocial.net/new-years-eve/"
+ },
+ "523245": {
+  "checked": "2026-12-22",
+  "source": "jsonld",
+  "time": "18:00",
+  "url": "https://www.eventbrite.com/e/new-years-eve-at-cellar-dog-tickets-2006081122640"
+ },
+ "523248": {
+  "checked": "2026-12-22",
+  "source": "jsonld",
+  "time": "20:00",
+  "url": "https://mauchchunkoperahouse.thundertix.com/events/274074"
+ },
+ "523250": {
+  "checked": "2026-12-22",
+  "source": "jsonld",
+  "time": "20:00",
+  "url": "https://mauchchunkoperahouse.thundertix.com/events/274070"
+ },
+ "523252": {
+  "checked": "2026-12-22",
+  "source": "jsonld",
+  "time": "20:00",
+  "url": "https://mauchchunkoperahouse.thundertix.com/events/272919"
+ },
+ "523254": {
+  "checked": "2026-12-22",
+  "source": "jsonld",
+  "time": "20:00",
+  "url": "https://mauchchunkoperahouse.thundertix.com/events/273438"
+ },
+ "523256": {
+  "checked": "2026-12-22",
+  "source": "jsonld",
+  "time": "20:00",
+  "url": "https://mauchchunkoperahouse.thundertix.com/events/271632"
+ },
+ "523258": {
+  "checked": "2026-12-22",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://mauchchunkoperahouse.thundertix.com/events/274069"
+ },
+ "523260": {
+  "checked": "2026-12-22",
+  "source": "jsonld",
+  "time": "20:00",
+  "url": "https://mauchchunkoperahouse.thundertix.com/events/270068"
  }
 }

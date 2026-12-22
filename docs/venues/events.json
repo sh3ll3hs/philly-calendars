@@ -1,33 +1,5 @@
 [
  {
-  "venue": "Dawson Street Pub",
-  "title": "Philly Blind Pig BBQ!",
-  "subtitle": null,
-  "date": "2026-12-20",
-  "show_time": null,
-  "doors_time": null,
-  "set_times": [],
-  "url": "http://beta.dawsonstreetpub.com/index.php",
-  "ticket_url": null,
-  "price": null,
-  "source": "html",
-  "needs_manual": true
- },
- {
-  "venue": "Dawson Street Pub",
-  "title": "Slowey & The Boats",
-  "subtitle": null,
-  "date": "2026-12-20",
-  "show_time": "17:00",
-  "doors_time": null,
-  "set_times": [],
-  "url": "http://beta.dawsonstreetpub.com/index.php",
-  "ticket_url": null,
-  "price": null,
-  "source": "html",
-  "needs_manual": false
- },
- {
   "venue": "Sellersville Theater",
   "title": "An Evening of Charlie Brown Jazz with the Eric Mintel Quartet",
   "subtitle": null,
@@ -4262,21 +4234,6 @@
   "room": "TD Pavilion"
  },
  {
-  "venue": "Parx Casino",
-  "title": "Randy Houser",
-  "subtitle": null,
-  "date": "2027-07-10",
-  "show_time": "20:00",
-  "doors_time": null,
-  "set_times": [],
-  "url": "https://www.parxcasino.com/bensalem/calendar",
-  "ticket_url": null,
-  "price": null,
-  "source": "json",
-  "needs_manual": false,
-  "room": "Xcite Center"
- },
- {
   "venue": "Highmark Mann",
   "title": "Matchbox Twenty",
   "subtitle": null,
@@ -4320,20 +4277,5 @@
   "source": "html",
   "needs_manual": false,
   "room": "TD Pavilion"
- },
- {
-  "venue": "Sellersville Theater",
-  "title": "Free Movie: It's A Wonderful Life",
-  "subtitle": null,
-  "date": "2027-12-21",
-  "show_time": "19:30",
-  "doors_time": "19:00",
-  "set_times": [],
-  "url": "https://www.st94.com/events/free-movie-its-a-wonderful-life-9/",
-  "ticket_url": null,
-  "price": null,
-  "source": "html",
-  "needs_manual": false,
-  "room": "Sellersville Theater 1894"
  }
 ]
