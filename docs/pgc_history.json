@@ -1995,26 +1995,6 @@
   "url": "https://phillygaycalendar.com/events/5-fridays-at-franky-bradleys/",
   "venue": "Franky Bradley's"
  },
- "44668-2026-12-25": {
-  "address": "1320 Chancellor St, Philadelphia, PA 19107, USA",
-  "all_day": false,
-  "cats": [
-   "Dance Party",
-   "Happy Hour",
-   "Performance"
-  ],
-  "date": "2026-12-25",
-  "desc": "The weekly $5 Friday night at Franky Bradley's.7 PM every Friday. Listed here through the end of December.",
-  "end": "2026-12-25T21:30:00",
-  "id": 44668,
-  "performers": "",
-  "start": "2026-12-25T19:00:00",
-  "ticket": "https://www.eventbrite.com/e/5-fridays-tickets-2004172880035?aff=erelpanelorg",
-  "time": "2:00 PM \u2013 4:30 PM",
-  "title": "$5 Fridays at Franky Bradley\u2019s",
-  "url": "https://phillygaycalendar.com/events/5-fridays-at-franky-bradleys/",
-  "venue": "Franky Bradley's"
- },
  "44669-2026-10-28": {
   "address": "254, South 12th Street, Philadelphia, PA",
   "all_day": false,
@@ -7169,6 +7149,27 @@
   "url": "https://phillygaycalendar.com/events/sapphic-hike/",
   "venue": "Sourland Mountain Preserve"
  },
+ "47582-2026-12-29": {
+  "address": "1235 Spring Garden St, Philadelphia, PA 19123",
+  "all_day": false,
+  "cats": [
+   "Christmas",
+   "Community",
+   "People of Color",
+   "Seasonal / Holiday"
+  ],
+  "date": "2026-12-29",
+  "desc": "Philly Black Pride invites you to a Holiday Kick Back celebrating community, connection and holiday joy. Whether you're coming with friends, chosen family, or looking to make new connections, there's a place for you. Free food and beverages. Close out\u2026",
+  "end": "2026-12-29T21:00:00",
+  "id": 47582,
+  "performers": "",
+  "start": "2026-12-29T18:00:00",
+  "ticket": "https://www.instagram.com/p/DgrLzp6N-vo/",
+  "time": "1:00 PM \u2013 4:00 PM",
+  "title": "Joy 2 da Culture: Holiday Kick Back",
+  "url": "https://phillygaycalendar.com/events/joy-2-da-culture-holiday-kick-back/",
+  "venue": "Bebashi - Transition to Hope"
+ },
  "47602-2026-12-10": {
   "address": "339 N 11th St, Philadelphia, PA 19107",
   "all_day": false,
@@ -7992,5 +7993,25 @@
   "title": "Thirsty Thursdays: Christmas Eve Edition",
   "url": "https://phillygaycalendar.com/events/thirsty-thursdays-christmas-eve-edition/",
   "venue": "Tavern on Camac"
+ },
+ "48092-2026-12-25": {
+  "address": "605 S 3rd St, Philadelphia, PA 19147",
+  "all_day": false,
+  "cats": [
+   "Christmas",
+   "Drag",
+   "Performance"
+  ],
+  "date": "2026-12-25",
+  "desc": "$5 Friday comes to Val's for Christmas night while Franky Bradley's is closed. One woman, one hole, 5 dollars, with Little Piece and DJ Eva Italia.$5 entry, $5 drinks and a free buffet. Doors at 7, show by 7:20. 21+\u2026",
+  "end": "2026-12-25T22:00:00",
+  "id": 48092,
+  "performers": "Eva Italia, Little Piece",
+  "start": "2026-12-25T19:00:00",
+  "ticket": "https://www.instagram.com/p/DhN2_Eext0Q/",
+  "time": "2:00 PM \u2013 5:00 PM",
+  "title": "A Very Special $5 Friday: Holey Night",
+  "url": "https://phillygaycalendar.com/events/a-very-special-5-friday-holey-night/",
+  "venue": "Val's Lesbian Bar"
  }
 }

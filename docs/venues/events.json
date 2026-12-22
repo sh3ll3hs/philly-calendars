@@ -3425,6 +3425,21 @@
  },
  {
   "venue": "Sellersville Theater",
+  "title": "Kelli Baker",
+  "subtitle": null,
+  "date": "2027-03-25",
+  "show_time": "20:00",
+  "doors_time": "19:30",
+  "set_times": [],
+  "url": "https://www.st94.com/events/kelli-baker/",
+  "ticket_url": "https://www.etix.com/ticket/p/84833434/kelli-baker-sellersville-sellersville-theater-1894",
+  "price": "$29.5 to $46.5",
+  "source": "html",
+  "needs_manual": false,
+  "room": "Sellersville Theater 1894"
+ },
+ {
+  "venue": "Sellersville Theater",
   "title": "The Land Of Ozz - The Ultimate Ozzy Osbourne Experience (6 PM)",
   "subtitle": null,
   "date": "2027-03-26",
@@ -3830,6 +3845,36 @@
  },
  {
   "venue": "Sellersville Theater",
+  "title": "Holly Near with Jan Martinelli, Tammy Hall, and Emmaâs Revolution",
+  "subtitle": null,
+  "date": "2027-04-13",
+  "show_time": "19:30",
+  "doors_time": "19:00",
+  "set_times": [],
+  "url": "https://www.st94.com/events/holly-near-with-jan-martinelli-tammy-hall-and-emmas-revolution/",
+  "ticket_url": "https://www.etix.com/ticket/p/64326209/holly-near-with-jan-martinellitammy-halland-emmas-revolution-sellersville-sellersville-theater-1894",
+  "price": "$29.5 to $56.5",
+  "source": "html",
+  "needs_manual": false,
+  "room": "Sellersville Theater 1894"
+ },
+ {
+  "venue": "Sellersville Theater",
+  "title": "LIVESTREAM: Holly Near with Jan Martinelli, Tammy Hall, and Emmaâs Revolution",
+  "subtitle": null,
+  "date": "2027-04-13",
+  "show_time": "19:35",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.st94.com/events/livestream-holly-near-with-jan-martinelli-tammy-hall-and-emmas-revolution/",
+  "ticket_url": "https://www.etix.com/ticket/p/89897989/livestreamholly-near-with-jan-martinellitammy-halland-emmas-revolution-sellersville-sellersville-theater-1894",
+  "price": "$15 to $18.5",
+  "source": "html",
+  "needs_manual": false,
+  "room": "Sellersville Theater 1894"
+ },
+ {
+  "venue": "Sellersville Theater",
   "title": "Live Dead & Brothers: An All-Star Celebration of Grateful Dead & Allman Brothers",
   "subtitle": null,
   "date": "2027-04-14",
@@ -3964,6 +4009,21 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "Sellersville Theater",
+  "title": "WXPN Welcomes Chris Kasper and Hezekiah Jones",
+  "subtitle": null,
+  "date": "2027-04-22",
+  "show_time": "19:30",
+  "doors_time": "19:00",
+  "set_times": [],
+  "url": "https://www.st94.com/events/wxpn-welcomes-chris-kasper-and-hezekiah-jones/",
+  "ticket_url": "https://www.etix.com/ticket/p/86413230/wxpn-welcomes-chris-kasper-and-hezekiah-jones-sellersville-sellersville-theater-1894",
+  "price": "$25 to $46.5",
+  "source": "html",
+  "needs_manual": false,
+  "room": "Sellersville Theater 1894"
+ },
+ {
   "venue": "Parx Casino",
   "title": "December '63",
   "subtitle": null,
@@ -3977,6 +4037,21 @@
   "source": "json",
   "needs_manual": false,
   "room": "Xcite Center"
+ },
+ {
+  "venue": "Sellersville Theater",
+  "title": "Sons of Cream featuring Kofi Baker & Malcolm Bruce",
+  "subtitle": null,
+  "date": "2027-04-23",
+  "show_time": "20:00",
+  "doors_time": "19:30",
+  "set_times": [],
+  "url": "https://www.st94.com/events/sons-of-cream-featuring-kofi-baker-malcolm-bruce-3/",
+  "ticket_url": "https://www.etix.com/ticket/p/91898898/sons-of-cream-featuring-kofi-baker-malcolm-bruce-sellersville-sellersville-theater-1894",
+  "price": "$50 to $82",
+  "source": "html",
+  "needs_manual": false,
+  "room": "Sellersville Theater 1894"
  },
  {
   "venue": "Sellersville Theater",
@@ -4067,6 +4142,36 @@
   "source": "html",
   "needs_manual": false,
   "room": "The Main Hall"
+ },
+ {
+  "venue": "Sellersville Theater",
+  "title": "Real Diamond Tribute to Neil Diamond (3 PM)",
+  "subtitle": null,
+  "date": "2027-05-09",
+  "show_time": "15:00",
+  "doors_time": "14:30",
+  "set_times": [],
+  "url": "https://www.st94.com/events/real-diamond-tribute-to-neil-diamond-3-pm/",
+  "ticket_url": "https://www.etix.com/ticket/p/52210975/real-diamond-tribute-to-neil-diamond-3-pm-sellersville-sellersville-theater-1894",
+  "price": "$39.5 to $62",
+  "source": "html",
+  "needs_manual": false,
+  "room": "Sellersville Theater 1894"
+ },
+ {
+  "venue": "Sellersville Theater",
+  "title": "Real Diamond Tribute to Neil Diamond (7:30 PM)",
+  "subtitle": null,
+  "date": "2027-05-09",
+  "show_time": "19:30",
+  "doors_time": "19:00",
+  "set_times": [],
+  "url": "https://www.st94.com/events/real-diamond-tribute-to-neil-diamond-730-pm/",
+  "ticket_url": "https://www.etix.com/ticket/p/64447074/real-diamond-tribute-to-neil-diamond-730-pm-sellersville-sellersville-theater-1894",
+  "price": "$39.5 to $62",
+  "source": "html",
+  "needs_manual": false,
+  "room": "Sellersville Theater 1894"
  },
  {
   "venue": "Highmark Mann",
@@ -4174,6 +4279,21 @@
   "room": "Xcite Center"
  },
  {
+  "venue": "Sellersville Theater",
+  "title": "Mary Fahl (formerly of October Project) - From the Dark Side of the Moon",
+  "subtitle": null,
+  "date": "2027-06-12",
+  "show_time": "19:30",
+  "doors_time": "19:00",
+  "set_times": [],
+  "url": "https://www.st94.com/events/mary-fahl-formerly-of-october-project-from-the-dark-side-of-the-moon/",
+  "ticket_url": "https://www.etix.com/ticket/p/57555781/mary-fahl-formerly-of-october-projectfrom-the-dark-side-of-the-moon-sellersville-sellersville-theater-1894",
+  "price": "$35 to $72",
+  "source": "html",
+  "needs_manual": false,
+  "room": "Sellersville Theater 1894"
+ },
+ {
   "venue": "Parx Casino",
   "title": "Gary Owen",
   "subtitle": null,
@@ -4232,6 +4352,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "TD Pavilion"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Randy Houser",
+  "subtitle": null,
+  "date": "2027-07-10",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
  },
  {
   "venue": "Highmark Mann",
