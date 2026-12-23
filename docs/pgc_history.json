@@ -8033,5 +8033,221 @@
   "title": "A Very Special $5 Friday: Holey Night",
   "url": "https://phillygaycalendar.com/events/a-very-special-5-friday-holey-night/",
   "venue": "Val's Lesbian Bar"
+ },
+ "48116-2026-12-28": {
+  "address": "1123 S Broad St, Philadelphia, PA 19147, USA",
+  "all_day": false,
+  "cats": [
+   "Comedy",
+   "Lesbian"
+  ],
+  "date": "2026-12-28",
+  "desc": "Girl Mic is a Philly open mic and showcase series centering women and queer comics. The Girl Mic girls Cassandra, Sam, and Lindsay are taking their act on the road \u2013 and by that we mean down Broad Street to\u2026",
+  "end": "2026-12-28T22:00:00",
+  "id": 48116,
+  "performers": "Cassandra Kyriazis, Lindsay Berrigan, Samantha Stoakes",
+  "start": "2026-12-28T19:30:00",
+  "ticket": "https://tickets.claudescomedy.com/e/girl-mic-showcase-2026-12-28-claude-s-comedy-club-bar-philadelphia-c045b1",
+  "time": "2:30 PM \u2013 5:00 PM",
+  "title": "Girl Mic Showcase at Claude\u2019s Comedy Club",
+  "url": "https://phillygaycalendar.com/events/girl-mic-showcase-at-claudes-comedy-club-2/",
+  "venue": "Claude's Comedy Club"
+ },
+ "48119-2026-12-23": {
+  "address": "254, South 12th Street, Philadelphia, PA",
+  "all_day": false,
+  "cats": [
+   "Christmas",
+   "Drag",
+   "Performance",
+   "Seasonal / Holiday"
+  ],
+  "date": "2026-12-23",
+  "desc": "A holiday variety show featuring Dalyla Mizani, Roberto Mejia, Lulu Blue and HoneyTree EvilEye. No cover.",
+  "end": "2026-12-24T02:00:00",
+  "id": 48119,
+  "performers": "Dalyla Mizani, Lulu Blue, Roberto Mejia",
+  "start": "2026-12-23T21:00:00",
+  "ticket": "https://www.instagram.com/p/DhR295QA23I/",
+  "time": "4:00 PM \u2013 9:00 PM",
+  "title": "Holiday XXXtravaganza",
+  "url": "https://phillygaycalendar.com/events/holiday-xxxtravaganza/",
+  "venue": "254"
+ },
+ "48121-2026-12-23": {
+  "address": "243 S Camac St, Philadelphia, PA 19107, USA",
+  "all_day": false,
+  "cats": [
+   "Christmas",
+   "Dance Party"
+  ],
+  "date": "2026-12-23",
+  "desc": "Christmas Eve Eve in Ascend Lounge with Uncle Sloppy DJing all night long. Get one last dance in before the holidays.",
+  "end": "2026-12-24T02:00:00",
+  "id": 48121,
+  "performers": "Uncle Sloppy",
+  "start": "2026-12-23T21:00:00",
+  "ticket": "https://www.instagram.com/p/DhRK2sLxOUR/",
+  "time": "4:00 PM \u2013 9:00 PM",
+  "title": "Uncle Sloppy: Xmas Eve Eve",
+  "url": "https://phillygaycalendar.com/events/uncle-sloppy-xmas-eve-eve/",
+  "venue": "Tavern on Camac"
+ },
+ "48123-2026-12-23": {
+  "address": "118 Fontain St, Philadelphia, PA 19122",
+  "all_day": false,
+  "cats": [
+   "Community",
+   "Health & Wellness"
+  ],
+  "date": "2026-12-23",
+  "desc": "Galaei's Community Food Pantry is open and stocked with apples, green peppers, spring mix lettuce, mini cucumbers, Brussels sprouts and more. Holiday modified hours. Please bring your own bags.",
+  "end": "2026-12-23T15:00:00",
+  "id": 48123,
+  "performers": "",
+  "start": "2026-12-23T10:30:00",
+  "ticket": "https://www.instagram.com/p/DhOatyJGHlO/",
+  "time": "5:30 AM \u2013 10:00 AM",
+  "title": "Community Food Pantry",
+  "url": "https://phillygaycalendar.com/events/community-food-pantry/",
+  "venue": "Galaei"
+ },
+ "48125-2026-12-24": {
+  "address": "",
+  "all_day": false,
+  "cats": [
+   "Community",
+   "Trans"
+  ],
+  "date": "2026-12-24",
+  "desc": "Acrasid is a trans community group meeting at YWCA Lancaster, hosted by the Eastern PA Trans Equity Project.",
+  "end": "2026-12-24T21:00:00",
+  "id": 48125,
+  "performers": "",
+  "start": "2026-12-24T18:00:00",
+  "ticket": "https://www.instagram.com/p/DhL1wczEkKv/",
+  "time": "1:00 PM \u2013 4:00 PM",
+  "title": "Acrasid Trans Community Group",
+  "url": "https://phillygaycalendar.com/events/acrasid-trans-community-group/",
+  "venue": "YWCA Lancaster"
+ },
+ "48131-2026-12-24": {
+  "address": "243 S Camac St, Philadelphia, PA 19107, USA",
+  "all_day": false,
+  "cats": [
+   "Christmas",
+   "Karaoke"
+  ],
+  "date": "2026-12-24",
+  "desc": "Get all gussied up and sing through the holidays with piano karaoke on Christmas Eve.",
+  "end": "2026-12-24T21:30:00",
+  "id": 48131,
+  "performers": "",
+  "start": "2026-12-24T17:00:00",
+  "ticket": "https://www.instagram.com/p/DhQPitBxRBj/",
+  "time": "12:00 PM \u2013 4:30 PM",
+  "title": "Xmas Eve Piano Karaoke at Tavern on Camac",
+  "url": "https://phillygaycalendar.com/events/xmas-eve-piano-karaoke-at-tavern-on-camac/",
+  "venue": "Tavern on Camac"
+ },
+ "48133-2026-12-25": {
+  "address": "102 S 13th St, Philadelphia, PA 19107, USA",
+  "all_day": false,
+  "cats": [
+   "Christmas",
+   "Dance Party",
+   "Seasonal / Holiday"
+  ],
+  "date": "2026-12-25",
+  "desc": "Once you've unwrapped your presents and survived the family festivities, come get merry with your chosen family. Break out your ugliest, tackiest, most outrageously festive sweater and join us for a fabulously gay Christmas night.",
+  "end": "2026-12-25T22:00:00",
+  "id": 48133,
+  "performers": "",
+  "start": "2026-12-25T19:00:00",
+  "ticket": "https://www.instagram.com/p/DhQmrWsRoLN/",
+  "time": "2:00 PM \u2013 5:00 PM",
+  "title": "Ugly Sweater Party",
+  "url": "https://phillygaycalendar.com/events/ugly-sweater-party/",
+  "venue": "Little Gay Pub"
+ },
+ "48135-2026-12-26": {
+  "address": "",
+  "all_day": false,
+  "cats": [
+   "Brunch",
+   "Christmas",
+   "Drag",
+   "Seasonal / Holiday"
+  ],
+  "date": "2026-12-26",
+  "desc": "Christmas may be over, but the queens are not done sleighing. Give 2026 a fabulous farewell at this Holiday Send-Off Drag Brunch hosted by Natalie Carrera, Georgina Di Vaio Medina and Leela Carrera. Enjoy $3 mimosas, fierce performances, festive looks\u2026",
+  "end": "2026-12-26T17:30:00",
+  "id": 48135,
+  "performers": "Georgina Di Vaio Medina, Leela Carrera, Natalie Carrera",
+  "start": "2026-12-26T14:30:00",
+  "ticket": "https://www.instagram.com/p/DhRmicbxdvk/",
+  "time": "9:30 AM \u2013 12:30 PM",
+  "title": "Feliz Navidad, Adi\u00f3s 2026: Holiday Send-Off Drag Brunch",
+  "url": "https://phillygaycalendar.com/events/feliz-navidad-adios-2026-holiday-send-off-drag-brunch/",
+  "venue": "Six26"
+ },
+ "48145-2026-12-27": {
+  "address": "605 S 3rd St, Philadelphia, PA 19147",
+  "all_day": false,
+  "cats": [
+   "Film",
+   "Lesbian",
+   "Trans"
+  ],
+  "date": "2026-12-27",
+  "desc": "The premiere of Queer Documentary Club, a refinement of the previous series Gay Niche Historical Movie Night. This month is a Sex Work Double Feature. Hookers on Davie (1984, Janice Cole and Holly Dale) is about Davie Street, the \"Prostitution\u2026",
+  "end": "2026-12-27T21:30:00",
+  "id": 48145,
+  "performers": "",
+  "start": "2026-12-27T18:00:00",
+  "ticket": "https://www.instagram.com/p/DhOOhvPBm_2/",
+  "time": "1:00 PM \u2013 4:30 PM",
+  "title": "Queer Documentary Club: Sex Work Double Feature",
+  "url": "https://phillygaycalendar.com/events/queer-documentary-club-sex-work-double-feature/",
+  "venue": "Val's Lesbian Bar"
+ },
+ "48149-2026-12-27": {
+  "address": "243 S Camac St, Philadelphia, PA 19107, USA",
+  "all_day": false,
+  "cats": [
+   "Karaoke",
+   "Seasonal / Holiday"
+  ],
+  "date": "2026-12-27",
+  "desc": "Get all gussied up and sing through the holidays with piano karaoke.",
+  "end": "2026-12-27T21:00:00",
+  "id": 48149,
+  "performers": "",
+  "start": "2026-12-27T17:00:00",
+  "ticket": "https://www.instagram.com/p/DhQPitBxRBj/",
+  "time": "12:00 PM \u2013 4:00 PM",
+  "title": "Piano Karaoke at Tavern on Camac",
+  "url": "https://phillygaycalendar.com/events/piano-karaoke-at-tavern-on-camac/",
+  "venue": "Tavern on Camac"
+ },
+ "48157-2026-12-30": {
+  "address": "254, South 12th Street, Philadelphia, PA",
+  "all_day": false,
+  "cats": [
+   "Drag",
+   "Film",
+   "Performance"
+  ],
+  "date": "2026-12-30",
+  "desc": "A movie screening followed by a live show on the 2nd floor, featuring Turnpyke, Victoria Reno, Honeytree Evileye and Nomi Foxxx. No cover. https://www.youtube.com/watch?v=9-BCh4eR0Yw&pp=ygUVdHJhaWxvciBiYXNpYyBpbnN0aW5x",
+  "end": "2026-12-30T22:30:00",
+  "id": 48157,
+  "performers": "Nomi Foxxx, Turnpyke, Victoria Reno",
+  "start": "2026-12-30T19:30:00",
+  "ticket": "https://www.instagram.com/p/DhR3XEkOuvw/",
+  "time": "2:30 PM \u2013 5:30 PM",
+  "title": "Sleepover: Basic Instinct",
+  "url": "https://phillygaycalendar.com/events/sleepover-basic-instinct/",
+  "venue": "254"
  }
 }
