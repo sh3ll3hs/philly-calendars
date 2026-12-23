@@ -2615,21 +2615,6 @@
  },
  {
   "venue": "Sellersville Theater",
-  "title": "The Philly Funksion ft. Tim Hutson & Carl Cox",
-  "subtitle": null,
-  "date": "2027-02-28",
-  "show_time": "20:00",
-  "doors_time": "19:30",
-  "set_times": [],
-  "url": "https://www.st94.com/events/the-philly-funksion-ft-tim-hutson-carl-cox/",
-  "ticket_url": "https://www.etix.com/ticket/p/41768801/the-philly-funksion-fttim-hutson-carl-cox-sellersville-sellersville-theater-1894",
-  "price": "$25 to $52",
-  "source": "html",
-  "needs_manual": false,
-  "room": "Sellersville Theater 1894"
- },
- {
-  "venue": "Sellersville Theater",
   "title": "Sons Of Town Hall",
   "subtitle": null,
   "date": "2027-03-02",
@@ -3830,7 +3815,7 @@
  },
  {
   "venue": "Sellersville Theater",
-  "title": "Holly Near with Jan Martinelli, Tammy Hall, and Emma’s Revolution",
+  "title": "Holly Near with Jan Martinelli, Tammy Hall, and Emmaâs Revolution",
   "subtitle": null,
   "date": "2027-04-13",
   "show_time": "19:30",
@@ -3845,7 +3830,7 @@
  },
  {
   "venue": "Sellersville Theater",
-  "title": "LIVESTREAM: Holly Near with Jan Martinelli, Tammy Hall, and Emma’s Revolution",
+  "title": "LIVESTREAM: Holly Near with Jan Martinelli, Tammy Hall, and Emmaâs Revolution",
   "subtitle": null,
   "date": "2027-04-13",
   "show_time": "19:35",
