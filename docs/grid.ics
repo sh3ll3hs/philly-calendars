@@ -25,175 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:459f5dbbc69e3bf6d42e4d671b10baec88432a60@gridphilly.com
-DTSTAMP:20261222T232038Z
-DTSTART;TZID=America/New_York:20261208T083000
-DTEND;TZID=America/New_York:20261208T170000
-SUMMARY:9th Annual Ideas We Should Steal Festival Presented by Comcast
-LOCATION:Comcast Technology Center\, 1800 Arch Street\, Philadelphia\, PA 1
- 9103
-DESCRIPTION:A full day of bold ideas and practical solutions from urban inn
- ovators and changemakers shaping the future of our cities.\n\nThe Philadel
- phia Citizen’s Ideas We Should Steal Festival® presented by Comcast ret
- urns for its ninth year on December 8. As always\, we’ve scoured the cou
- ntry for the changemakers and innovators whose transformative ideas could 
- fuel much-needed progress in our city.\n\nThe mission: to share powerful w
- ays we can work together to create a city that meets today’s particular
- …\n\nEvent website: https://www.eventbrite.com/e/9th-annual-ideas-we-sho
- uld-steal-festival-presented-by-comcast-tickets-1999535768309\n\nListing: 
- https://gridphilly.com/event/9th-annual-ideas-we-should-steal-festival-pre
- sented-by-comcast/
-URL:https://www.eventbrite.com/e/9th-annual-ideas-we-should-steal-festival-
- presented-by-comcast-tickets-1999535768309
-END:VEVENT
-BEGIN:VEVENT
-UID:45c3c1a5b4c1e9dc6158534f36681ab76cad2e79@gridphilly.com
-DTSTAMP:20261222T232038Z
-DTSTART;TZID=America/New_York:20261208T093000
-DTEND;TZID=America/New_York:20261208T110000
-SUMMARY:Sprouts (daily through Feb 25)
-LOCATION:The Schuylkill Center for Environmental Education\, 8480 Hagy’s 
- Mill Road\, Philadelphia\, PA\, 19128\, United States
-DESCRIPTION:Together with a favorite grown-up\, Sprouts discover and explor
- e the wonders of nature through sensory focused classes. This program for 
- little ones 18 months to 3 years and features walks\, art\, music and stor
- ies as part of the hands-on\, emergent learning approach beloved in our Na
- ture Preschool. It is a great way for your child to grow their roots in na
- ture-based learning.\n\nDue to limited space\, pre-registration is require
- d.\n\nRegister Now\n\n$20 for Schuylkill Center Members\n\n$25  for…\n\
- nEvent website: https://schuylkillcenter.org/event/sprouts-174/\n\nListing
- : https://gridphilly.com/event/sprouts-159/
-URL:https://schuylkillcenter.org/event/sprouts-174/
-CATEGORIES:Children,Family-friendly
-END:VEVENT
-BEGIN:VEVENT
-UID:9489e4a5193a922dbb05c94fe4c89a2740427cd6@gridphilly.com
-DTSTAMP:20261222T232038Z
-DTSTART;TZID=America/New_York:20261208T100000
-DTEND;TZID=America/New_York:20261208T120000
-SUMMARY:Pop Learning Orchard Workday at The Woodlands
-LOCATION:POP Learning Orchard at The Woodlands 4000 Woodland Ave Philadelph
- ia\, PA 19104 United States
-DESCRIPTION:Help out in maintaining the POP Learning Orchard and POP’s ed
- ible plant nursery at The Woodlands!  \n\nDirections\, Map\, and Accessi
- bility Information for Visitors\n\nDIRECTIONS\n\n— Turn right after ente
- ring The Woodlands cemetery gates at 4000 Woodland Ave (orange star on map
-  below).  You’ll find the orchard entrance (purple star) at the first i
- ntersection. Avoid parking in the turn by the orchard entrance. There need
- s to be room for a fire truck to make that turn in case of emergencies.\n\
- n— Park…\n\nEvent website: https://www.phillyorchards.org/events-new/p
- op-learning-orchard-work-day-2026-407-214-668-609-292-282-637-159/\n\nList
- ing: https://gridphilly.com/event/pop-learning-orchard-workday-at-the-wood
- lands/
-URL:https://www.phillyorchards.org/events-new/pop-learning-orchard-work-day
- -2026-407-214-668-609-292-282-637-159/
-END:VEVENT
-BEGIN:VEVENT
-UID:eddc21618ee93c22b306acc3dc65c46a9638c751@gridphilly.com
-DTSTAMP:20261222T232038Z
-DTSTART;TZID=America/New_York:20261208T100000
-DTEND;TZID=America/New_York:20261208T110000
-SUMMARY:Celebrate the Season (12/8)
-LOCATION:Jenkins Arboretum & Gardens\, 631 Berwyn Baptist Road\, Devon\, PA
-  19333
-DESCRIPTION:Get cozy as we get ready to welcome winter and explore evergree
- ns.\n\nExperience the magic of the changing seasons through stories\, natu
- re exploration\, and a fun craft to take home.\n\nAll ages welcome\; most 
- suitable for ages 2+. Children must be accompanied by an adult. Registrati
- on required for children only. Classes will start and end indoors with a s
- hort time outdoors\, weather dependent.\n\nLed by Amy Mawby\, Education Ma
- nager\, Jenkins Arboretum & Gardens\n\nMembers: $10/class | Non-Members:
- …\n\nEvent website: https://www.eventbrite.com/e/celebrate-the-season-12
- 8-tickets-1990807372442\n\nListing: https://gridphilly.com/event/celebrate
- -the-season-12-8/
-URL:https://www.eventbrite.com/e/celebrate-the-season-128-tickets-199080737
- 2442
-END:VEVENT
-BEGIN:VEVENT
-UID:4714448f849030cd083a6ee13e1b50c8e0e85c5e@gridphilly.com
-DTSTAMP:20261222T232038Z
-DTSTART;TZID=America/New_York:20261208T100000
-DTEND;TZID=America/New_York:20261208T110000
-SUMMARY:Kensington Business Coalition Meeting
-LOCATION:Kensington Engagement Center\, 3000 Kensington Avenue\, Philadelph
- ia\, PA\, 19134\, United States
-DESCRIPTION:The Kensington Business Coalition is a group of local business 
- owners who are committed to the growth and safety of Kensington. Monthly m
- eetings bring together business owners\, city officials\, police\, busines
- s service providers\, and community partners. Meetings include discussion 
- on issues facing local business\, information on assistance programs for b
- usiness owners\, and opportunities to interact with police. \n\nInterpret
- ation is available as needed. Any business owner is welcome to attend!\n\n
- Event website: https://nkcdc.org/event/kensington-business-coalition-meeti
- ng/2026-12-08/\n\nListing: https://gridphilly.com/event/kensington-busines
- s-coalition-meeting-2/
-URL:https://nkcdc.org/event/kensington-business-coalition-meeting/2026-12-0
- 8/
-CATEGORIES:Kensington Engagement Center
-END:VEVENT
-BEGIN:VEVENT
-UID:ecb0d284331b10ed5f084980ddbcab8399090b3c@gridphilly.com
-DTSTAMP:20261222T232038Z
-DTSTART;TZID=America/New_York:20261208T103000
-DTEND;TZID=America/New_York:20261208T120000
-SUMMARY:From Nature to Nylons: A Touch-Based History of Textiles
-LOCATION:Science History Institute\, 315 Chestnut Street\, Philadelphia\, P
- A 19106
-DESCRIPTION:A private learning experience that combines a personally guided
-  exploration of select gallery exhibits and a hands-on study of objects\n\
- nTouch Tours is a recurring program taking place on the second Tuesday of 
- every month. This touch-based tour offers guests a private learning experi
- ence that combines a personally guided exploration of select gallery exhib
- its and a hands-on study of objects from our collection.\n\nFrom Nature to
-  Nylons begins with an introduction to natural fibers\, such as wool…\n\
- nEvent website: https://www.eventbrite.com/e/from-nature-to-nylons-a-touch
- -based-history-of-textiles-registration-1996169534814\n\nListing: https://
- gridphilly.com/event/from-nature-to-nylons-a-touch-based-history-of-textil
- es-7/
-URL:https://www.eventbrite.com/e/from-nature-to-nylons-a-touch-based-histor
- y-of-textiles-registration-1996169534814
-END:VEVENT
-BEGIN:VEVENT
-UID:4f61bb87b6339bfd7b3c76ce1b38e115b765e68f@gridphilly.com
-DTSTAMP:20261222T232038Z
-DTSTART;TZID=America/New_York:20261208T160000
-DTEND;TZID=America/New_York:20261208T200000
-SUMMARY:First-Time Homebuyer Workshops (Virtual)
-DESCRIPTION:NKCDC Housing Counselors hold both virtual and in-person homebu
- yer workshops for first-time home buyers in Philadelphia.\n\nWhether you
- ’re thinking about buying your first home or trying to remember all the 
- steps from the last time\, this is the class for you! The first-time homeb
- uyer class is also approved to qualify you for most down payment assistanc
- e programs.\n\nSign up for one of our Workshops here.\n\nEvent website: ht
- tps://nkcdc.org/event/first-time-homebuyer-workshops-remote/2026-12-08/\n\
- nListing: https://gridphilly.com/event/first-time-homebuyer-workshops-virt
- ual-2/
-URL:https://nkcdc.org/event/first-time-homebuyer-workshops-remote/2026-12-0
- 8/
-CATEGORIES:Homebuyer Workshops
-END:VEVENT
-BEGIN:VEVENT
-UID:10effb91eb1c14aabe725198ce3f8fd944587deb@gridphilly.com
-DTSTAMP:20261222T232038Z
-DTSTART;TZID=America/New_York:20261208T173000
-DTEND;TZID=America/New_York:20261208T190000
-SUMMARY:Business Owner Workshop
-LOCATION:Tacony Library\, 6742 Torresdale Avenue\, Philadelphia\, PA 19135
-DESCRIPTION:Free Business Owner Workshop!\n\nCalling all current and future
-  business owners! Head over to the Tacony Branch – Free Library of Phila
- delphia on December 8th for our Corridor Manager’s free Business Owner W
- orkshop focused on grant and loan information. You’ll learn about acquir
- ing small business loans\, financial readiness\, and more. There’ll also
-  be networking and free food! Sign up here: https://docs.google.com/…/1F
- AIpQLSdB5jJEEb2BHB…/viewform\n\nEvent website: https://www.eventbrite.co
- m/e/business-owner-workshop-tickets-2005802966668\n\nListing: https://grid
- philly.com/event/business-owner-workshop/
-URL:https://www.eventbrite.com/e/business-owner-workshop-tickets-2005802966
- 668
-END:VEVENT
-BEGIN:VEVENT
 UID:44111ca9c82323b2a2811bd72336287d1ff98fdd@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261209T060000
 DTEND;TZID=America/New_York:20261209T080000
 SUMMARY:Move with Me
@@ -210,7 +43,7 @@ CATEGORIES:Running Group,Tacony Creek Park Events
 END:VEVENT
 BEGIN:VEVENT
 UID:ea0c3e96ddaa68e89891a9a59b132834b07bbc53@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261209T090000
 DTEND;TZID=America/New_York:20261209T120000
 SUMMARY:Wednesday Volunteer Service Day
@@ -230,7 +63,7 @@ URL:https://fow.org/event/wednesday-volunteer-service-day-12-09-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:e30187f242c7d8d681bba50d6b23f1aa15acbdad@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261209T100000
 DTEND;TZID=America/New_York:20261209T170000
 SUMMARY:Walking the Schuylkill – John Brady Photography (daily through Ja
@@ -251,7 +84,7 @@ CATEGORIES:---Fishing,---On the Trail,Art,Art Exhibitions,Public Events
 END:VEVENT
 BEGIN:VEVENT
 UID:077516a7b31b7bbb3c63f2cfef76dc95b8c0096f@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261209T100000
 DTEND;TZID=America/New_York:20261209T180000
 SUMMARY:Free art show- Big Talent\, Small Works 10th Annual Sales Exhibitio
@@ -273,7 +106,7 @@ CATEGORIES:Art,Art Exhibitions,Arts & Culture,Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:0cdd6cdb2e2a478f792a54af9b1246e44ea39a72@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261209T110000
 DTEND;TZID=America/New_York:20261209T170000
 SUMMARY:Eco Social Realism (daily through Nov 19)
@@ -294,7 +127,7 @@ CATEGORIES:Activism,Art Exhibitions,Climate Change,Environmental Art,Free,G
 END:VEVENT
 BEGIN:VEVENT
 UID:edd59ee2caa54bad1761fb052cbf03a4a1e67218@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261209T140000
 DTEND;TZID=America/New_York:20261209T153000
 SUMMARY:SOPO General Meeting
@@ -310,7 +143,7 @@ CATEGORIES:Civic Association Meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:358bea2a4f63a4d28945889f1e8262b69178c49d@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261209T170000
 DTEND;TZID=America/New_York:20261209T210000
 SUMMARY:LumiNature presented by PNC Bank (daily through Nov 30)
@@ -329,7 +162,7 @@ CATEGORIES:Arts & Culture,Children,Events
 END:VEVENT
 BEGIN:VEVENT
 UID:7beb1649517841d98aca1b4f83c3342ea5655598@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261209T180000
 DTEND;TZID=America/New_York:20261209T203000
 SUMMARY:SBN’s 25th Anniversary Holiday Party
@@ -350,7 +183,7 @@ URL:https://sbngreaterphilly.app.neoncrm.com/nx/portal/neonevents/events?pa
 END:VEVENT
 BEGIN:VEVENT
 UID:16756ab989389c2b050715fe6d0fa933bafdfd92@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261209T180000
 DTEND;TZID=America/New_York:20261209T200000
 SUMMARY:PVC Vinyl Bags and Pouches
@@ -370,7 +203,7 @@ URL:https://www.eventbrite.com/e/pvc-vinyl-bags-and-pouches-tickets-2002582
 END:VEVENT
 BEGIN:VEVENT
 UID:3039339ddc3a9bdb8fb32c9d250881834ffdfef5@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261209T180000
 DTEND;TZID=America/New_York:20261209T203000
 SUMMARY:Profs & Pints Philadelphia: What Awaits the Naughty
@@ -390,7 +223,7 @@ URL:https://events.ticketleap.com/tickets/profs-and-pints-black-squirrel/ph
 END:VEVENT
 BEGIN:VEVENT
 UID:51f7fac9f8264a1b1c4513c24f5551d398c77314@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261209T180000
 DTEND;TZID=America/New_York:20261209T200000
 SUMMARY:YPE Philly x Green Drinks Happy Hour | Holiday Edition!
@@ -412,7 +245,7 @@ URL:https://www.eventbrite.com/e/ype-philly-x-green-drinks-happy-hour-holid
 END:VEVENT
 BEGIN:VEVENT
 UID:8940f91e15c22e74dd1ab45f33003add739e84db@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261209T180000
 DTEND;TZID=America/New_York:20261209T200000
 SUMMARY:Sew a Mini Zipper Box Pouch with Maryann Evans
@@ -433,7 +266,7 @@ URL:https://www.eventbrite.com/e/sew-a-mini-zipper-box-pouch-with-maryann-e
 END:VEVENT
 BEGIN:VEVENT
 UID:d9cdbc38688ef76dd75e402e3ad659a9cb25400e@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261209T183000
 DTEND;TZID=America/New_York:20261209T193000
 SUMMARY:THRIFTING: HOW TO BUY TREASURES AT BARGAIN PRICES AT THRIFT SHOPS
@@ -455,7 +288,7 @@ URL:https://www.eventbrite.com/e/thrifting-how-to-buy-treasures-at-bargain-
 END:VEVENT
 BEGIN:VEVENT
 UID:8661f2e02547928c348e091e8d6e2f04349d123d@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261209T183000
 DTEND;TZID=America/New_York:20261209T203000
 SUMMARY:Hand-Sewn Holiday Hearth Workshop
@@ -476,7 +309,7 @@ CATEGORIES:Education,Textiles,Workshop
 END:VEVENT
 BEGIN:VEVENT
 UID:0b663bb30fba9a89cd48e1aaeff7fab2358bf833@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261209T190000
 DTEND;TZID=America/New_York:20261209T210000
 SUMMARY:This Is The Week That Is
@@ -494,7 +327,7 @@ CATEGORIES:Arts & Culture,Arts & Performance
 END:VEVENT
 BEGIN:VEVENT
 UID:58bc77b27aae7c74049c9c646ea4c595c2d50d28@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261209T190000
 DTEND;TZID=America/New_York:20261209T200000
 SUMMARY:Dark Sky Friendly Home Lighting Workshop
@@ -515,7 +348,7 @@ URL:https://www.eventbrite.com/e/dark-sky-friendly-home-lighting-workshop-t
 END:VEVENT
 BEGIN:VEVENT
 UID:0da21181ed72c00f833382df12025748516f58ce@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261209T190000
 DTEND;TZID=America/New_York:20261209T210000
 SUMMARY:independent study: iteration 01
@@ -535,7 +368,7 @@ URL:https://www.ceepenn.org/events/film-screening-independent-study-iterati
 END:VEVENT
 BEGIN:VEVENT
 UID:221a5cde70a50f216397104a8ec2aa1739f1a77a@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Made in Philadelphia Holiday Market
@@ -555,7 +388,7 @@ CATEGORIES:Event,Events,Family,Family Activities,family and kid friendly,Fa
 END:VEVENT
 BEGIN:VEVENT
 UID:aac952a489629d9385ccd2618c252086cceb58a1@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261210T080000
 DTEND;TZID=America/New_York:20261210T093500
 SUMMARY:State and Utility Incentives for Energy Efficiency
@@ -577,7 +410,7 @@ URL:https://www.eventbrite.com/e/state-and-utility-incentives-for-energy-ef
 END:VEVENT
 BEGIN:VEVENT
 UID:2f3ae82ae5b53cca9e5d1d92053e25dd3b7eb46a@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261210T090000
 DTEND;TZID=America/New_York:20261210T120000
 SUMMARY:Thursday Volunteer Service Day
@@ -595,8 +428,28 @@ DESCRIPTION:Service Day Description:\n\nWould you like to be part of keepin
 URL:https://fow.org/event/thursday-volunteer-service-day-12-10-2026/
 END:VEVENT
 BEGIN:VEVENT
+UID:0a08c56b2e4e6b742ef3a107025d1763e444e661@gridphilly.com
+DTSTAMP:20261223T061532Z
+DTSTART;TZID=America/New_York:20261210T093000
+DTEND;TZID=America/New_York:20261210T110000
+SUMMARY:Sprouts
+LOCATION:The Schuylkill Center for Environmental Education\, 8480 Hagy’s 
+ Mill Road\, Philadelphia\, PA\, 19128\, United States
+DESCRIPTION:Together with a favorite grown-up\, Sprouts discover and explor
+ e the wonders of nature through sensory focused classes. This program for 
+ little ones 18 months to 3 years and features walks\, art\, music and stor
+ ies as part of the hands-on\, emergent learning approach beloved in our Na
+ ture Preschool. It is a great way for your child to grow their roots in na
+ ture-based learning.\n\nDue to limited space\, pre-registration is require
+ d.\n\nRegister Now\n\n$20 for Schuylkill Center Members\n\n$25  for…\n\
+ nEvent website: https://schuylkillcenter.org/event/sprouts-175/\n\nListing
+ : https://gridphilly.com/event/sprouts-160/
+URL:https://schuylkillcenter.org/event/sprouts-175/
+CATEGORIES:Children,Family-friendly
+END:VEVENT
+BEGIN:VEVENT
 UID:fa39bc6f8e464fd936fe9365e516c057757ddb5d@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261210T100000
 DTEND;TZID=America/New_York:20261210T160000
 SUMMARY:SNAP Benefit Application Support w/ PHAN
@@ -615,7 +468,7 @@ URL:https://nkcdc.org/event/snap-benefit-application-support-w-phan/2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:caa96d9ae9b9dc02a5fb7a081a6b3c9ef962dbac@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261210T120000
 DTEND;TZID=America/New_York:20261210T130000
 SUMMARY:Thursday Noon Bird Walks
@@ -631,7 +484,7 @@ URL:https://www.eventbrite.com/e/thursday-noon-bird-walks-tickets-199078883
 END:VEVENT
 BEGIN:VEVENT
 UID:0c83a8cad285765465a4569e63b842f7642ae476@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261210T130000
 DTEND;TZID=America/New_York:20261210T140000
 SUMMARY:Art of Alchemy Self-Guided Visit
@@ -647,7 +500,7 @@ URL:https://www.eventbrite.com/e/art-of-alchemy-self-guided-visit-registrat
 END:VEVENT
 BEGIN:VEVENT
 UID:ef59b525e00e06aaf34b0b96cc1a551dc5ddb63d@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261210T163000
 DTEND;TZID=America/New_York:20261210T180000
 SUMMARY:City Counsel Session: Circular Economy Edition
@@ -666,7 +519,7 @@ CATEGORIES:Education
 END:VEVENT
 BEGIN:VEVENT
 UID:d501c187220a69702dda96e3f63045147f02bf6c@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261210T170000
 DTEND;TZID=America/New_York:20261210T200000
 SUMMARY:2nd Thursday gallery night!
@@ -687,7 +540,7 @@ URL:https://www.eventbrite.com/e/2nd-thursday-gallery-night-tickets-2004820
 END:VEVENT
 BEGIN:VEVENT
 UID:58a6f527f8e6793edf0262877227269b75691937@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261210T180000
 DTEND;TZID=America/New_York:20261210T200000
 SUMMARY:December Open House
@@ -706,7 +559,7 @@ URL:https://nextfab.com/event/december-open-house-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:bbf0c7cfd474b2f00ad436aa7aa9fc4d6b66c63b@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261210T180000
 DTEND;TZID=America/New_York:20261210T200000
 SUMMARY:Celebrating 2026 at the Rail Park
@@ -727,7 +580,7 @@ URL:https://www.therailpark.org/event/10-12-celebrating-2026-at-the-rail-pa
 END:VEVENT
 BEGIN:VEVENT
 UID:d196cb4cb4161e06939007fd1750113213a25039@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261210T180000
 DTEND;TZID=America/New_York:20261210T200000
 SUMMARY:Finding a Way Home December Reception
@@ -748,7 +601,7 @@ CATEGORIES:Art,Art Exhibitions
 END:VEVENT
 BEGIN:VEVENT
 UID:3b6426aaf91b898864b9052ede39716b6e87e711@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261210T180000
 DTEND;TZID=America/New_York:20261210T193000
 SUMMARY:2nd Annual Holiday Cookie Exchange at Weavers Way Ambler!
@@ -768,7 +621,7 @@ URL:https://www.eventbrite.com/e/2nd-annual-holiday-cookie-exchange-at-weav
 END:VEVENT
 BEGIN:VEVENT
 UID:90ec7abecbdb5ea3dd9b2892e0aa61a4a0d3f3fb@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261210T183000
 DTEND;TZID=America/New_York:20261210T203000
 SUMMARY:Stitch and Bitch at Natural Creativity
@@ -788,7 +641,7 @@ URL:https://www.eventbrite.com/e/stitch-and-bitch-at-natural-creativity-tic
 END:VEVENT
 BEGIN:VEVENT
 UID:8f16dd97a6069cf596242b664693b345719b60f7@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261210T190000
 DTEND;TZID=America/New_York:20261210T213000
 SUMMARY:Holiday Party at The Grange Estate
@@ -810,7 +663,7 @@ CATEGORIES:Adults,Community Meetup,Events,Food & Drink,Seasonal
 END:VEVENT
 BEGIN:VEVENT
 UID:c0e75b3d7fcd0037c70420544587501d4d95b004@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261211T090000
 DTEND;TZID=America/New_York:20261211T120000
 SUMMARY:Senator Saval Satellite Office Hours
@@ -828,7 +681,7 @@ URL:https://nkcdc.org/event/senator-saval-satellite-office-hours/2026-12-11
 END:VEVENT
 BEGIN:VEVENT
 UID:14c43ccd70d7b34fc52ad405654990e173f2f83f@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261211T140000
 DTEND;TZID=America/New_York:20261211T160000
 SUMMARY:Cure Violence Kensington Friday Drop-In Hours
@@ -850,7 +703,7 @@ CATEGORIES:Kensington Engagement Center
 END:VEVENT
 BEGIN:VEVENT
 UID:ebeb5ba00944123f7ae46b2fa5fe910228ea4702@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261211T160000
 DTEND;TZID=America/New_York:20261211T210000
 SUMMARY:Holiday Cabins at Harper’s Garden
@@ -869,7 +722,7 @@ URL:https://www.harpersgardenphilly.com/holiday-cabins
 END:VEVENT
 BEGIN:VEVENT
 UID:642e8eeb085328f03b27b0e0ffcab478fbc097c0@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261211T170000
 DTEND;TZID=America/New_York:20261211T200000
 SUMMARY:Winter Lights
@@ -889,7 +742,7 @@ CATEGORIES:Family-friendly,Hike,Music
 END:VEVENT
 BEGIN:VEVENT
 UID:91ccee54282fd4fc1bee424d582eb1a87042ea02@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261211T170000
 DTEND;TZID=America/New_York:20261211T183000
 SUMMARY:Winter Luminary Nights (Fri\, 12/11\, 5 PM)
@@ -908,7 +761,7 @@ URL:https://www.eventbrite.com/e/winter-luminary-nights-fri-1211-5-pm-ticke
 END:VEVENT
 BEGIN:VEVENT
 UID:5bce71a44b3185981501d08405ed7c50870e8827@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261211T173000
 DTEND;TZID=America/New_York:20261211T190000
 SUMMARY:Fermentation Friday: Kombucha Making with Farmer Bri
@@ -933,7 +786,7 @@ URL:https://www.farmerjawn.co/store/p/oqpi139rdh77iyfbfy889r4e1yd9sx-zwkk7?
 END:VEVENT
 BEGIN:VEVENT
 UID:eb6b21b993430b4a4e2bda5f0613f324f7fedb08@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261212T090000
 DTEND;TZID=America/New_York:20261212T120000
 SUMMARY:Saturday Volunteer Service Day
@@ -952,7 +805,7 @@ URL:https://fow.org/event/saturday-volunteer-service-day-12-12-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:516f28fe779d18e4fa7ad852155fd9535d59f18f@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261212T090000
 DTEND;TZID=America/New_York:20261212T160000
 SUMMARY:ENIAC Endless Loop Walk
@@ -973,7 +826,7 @@ URL:https://www.eventbrite.com/e/eniac-endless-loop-walk-tickets-1984840612
 END:VEVENT
 BEGIN:VEVENT
 UID:e93e309156a23555a19c19d45e243a4de6cb0b78@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261212T100000
 DTEND;TZID=America/New_York:20261212T180000
 SUMMARY:Free art show- Big Talent\, Small Works 10th Annual Sales Exhibitio
@@ -995,7 +848,7 @@ CATEGORIES:Art,Art Exhibitions,Arts & Culture,Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:5a699dc2b6545f979059976725023c2a3d92d2ef@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261212T100000
 DTEND;TZID=America/New_York:20261212T120000
 SUMMARY:Nature Knits Workshop – 3 Part Series
@@ -1013,7 +866,7 @@ URL:https://www.facebook.com/events/1580689723855714/1654405129817506/
 END:VEVENT
 BEGIN:VEVENT
 UID:1abad3a78a125f73ae7257091c8e125945952155@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261212T100000
 DTEND;TZID=America/New_York:20261212T160000
 SUMMARY:The Winter Market at Germantown Kitchen Garden
@@ -1032,7 +885,7 @@ URL:https://www.germantownkitchengarden.com/winter-market
 END:VEVENT
 BEGIN:VEVENT
 UID:9b8cf0d41be8c96390232865f94ea00a8275dae2@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261212T100000
 DTEND;TZID=America/New_York:20261212T120000
 SUMMARY:Bird Walk Along the Wissahickon (Part 4) with Troy Bynum
@@ -1054,7 +907,7 @@ CATEGORIES:Event
 END:VEVENT
 BEGIN:VEVENT
 UID:4ee7604fbf26a663e552efd6fede2e0c1708d464@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261212T110000
 DTEND;TZID=America/New_York:20261212T170000
 SUMMARY:Philly Zine Fest 2026
@@ -1074,7 +927,7 @@ CATEGORIES:Art
 END:VEVENT
 BEGIN:VEVENT
 UID:fdd21251bc7e7d932dd989a63b89327867070fa6@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261212T110000
 DTEND;TZID=America/New_York:20261212T170000
 SUMMARY:Passyunk Ave Hot Chocolate Crawl
@@ -1094,7 +947,7 @@ CATEGORIES:Seasonal
 END:VEVENT
 BEGIN:VEVENT
 UID:93227ebcdd03007396a1f1115471eb4c4c6b1780@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261212T110000
 DTEND;TZID=America/New_York:20261212T170000
 SUMMARY:Passyunk Ave Hot Chocolate Crawl
@@ -1114,7 +967,7 @@ CATEGORIES:Seasonal
 END:VEVENT
 BEGIN:VEVENT
 UID:2734586a39ee9747829ba93db5f16932a8a5f93e@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261212T110000
 DTEND;TZID=America/New_York:20261212T140000
 SUMMARY:Mixed media collage workshop
@@ -1135,7 +988,7 @@ URL:https://www.eventbrite.com/e/mixed-media-collage-workshop-tickets-20047
 END:VEVENT
 BEGIN:VEVENT
 UID:70a00624730b77aebb096f9573b56d75664723e6@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261212T110000
 DTEND;TZID=America/New_York:20261212T160000
 SUMMARY:⚡ Empowerment Experience 2026
@@ -1156,7 +1009,7 @@ URL:https://www.eventbrite.com/e/empowerment-experience-2026-tickets-200541
 END:VEVENT
 BEGIN:VEVENT
 UID:51827de77cf65563b81e24be19b434f0a0f3525a@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261212T110000
 DTEND;TZID=America/New_York:20261212T120000
 SUMMARY:DIY Botanical Suncatcher
@@ -1176,7 +1029,7 @@ URL:https://www.eventbrite.com/e/diy-botanical-suncatcher-tickets-199954376
 END:VEVENT
 BEGIN:VEVENT
 UID:15c19b9dfe5e5b0c00e05d93c97330320a30b53d@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261212T110000
 DTEND;TZID=America/New_York:20261212T130000
 SUMMARY:Feathers & Friends: Sketching Nature with Toni
@@ -1196,7 +1049,7 @@ URL:https://www.eventbrite.com/e/feathers-friends-sketching-nature-with-ton
 END:VEVENT
 BEGIN:VEVENT
 UID:da42068bc8231aa4879ccfdaaa1352c1d4ef422a@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261212T120000
 DTEND;TZID=America/New_York:20261212T160000
 SUMMARY:CHRISTMAS VILLAGE AT BORSKI PARK
@@ -1217,7 +1070,7 @@ URL:https://www.eventbrite.com/e/christmas-village-at-borski-park-tickets-1
 END:VEVENT
 BEGIN:VEVENT
 UID:9dc32603db603a2aa9e2f0c5ad54ccf3ccd5c16d@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261212T120000
 DTEND;TZID=America/New_York:20261212T190000
 SUMMARY:Haunted Christmas
@@ -1234,7 +1087,7 @@ CATEGORIES:Family,Family-friendly,Free,Music
 END:VEVENT
 BEGIN:VEVENT
 UID:e46b0921662183490d799cd41823beda3423d54e@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261212T120000
 DTEND;TZID=America/New_York:20261212T160000
 SUMMARY:Cobbs Creek Community Environmental Center Winter Social
@@ -1251,7 +1104,7 @@ URL:https://www.facebook.com/photo?fbid=1461596946129755&set=a.599220149034
 END:VEVENT
 BEGIN:VEVENT
 UID:932ff49e1846e355d31c49ed3e9011f506b52a81@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261212T120000
 DTEND;TZID=America/New_York:20261212T170000
 SUMMARY:The Simple Way Holiday Market
@@ -1266,7 +1119,7 @@ URL:https://nkcdc.org/event/the-simple-way-holiday-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:88c1714f6435ce978ada45fefa4454b4f57fda3c@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261212T120000
 DTEND;TZID=America/New_York:20261212T170000
 SUMMARY:NKCDC & El Fogón Holiday Market
@@ -1281,7 +1134,7 @@ URL:https://nkcdc.org/event/nkcdc-el-fogon-holiday-market/2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:e01b5e27ebe47db4ccc6ddbc67cda6bfa941c1e2@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261212T130000
 DTEND;TZID=America/New_York:20261212T150000
 SUMMARY:Science of Snow
@@ -1298,7 +1151,7 @@ URL:https://www.eventbrite.com/e/science-of-snow-tickets-2005210370196
 END:VEVENT
 BEGIN:VEVENT
 UID:b82a0878b78df9750f7eec1e19ba8b278f7ad99e@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261212T140000
 DTEND;TZID=America/New_York:20261212T160000
 SUMMARY:Winter Water Workshop
@@ -1319,7 +1172,7 @@ URL:https://www.eventbrite.com/e/winter-water-workshop-tickets-200520925486
 END:VEVENT
 BEGIN:VEVENT
 UID:71cadd05d9bc805e9840c103ee814641cbc1ad2c@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261212T143000
 DTEND;TZID=America/New_York:20261212T160000
 SUMMARY:‘Tis the Season for Boundaries
@@ -1335,7 +1188,7 @@ CATEGORIES:Classes and Workshops,Discussion,Events,In Person,Wellness,Works
 END:VEVENT
 BEGIN:VEVENT
 UID:00f0c9a91cd11d53eb011087beec0c535ca0bfbc@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261212T170000
 DTEND;TZID=America/New_York:20261212T200000
 SUMMARY:Winter Lights
@@ -1355,7 +1208,7 @@ CATEGORIES:Family-friendly,Hike,Music
 END:VEVENT
 BEGIN:VEVENT
 UID:d6d90176f5d36030938b3e814ec3c98a4926405b@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261212T170000
 DTEND;TZID=America/New_York:20261212T210000
 SUMMARY:Black Farmers Winter Market: Gathering the Light
@@ -1375,7 +1228,7 @@ URL:https://www.eventbrite.com/e/black-farmers-winter-market-gathering-the-
 END:VEVENT
 BEGIN:VEVENT
 UID:d7ab22d08c5d474682b4cec7fa200c056e8028f9@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261212T183000
 DTEND;TZID=America/New_York:20261212T200000
 SUMMARY:Winter Luminary Nights (Sat\, 12/12\, 6:30 PM)
@@ -1394,7 +1247,7 @@ URL:https://www.eventbrite.com/e/winter-luminary-nights-sat-1212-630-pm-tic
 END:VEVENT
 BEGIN:VEVENT
 UID:367414b114640a77b8259ee7b5f82800d0c9da4a@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261212T190000
 DTEND;TZID=America/New_York:20261212T210000
 SUMMARY:This Is The Week That Is
@@ -1412,7 +1265,7 @@ CATEGORIES:Arts & Culture,Arts & Performance
 END:VEVENT
 BEGIN:VEVENT
 UID:07897b13bc3a61339ba89c586921f76943e8f66e@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Made in Philadelphia Holiday Market
@@ -1432,7 +1285,7 @@ CATEGORIES:Event,Events,Family,Family Activities,family and kid friendly,Fa
 END:VEVENT
 BEGIN:VEVENT
 UID:570409c7ed3b56b02f2e40ee3be8bf5675fd0d12@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261213T090000
 DTEND;TZID=America/New_York:20261213T120000
 SUMMARY:Sunday Volunteer Service Day
@@ -1452,7 +1305,7 @@ URL:https://fow.org/event/sunday-volunteer-service-day-12-13-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:4e6505e92dd6d82fa39a7a12bb63d681c8c752c8@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261213T100000
 DTEND;TZID=America/New_York:20261213T180000
 SUMMARY:Free art show- Big Talent\, Small Works 10th Annual Sales Exhibitio
@@ -1474,7 +1327,7 @@ CATEGORIES:Art,Art Exhibitions,Arts & Culture,Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:350a3b8c6b34ece3c9c672bd77f28e9006f7c464@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261213T100000
 DTEND;TZID=America/New_York:20261213T120000
 SUMMARY:Guided Bird Walk
@@ -1492,7 +1345,7 @@ URL:https://www.eventbrite.com/e/guided-bird-walk-tickets-1979124719312
 END:VEVENT
 BEGIN:VEVENT
 UID:9a84a34c8c2bdc9da4553682ca62dc5a3f27e645@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261213T110000
 DTEND;TZID=America/New_York:20261213T120000
 SUMMARY:Spruce & Spark Workshop
@@ -1509,7 +1362,7 @@ URL:https://www.eventbrite.com/e/spruce-spark-workshop-tickets-199979282818
 END:VEVENT
 BEGIN:VEVENT
 UID:d694b4f53a619912cfdba82a879f4c83167d3131@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261213T120000
 DTEND;TZID=America/New_York:20261213T150000
 SUMMARY:Coffee & Crafts
@@ -1528,7 +1381,7 @@ URL:https://nextfab.com/event/coffee-crafts-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:e9d59d01c00fa606545473fc852f1e31e91930a3@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261213T130000
 DTEND;TZID=America/New_York:20261213T150000
 SUMMARY:Family Art Day
@@ -1548,7 +1401,7 @@ CATEGORIES:Classes & Workshops
 END:VEVENT
 BEGIN:VEVENT
 UID:807807978c7519cb68bf5e7b93b796af188c9297@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261213T130000
 DTEND;TZID=America/New_York:20261213T173000
 SUMMARY:A Mt. Cuba Center Solstice Celebration
@@ -1568,7 +1421,7 @@ CATEGORIES:Arts & Performance
 END:VEVENT
 BEGIN:VEVENT
 UID:0413f54ccd3818d99e8fb360135f785280b8547b@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261213T130000
 DTEND;TZID=America/New_York:20261213T150000
 SUMMARY:Felt Ornaments and Earrings Workshop
@@ -1589,7 +1442,7 @@ URL:https://www.eventbrite.com/e/felt-ornaments-and-earrings-workshop-ticke
 END:VEVENT
 BEGIN:VEVENT
 UID:75ef902c893eb665d3670a736c395403ec598238@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261213T133000
 DTEND;TZID=America/New_York:20261213T153000
 SUMMARY:Home for the Holidays
@@ -1609,7 +1462,7 @@ CATEGORIES:general,home for the holidays,member perks
 END:VEVENT
 BEGIN:VEVENT
 UID:75f6431392e43e6a7d550f6b158c527ddadacb39@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261213T150000
 DTEND;TZID=America/New_York:20261213T163000
 SUMMARY:Singing City’s Philadelphia Premieres Concert
@@ -1630,7 +1483,7 @@ CATEGORIES:Music
 END:VEVENT
 BEGIN:VEVENT
 UID:62d92bafe2d8fd58b3615940c60a191f7dda3ed3@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261213T173000
 DTEND;TZID=America/New_York:20261213T203000
 SUMMARY:Sis Walks & Talks: Envision Her-The Action Party
@@ -1651,7 +1504,7 @@ URL:https://www.eventbrite.com/e/sis-walks-talks-envision-her-the-action-pa
 END:VEVENT
 BEGIN:VEVENT
 UID:3bed16e39c79dd6ec288369c3456f8e8fe0d75de@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261214T070000
 DTEND;TZID=America/New_York:20261214T080000
 SUMMARY:Morning Wellness Walks at Awbury
@@ -1670,7 +1523,7 @@ URL:https://awbury.org/events-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:c3cac1b5e1aa0a383f2810251ef902f7f1b0edba@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261214T100000
 DTEND;TZID=America/New_York:20261214T160000
 SUMMARY:SNAP Benefit Application Support w/ PHAN
@@ -1689,7 +1542,7 @@ URL:https://nkcdc.org/event/snap-benefit-application-support-w-phan/2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:e55b18acca4dec3fb2969eed6408d7cbcff19073@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261214T130000
 DTEND;TZID=America/New_York:20261214T143000
 SUMMARY:7-Week Monday Class For Students With Disabilities
@@ -1705,7 +1558,7 @@ URL:https://eventvesta.com/events/170730/t/tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:9eb7ac8cd466e911d2256b88ddb2be18a5c4405b@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261214T130000
 DTEND;TZID=America/New_York:20261214T153000
 SUMMARY:Early Winter Book Walk and Talk
@@ -1725,7 +1578,7 @@ URL:https://fow.org/event/early-winter-book-walk-and-talk/
 END:VEVENT
 BEGIN:VEVENT
 UID:2491896b28d5ba30ba8bacc0b9d5c2a807d77bfd@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261214T180000
 DTEND;TZID=America/New_York:20261214T210000
 SUMMARY:Coffee Can Sewing Caddy
@@ -1745,7 +1598,7 @@ URL:https://www.eventbrite.com/e/coffee-can-sewing-caddy-tickets-2002584806
 END:VEVENT
 BEGIN:VEVENT
 UID:16f5cacf77cfb0e1c5052ad7433e903b0667156d@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261214T180000
 DTEND;TZID=America/New_York:20261214T200000
 SUMMARY:Three Holiday Ribbon Crafts
@@ -1766,7 +1619,7 @@ URL:https://www.eventbrite.com/e/three-holiday-ribbon-crafts-tickets-200496
 END:VEVENT
 BEGIN:VEVENT
 UID:6bea2a920e2ce02c27ee50ff8c4c6be10c65b250@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261215T083000
 DTEND;TZID=America/New_York:20261215T113000
 SUMMARY:Volunteer – Winter Gardening
@@ -1786,8 +1639,28 @@ URL:https://www.natlands.org/event/volunteer-stoneleigh-2026-1215/
 CATEGORIES:Volunteer
 END:VEVENT
 BEGIN:VEVENT
+UID:9228836ca8c66ad031750c6c8e6401661584de6d@gridphilly.com
+DTSTAMP:20261223T061532Z
+DTSTART;TZID=America/New_York:20261215T093000
+DTEND;TZID=America/New_York:20261215T110000
+SUMMARY:Sprouts
+LOCATION:The Schuylkill Center for Environmental Education\, 8480 Hagy’s 
+ Mill Road\, Philadelphia\, PA\, 19128\, United States
+DESCRIPTION:Together with a favorite grown-up\, Sprouts discover and explor
+ e the wonders of nature through sensory focused classes. This program for 
+ little ones 18 months to 3 years and features walks\, art\, music and stor
+ ies as part of the hands-on\, emergent learning approach beloved in our Na
+ ture Preschool. It is a great way for your child to grow their roots in na
+ ture-based learning.\n\nDue to limited space\, pre-registration is require
+ d.\n\nRegister Now\n\n$20 for Schuylkill Center Members\n\n$25  for…\n\
+ nEvent website: https://schuylkillcenter.org/event/sprouts-176/\n\nListing
+ : https://gridphilly.com/event/sprouts-161/
+URL:https://schuylkillcenter.org/event/sprouts-176/
+CATEGORIES:Children,Family-friendly
+END:VEVENT
+BEGIN:VEVENT
 UID:2918cf1f35cfb8bdb5c61060de5f53f6d2d1aa5b@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261215T173000
 DTEND;TZID=America/New_York:20261215T193000
 SUMMARY:The Wonders of Philadelphia City Hall
@@ -1808,7 +1681,7 @@ URL:https://www.eventbrite.com/e/the-wonders-of-philadelphia-city-hall-tick
 END:VEVENT
 BEGIN:VEVENT
 UID:0f4c75917c5f92f89c3d86848c87e745dce16f69@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261215T180000
 DTEND;TZID=America/New_York:20261215T210000
 SUMMARY:WURD Radio Holiday Game Night
@@ -1827,7 +1700,7 @@ URL:https://www.eventbrite.com/e/wurd-radio-holiday-game-night-tickets-2005
 END:VEVENT
 BEGIN:VEVENT
 UID:bbd7196ba3d28784a8e9a78b7ab17acddecc16db@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261215T190000
 DTEND;TZID=America/New_York:20261215T210000
 SUMMARY:This Is The Week That Is
@@ -1845,7 +1718,7 @@ CATEGORIES:Arts & Culture,Arts & Performance
 END:VEVENT
 BEGIN:VEVENT
 UID:d6ec0e8b260b05ad45d220382395d204cb7a6045@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Made in Philadelphia Holiday Market
@@ -1865,7 +1738,7 @@ CATEGORIES:Event,Events,Family,Family Activities,family and kid friendly,Fa
 END:VEVENT
 BEGIN:VEVENT
 UID:f4de48d0e6252865fe2e4dd70e12023d61667beb@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261216T083000
 DTEND;TZID=America/New_York:20261216T220000
 SUMMARY:Breakfast with the Birds
@@ -1886,7 +1759,7 @@ CATEGORIES:Accessible Event,Birding,Family Activities,Free,Nature & Communi
 END:VEVENT
 BEGIN:VEVENT
 UID:b05dd1300fc6b46304f0789d2f6c8b44e411c603@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261216T090000
 DTEND;TZID=America/New_York:20261216T120000
 SUMMARY:Wednesday Volunteer Service Day
@@ -1906,7 +1779,7 @@ URL:https://fow.org/event/wednesday-volunteer-service-day-12-16-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:81e9b615f1669dbb4a5904111e5501069cebe712@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261216T093000
 DTEND;TZID=America/New_York:20261216T133000
 SUMMARY:First-Time Homebuyer Workshops
@@ -1924,7 +1797,7 @@ CATEGORIES:Homebuyer Workshops
 END:VEVENT
 BEGIN:VEVENT
 UID:182252c6dc0b23351502f324d33dbe191fdac17f@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261216T100000
 DTEND;TZID=America/New_York:20261216T180000
 SUMMARY:Free art show- Big Talent\, Small Works 10th Annual Sales Exhibitio
@@ -1946,7 +1819,7 @@ CATEGORIES:Art,Art Exhibitions,Arts & Culture,Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:3b4570425ec757870cf0e0eee3c4b9b3726765e9@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261216T140000
 DTEND;TZID=America/New_York:20261216T153000
 SUMMARY:FNA General Meeting
@@ -1963,7 +1836,7 @@ CATEGORIES:Civic Association Meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:5cec709dc04906f6a3375e47473684753c29dd31@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261216T160000
 DTEND;TZID=America/New_York:20261216T210000
 SUMMARY:Holiday Cabins at Harper’s Garden
@@ -1982,7 +1855,7 @@ URL:https://www.harpersgardenphilly.com/holiday-cabins
 END:VEVENT
 BEGIN:VEVENT
 UID:40517dcd48c0b3f42bd1122e2a32fe7e5054b17b@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261216T180000
 DTEND;TZID=America/New_York:20261216T200000
 SUMMARY:Upcycled Holidays Gift Wrap and Card Printing Workshop
@@ -2004,7 +1877,7 @@ CATEGORIES:Education,Workshop
 END:VEVENT
 BEGIN:VEVENT
 UID:5d3d1c05ff4aec9d25377c792b82e531675b54e0@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261216T180000
 DTEND;TZID=America/New_York:20261216T200000
 SUMMARY:Tacony Winter Wander
@@ -2024,7 +1897,7 @@ URL:https://www.eventbrite.com/e/tacony-winter-wander-tickets-2005413111601
 END:VEVENT
 BEGIN:VEVENT
 UID:7d67ae442f84604603888d0870282bd4ad0efaa5@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261216T180000
 DTEND;TZID=America/New_York:20261216T193000
 SUMMARY:Canopy Calling: Tree Equity from the Roots Up
@@ -2043,7 +1916,7 @@ URL:https://paipl.us/event/canopy-calling-tree-equity-from-the-roots-up/
 END:VEVENT
 BEGIN:VEVENT
 UID:96d1f69747bed593318f478283beb0ebce96d2b0@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261216T183000
 DTEND;TZID=America/New_York:20261216T193000
 SUMMARY:Virtual Program: Aquatic Saturday Wrap-Up!
@@ -2062,7 +1935,7 @@ URL:https://www.discoveryphila.org/calendar-of-events/2026/12/16/virtual-aq
 END:VEVENT
 BEGIN:VEVENT
 UID:c7f89ad5ebb2bebf8465066225d202abb8746b28@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261216T190000
 DTEND;TZID=America/New_York:20261216T210000
 SUMMARY:INTENSIVE SCREENWRITING WORKSHOP
@@ -2078,7 +1951,7 @@ CATEGORIES:Classes & Workshops,Clean-ups,Film,Food & Drink
 END:VEVENT
 BEGIN:VEVENT
 UID:a915df132f6283160b65c6f33c2de140a1e15f55@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261217T083000
 DTEND;TZID=America/New_York:20261217T113000
 SUMMARY:Volunteer – Winter Gardening
@@ -2099,7 +1972,7 @@ CATEGORIES:Volunteer
 END:VEVENT
 BEGIN:VEVENT
 UID:2b671e3ca701cb701a74efe82050b7bc246aadf5@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261217T090000
 DTEND;TZID=America/New_York:20261217T120000
 SUMMARY:Thursday Volunteer Service Day
@@ -2117,8 +1990,28 @@ DESCRIPTION:Service Day Description:\n\nWould you like to be part of keepin
 URL:https://fow.org/event/thursday-volunteer-service-day-12-07-2026/
 END:VEVENT
 BEGIN:VEVENT
+UID:29f1a236440a29a4d0ee1dbd12a9ddaadbb2823c@gridphilly.com
+DTSTAMP:20261223T061532Z
+DTSTART;TZID=America/New_York:20261217T093000
+DTEND;TZID=America/New_York:20261217T110000
+SUMMARY:Sprouts
+LOCATION:The Schuylkill Center for Environmental Education\, 8480 Hagy’s 
+ Mill Road\, Philadelphia\, PA\, 19128\, United States
+DESCRIPTION:Together with a favorite grown-up\, Sprouts discover and explor
+ e the wonders of nature through sensory focused classes. This program for 
+ little ones 18 months to 3 years and features walks\, art\, music and stor
+ ies as part of the hands-on\, emergent learning approach beloved in our Na
+ ture Preschool. It is a great way for your child to grow their roots in na
+ ture-based learning.\n\nDue to limited space\, pre-registration is require
+ d.\n\nRegister Now\n\n$20 for Schuylkill Center Members\n\n$25  for…\n\
+ nEvent website: https://schuylkillcenter.org/event/sprouts-177/\n\nListing
+ : https://gridphilly.com/event/sprouts-162/
+URL:https://schuylkillcenter.org/event/sprouts-177/
+CATEGORIES:Children,Family-friendly
+END:VEVENT
+BEGIN:VEVENT
 UID:eca23558c4396f0ca52b944eae3298e850839620@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261217T100000
 DTEND;TZID=America/New_York:20261217T160000
 SUMMARY:SNAP Benefit Application Support w/ PHAN
@@ -2137,7 +2030,7 @@ URL:https://nkcdc.org/event/snap-benefit-application-support-w-phan/2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:d138ea076fab93b3920194fbb15b5e520d2ca7fe@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261217T123000
 DTEND;TZID=America/New_York:20261217T133000
 SUMMARY:PRNA General Meeting
@@ -2154,7 +2047,7 @@ CATEGORIES:Civic Association Meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:5405c4b19788023f205337222393dd7bac12d413@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261217T150000
 DTEND;TZID=America/New_York:20261217T170000
 SUMMARY:Silent Hike in the Wissahickon (rain date)
@@ -2174,7 +2067,7 @@ URL:https://fow.org/event/silent-hike-in-the-wissahickon-12-17-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:2598bfff0e17212e8c42d00d35ea873a4865c08d@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261217T150000
 DTEND;TZID=America/New_York:20261217T190000
 SUMMARY:2026 Holiday Cookie Crawl
@@ -2193,7 +2086,7 @@ URL:https://www.therailpark.org/event/17-12-2026-holiday-cookie-crawl/
 END:VEVENT
 BEGIN:VEVENT
 UID:354474250bf0fdeb96d0d9eaeb9b5844d33dddf9@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261217T153000
 DTEND;TZID=America/New_York:20261217T183000
 SUMMARY:Holiday Happy Hour at CultureWorks
@@ -2213,7 +2106,7 @@ URL:https://www.eventbrite.com/e/holiday-happy-hour-at-cultureworks-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:06eb5cf2d55528122957dcef8fe56c76dd8c51c8@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261217T173000
 DTEND;TZID=America/New_York:20261217T193000
 SUMMARY:Seasonal Depression Awareness Month One-Pot Meal
@@ -2234,7 +2127,7 @@ URL:https://www.eventbrite.com/e/seasonal-depression-awareness-month-one-po
 END:VEVENT
 BEGIN:VEVENT
 UID:3c824277e5307da75c4f1b24c929fe3b73a04736@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261217T173000
 DTEND;TZID=America/New_York:20261217T193000
 SUMMARY:Crafting Kwanzaa: A Clay Kinara-Making Experience
@@ -2254,7 +2147,7 @@ URL:https://www.eventbrite.com/e/crafting-kwanzaa-a-clay-kinara-making-expe
 END:VEVENT
 BEGIN:VEVENT
 UID:88968eb63b2da3440577d27d6013b5567bde2ef0@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261217T180000
 DTEND;TZID=America/New_York:20261217T220000
 SUMMARY:Third Thursday jam session + open mic
@@ -2274,7 +2167,7 @@ URL:https://www.eventbrite.com/e/third-thursday-jam-session-open-mic-ticket
 END:VEVENT
 BEGIN:VEVENT
 UID:ffac11513d3921467d4593e58b97c40cef10081d@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261217T180000
 DTEND;TZID=America/New_York:20261217T200000
 SUMMARY:Tree Help Desk
@@ -2289,7 +2182,7 @@ URL:https://paipl.us/event/2026-12-17-tree-help-desk/
 END:VEVENT
 BEGIN:VEVENT
 UID:489c08bfda9b4b274231ce5b4a6d541748fdb8db@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261217T180000
 DTEND;TZID=America/New_York:20261217T200000
 SUMMARY:East Camden Resilience Leadership Cohort
@@ -2309,7 +2202,7 @@ URL:https://www.eventbrite.com/e/east-camden-resilience-leadership-cohort-t
 END:VEVENT
 BEGIN:VEVENT
 UID:2359d5ab0175f1508eb778e467a740c3431eb4d5@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261217T183000
 DTEND;TZID=America/New_York:20261217T203000
 SUMMARY:Given\, a FREE live table read of an indie feature film
@@ -2329,7 +2222,7 @@ URL:https://www.eventbrite.com/e/given-a-free-live-table-read-of-an-indie-f
 END:VEVENT
 BEGIN:VEVENT
 UID:397404a14eab6953f34a0a37940ed098acbdae65@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261217T190000
 DTEND;TZID=America/New_York:20261217T200000
 SUMMARY:Colors of Nature
@@ -2346,7 +2239,7 @@ URL:https://www.eventbrite.com/e/colors-of-nature-tickets-1990817249986
 END:VEVENT
 BEGIN:VEVENT
 UID:89b1baec271a47e99cb3d82f7110bb7a9881dfb1@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261218T140000
 DTEND;TZID=America/New_York:20261218T160000
 SUMMARY:Cure Violence Kensington Friday Drop-In Hours
@@ -2368,7 +2261,7 @@ CATEGORIES:Kensington Engagement Center
 END:VEVENT
 BEGIN:VEVENT
 UID:4dbda2164159157bf3b1ac3de738947411a68304@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261218T140000
 DTEND;TZID=America/New_York:20261218T170000
 SUMMARY:Block Printing Workshop
@@ -2386,7 +2279,7 @@ URL:https://www.eventbrite.com/e/block-printing-workshop-tickets-2004815594
 END:VEVENT
 BEGIN:VEVENT
 UID:75559ec49614fb0c139737909c403c93f616960e@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261218T170000
 DTEND;TZID=America/New_York:20261218T200000
 SUMMARY:Winter Lights
@@ -2406,7 +2299,7 @@ CATEGORIES:Family-friendly,Hike,Music
 END:VEVENT
 BEGIN:VEVENT
 UID:20c5a2480df8d17ddcce00cd821038bf10fb8c68@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261218T190000
 DTEND;TZID=America/New_York:20261218T210000
 SUMMARY:This Is The Week That Is
@@ -2424,7 +2317,7 @@ CATEGORIES:Arts & Culture,Arts & Performance
 END:VEVENT
 BEGIN:VEVENT
 UID:41ec6553bb2f770f35dd8c87d57cb6f30dc24831@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261218T193000
 DTEND;TZID=America/New_York:20261218T213000
 SUMMARY:Halleloo! A Drag Messiah Sing-A-Long
@@ -2445,7 +2338,7 @@ CATEGORIES:Concert,LGBTQIA+,Music
 END:VEVENT
 BEGIN:VEVENT
 UID:e081b68774cee6f78276c49e29278197c62038b5@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Made in Philadelphia Holiday Market
@@ -2465,7 +2358,7 @@ CATEGORIES:Event,Events,Family,Family Activities,family and kid friendly,Fa
 END:VEVENT
 BEGIN:VEVENT
 UID:5ec1c06c60de21c8cbb91c57474226c4bc7c937a@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261219T080000
 DTEND;TZID=America/New_York:20261219T120000
 SUMMARY:Session 2: Mid-Morning Christmas Bird Count at Tyler Arboretum
@@ -2488,7 +2381,7 @@ CATEGORIES:Birding,Birds
 END:VEVENT
 BEGIN:VEVENT
 UID:995624d5f06d27385a96b940bf9ccea125622a31@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261219T080000
 DTEND;TZID=America/New_York:20261219T120000
 SUMMARY:2026 Audubon Christmas Bird Count
@@ -2509,7 +2402,7 @@ CATEGORIES:Bird Walks,Tacony Creek Park Events
 END:VEVENT
 BEGIN:VEVENT
 UID:a32bdaed9809a3cf1ba973e3c34a7dcd38b20561@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261219T090000
 DTEND;TZID=America/New_York:20261219T120000
 SUMMARY:Saturday Volunteer Service Day
@@ -2528,7 +2421,7 @@ URL:https://fow.org/event/saturday-volunteer-service-day-12-19-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:1ce4aefd701ce31136796e11b122da01d350962e@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261219T090000
 DTEND;TZID=America/New_York:20261219T170000
 SUMMARY:Art & Connect: Inspired by Nature Exhibit
@@ -2549,7 +2442,7 @@ CATEGORIES:arts & entertainment,general,NextGen
 END:VEVENT
 BEGIN:VEVENT
 UID:5783e0353bc564935afd9a1498088f167aff9f57@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261219T100000
 DTEND;TZID=America/New_York:20261219T180000
 SUMMARY:Free art show- Big Talent\, Small Works 10th Annual Sales Exhibitio
@@ -2571,7 +2464,7 @@ CATEGORIES:Art,Art Exhibitions,Arts & Culture,Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:0afe876da4e0c2e92da9530d292397422afd84db@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261219T100000
 DTEND;TZID=America/New_York:20261219T143000
 SUMMARY:Audubon Christmas Bird Count at Wissahickon Environmental Center
@@ -2593,7 +2486,7 @@ URL:https://www.eventbrite.com/e/audubon-christmas-bird-count-at-wissahicko
 END:VEVENT
 BEGIN:VEVENT
 UID:f0f3901e88cf32e6b416fe3c91c21ed55accc6ad@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261219T100000
 DTEND;TZID=America/New_York:20261219T120000
 SUMMARY:HARRIETT’S DEEPLY SEASONED TROLLEY TOUR
@@ -2614,7 +2507,7 @@ URL:https://www.eventbrite.com/e/harrietts-deeply-seasoned-trolley-tour-tic
 END:VEVENT
 BEGIN:VEVENT
 UID:6405cfa70c13c5e1bf3e30d5dd669385553d836f@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261219T110000
 DTEND;TZID=America/New_York:20261219T170000
 SUMMARY:Made At Bok Winter Market
@@ -2631,7 +2524,7 @@ URL:https://www.buildingbok.com/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:910d1d5d5e8ec09dc7836efb8501f27b5255e872@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261219T110000
 DTEND;TZID=America/New_York:20261219T120000
 SUMMARY:Holiday Centerpiece Workshop
@@ -2649,7 +2542,7 @@ URL:https://www.eventbrite.com/e/holiday-centerpiece-workshop-tickets-19997
 END:VEVENT
 BEGIN:VEVENT
 UID:20b5a84e97c75c8e97ee947eb13dbf4068a4fe6c@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261219T110000
 DTEND;TZID=America/New_York:20261219T140000
 SUMMARY:Save + Sort Volunteer Day
@@ -2670,7 +2563,7 @@ URL:https://www.eventbrite.com/e/save-sort-volunteer-day-tickets-2004818757
 END:VEVENT
 BEGIN:VEVENT
 UID:f7e480042636f68de16485094f0864ad3484872a@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261219T120000
 DTEND;TZID=America/New_York:20261219T170000
 SUMMARY:NKCDC & Melody Market
@@ -2685,7 +2578,7 @@ URL:https://nkcdc.org/event/nkcdc-melody-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:512df79ec0855662ec0ecac088fec42c92961e97@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261219T120000
 DTEND;TZID=America/New_York:20261219T170000
 SUMMARY:NKCDC & El Fogón Holiday Market
@@ -2700,7 +2593,7 @@ URL:https://nkcdc.org/event/nkcdc-el-fogon-holiday-market/2026-12-19/
 END:VEVENT
 BEGIN:VEVENT
 UID:0ecd8f89e9c9aac66cb849048abcde669a8e70c1@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261219T120000
 DTEND;TZID=America/New_York:20261219T180000
 SUMMARY:Now + Then Marketplace Holiday Market
@@ -2718,7 +2611,7 @@ CATEGORIES:Free
 END:VEVENT
 BEGIN:VEVENT
 UID:7d6770037f496b2f559e149bb239e6f2ed61c199@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261219T130000
 DTEND;TZID=America/New_York:20261219T150000
 SUMMARY:Science of Snow: Melting
@@ -2736,7 +2629,7 @@ URL:https://www.eventbrite.com/e/science-of-snow-melting-tickets-2005210493
 END:VEVENT
 BEGIN:VEVENT
 UID:6047193b81f3703845b095432780aa8ae551cd24@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261219T130000
 DTEND;TZID=America/New_York:20261219T143000
 SUMMARY:Artist Walk and Talk with John Brady
@@ -2757,7 +2650,7 @@ URL:https://www.eventbrite.com/e/artist-walk-and-talk-with-john-brady-ticke
 END:VEVENT
 BEGIN:VEVENT
 UID:4c0014ed6adb91815493bf9a1274caf0479e6da1@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261219T130000
 DTEND;TZID=America/New_York:20261219T160000
 SUMMARY:Meet the Author- Sing\, Chirp\, Explore: A Kid’s Guide to Backyar
@@ -2779,7 +2672,7 @@ URL:https://www.eventbrite.com/e/meet-the-author-sing-chirp-explore-a-kids-
 END:VEVENT
 BEGIN:VEVENT
 UID:9922804ab9705754f00da995b3232b82c046d848@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261219T133000
 DTEND;TZID=America/New_York:20261219T153000
 SUMMARY:Home for the Holidays
@@ -2800,7 +2693,7 @@ CATEGORIES:general,home for the holidays,member perks
 END:VEVENT
 BEGIN:VEVENT
 UID:713b69ca9ae356cd9380f2542913c5426390a53e@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261219T140000
 DTEND;TZID=America/New_York:20261219T160000
 SUMMARY:The Thread’s Gathering at the Parkway Central Library
@@ -2822,7 +2715,7 @@ URL:https://www.eventbrite.com/e/the-threads-gathering-at-the-parkway-centr
 END:VEVENT
 BEGIN:VEVENT
 UID:5665c755753fda98adabe92f955c9228f589a9c9@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261219T140000
 DTEND;TZID=America/New_York:20261219T150000
 SUMMARY:Art of Alchemy Self-Guided Visit
@@ -2838,7 +2731,7 @@ URL:https://www.eventbrite.com/e/art-of-alchemy-self-guided-visit-registrat
 END:VEVENT
 BEGIN:VEVENT
 UID:4bd6fd240ade42c98909fe75388300c39847509a@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261219T140000
 DTEND;TZID=America/New_York:20261219T160000
 SUMMARY:Winter Water Workshop
@@ -2859,7 +2752,7 @@ URL:https://www.eventbrite.com/e/winter-water-workshop-tickets-200520925586
 END:VEVENT
 BEGIN:VEVENT
 UID:2781a21749821249e23f8b0f3a1b013bddd5b1f5@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261219T143000
 DTEND;TZID=America/New_York:20261219T170000
 SUMMARY:Nature’s Impressions: Botanical Printing
@@ -2880,7 +2773,7 @@ URL:https://www.eventbrite.com/e/natures-impressions-botanical-printing-tic
 END:VEVENT
 BEGIN:VEVENT
 UID:7ebb851811bfc2e0c3db5130c961c55f1520970a@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261219T160000
 DTEND;TZID=America/New_York:20261219T180000
 SUMMARY:Resident Artist: Anthony Carlos Molden
@@ -2900,7 +2793,7 @@ URL:https://www.eventbrite.com/e/resident-artist-anthony-carlos-molden-tick
 END:VEVENT
 BEGIN:VEVENT
 UID:979bf09862a2e105acd8add33ab174156b5adeda@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261219T170000
 DTEND;TZID=America/New_York:20261219T200000
 SUMMARY:Winter Lights
@@ -2920,7 +2813,7 @@ CATEGORIES:Family-friendly,Hike,Music
 END:VEVENT
 BEGIN:VEVENT
 UID:fdf588377d08b91692b057b04a5b46b114e9c080@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261219T180000
 DTEND;TZID=America/New_York:20261219T213000
 SUMMARY:DIY Stencil Screen Print
@@ -2940,7 +2833,7 @@ URL:https://www.eventbrite.com/e/diy-stencil-screen-print-tickets-200240452
 END:VEVENT
 BEGIN:VEVENT
 UID:38a5a3b60d97e45586c720d95559ce7a4425bbb9@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261219T190000
 DTEND;TZID=America/New_York:20261219T210000
 SUMMARY:Afro HarvFest
@@ -2954,7 +2847,7 @@ URL:https://www.eventbrite.com/e/afro-harvfest-tickets-2003705887247
 END:VEVENT
 BEGIN:VEVENT
 UID:f0f9c12ecc3f738e2dd82aea47cc1665186e3ad6@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261220T070000
 DTEND;TZID=America/New_York:20261220T090000
 SUMMARY:Move with Me
@@ -2971,7 +2864,7 @@ CATEGORIES:Running Group,Tacony Creek Park Events
 END:VEVENT
 BEGIN:VEVENT
 UID:046ba6d44640d8978cd5c8ef79d43f6780d8ab22@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261220T090000
 DTEND;TZID=America/New_York:20261220T120000
 SUMMARY:Sunday Volunteer Service Day
@@ -2991,7 +2884,7 @@ URL:https://fow.org/event/sunday-volunteer-service-day-12-20-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:4c108d08b6cbb17722f8a41d00528b7ff6a4e789@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261220T100000
 DTEND;TZID=America/New_York:20261220T180000
 SUMMARY:Free art show- Big Talent\, Small Works 10th Annual Sales Exhibitio
@@ -3013,7 +2906,7 @@ CATEGORIES:Art,Art Exhibitions,Arts & Culture,Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:85d2eb9d4c17253e1717fd1c16655d880dfabe30@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261220T110000
 DTEND;TZID=America/New_York:20261220T123000
 SUMMARY:Winter Solstice in the Wissahickon
@@ -3033,7 +2926,7 @@ URL:https://fow.org/event/winter-solstice-in-the-wissahickon/
 END:VEVENT
 BEGIN:VEVENT
 UID:1da69d915a3e8f8ecae3e41b79de48c471f593f4@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261220T110000
 DTEND;TZID=America/New_York:20261220T120000
 SUMMARY:Holiday Centerpiece Workshop
@@ -3051,7 +2944,7 @@ URL:https://www.eventbrite.com/e/holiday-centerpiece-workshop-tickets-20021
 END:VEVENT
 BEGIN:VEVENT
 UID:6e043a8d0454f4ea9c66052057fcd758c7665335@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261220T120000
 DTEND;TZID=America/New_York:20261220T200000
 SUMMARY:Festively FLY Holiday Market 2026
@@ -3069,7 +2962,7 @@ CATEGORIES:Event,Seasonal,Special Event
 END:VEVENT
 BEGIN:VEVENT
 UID:4172d219e34b74f906c5d44200158f8e6b84f36b@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261220T120000
 DTEND;TZID=America/New_York:20261220T180000
 SUMMARY:Winter Solstice Celebration & Holiday Marketplace (Vendor App)
@@ -3088,7 +2981,7 @@ URL:https://www.eventbrite.com/e/winter-solstice-celebration-holiday-market
 END:VEVENT
 BEGIN:VEVENT
 UID:f4ba73a5c292a37c11b386d9f0e859d3013640ba@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261220T130000
 DTEND;TZID=America/New_York:20261220T150000
 SUMMARY:Sis Walks & Talks
@@ -3108,7 +3001,7 @@ URL:https://www.eventbrite.com/e/sis-walks-talks-tickets-2006048365663
 END:VEVENT
 BEGIN:VEVENT
 UID:08634ba9aa9295497c33c76bf086b7e6e71aa94b@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261220T150000
 DTEND;TZID=America/New_York:20261220T173000
 SUMMARY:Winter Solstice Celebration
@@ -3127,7 +3020,7 @@ URL:https://www.glenfoerd.org/events/2026/12/20/winter-solstice-celebration
 END:VEVENT
 BEGIN:VEVENT
 UID:ba4494b2ca1971845098acfa14813f27a3a22f18@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261220T173000
 DTEND;TZID=America/New_York:20261220T193000
 SUMMARY:GROUNDED: A Plant Make & Take Experience
@@ -3147,7 +3040,7 @@ URL:https://www.eventbrite.com/e/grounded-a-plant-make-take-experience-tick
 END:VEVENT
 BEGIN:VEVENT
 UID:47f4dd2d195d8b234bb18a312ef2347f1783cd78@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261220T173000
 DTEND;TZID=America/New_York:20261220T190000
 SUMMARY:Eco-Mindfulness & (Re)Wilding – 2 Part Season
@@ -3173,7 +3066,7 @@ URL:https://secure.qgiv.com/for/volinteres/event/emarw2psebd20j23/?utm_id=9
 END:VEVENT
 BEGIN:VEVENT
 UID:667d543492b46995f3c8fcf6583d0a3b98b699ef@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261221T070000
 DTEND;TZID=America/New_York:20261221T080000
 SUMMARY:Morning Wellness Walks at Awbury
@@ -3192,7 +3085,7 @@ URL:https://awbury.org/events-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:b53ca7e9a6d3bf92d0a94c764eb15c9a1afda233@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261221T100000
 DTEND;TZID=America/New_York:20261221T160000
 SUMMARY:SNAP Benefit Application Support w/ PHAN
@@ -3211,7 +3104,7 @@ URL:https://nkcdc.org/event/snap-benefit-application-support-w-phan/2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:63d4f5a65143df5852c35bfd8ba2b2e94af6b42c@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261221T140000
 DTEND;TZID=America/New_York:20261221T153000
 SUMMARY:EKNA General Meeting
@@ -3231,7 +3124,7 @@ CATEGORIES:Civic Association Meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:f508b28969c76de8b52e2a9e578e99da780fb0db@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261221T160000
 DTEND;TZID=America/New_York:20261221T210000
 SUMMARY:Holiday Cabins at Harper’s Garden
@@ -3250,7 +3143,7 @@ URL:https://www.harpersgardenphilly.com/holiday-cabins
 END:VEVENT
 BEGIN:VEVENT
 UID:eb88cb2dcdedf1593d50e62858144eef927df064@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261221T163000
 DTEND;TZID=America/New_York:20261221T183000
 SUMMARY:Walking Into Winter Solstice and Campfire
@@ -3274,7 +3167,7 @@ URL:https://www.facebook.com/events/1616915719970046/?acontext=%7B%22event_
 END:VEVENT
 BEGIN:VEVENT
 UID:ed8a3a39ece751c326f6ff513f96a5d278d5924d@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261221T190000
 DTEND;TZID=America/New_York:20261221T210000
 SUMMARY:This Is The Week That Is
@@ -3292,7 +3185,7 @@ CATEGORIES:Arts & Culture,Arts & Performance
 END:VEVENT
 BEGIN:VEVENT
 UID:adda51c89475dad9ee3206e0b63e89cff8047082@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261221T190000
 DTEND;TZID=America/New_York:20261221T220000
 SUMMARY:Makers Monday
@@ -3311,7 +3204,7 @@ URL:https://www.eventbrite.com/e/makers-monday-tickets-1978496111128
 END:VEVENT
 BEGIN:VEVENT
 UID:acabc68ca59b5d66df6aa38212c0a899c7057a4d@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Made in Philadelphia Holiday Market
@@ -3331,7 +3224,7 @@ CATEGORIES:Event,Events,Family,Family Activities,family and kid friendly,Fa
 END:VEVENT
 BEGIN:VEVENT
 UID:313ec50277eaeb52e9c3a9896aa0c368dfb9fb71@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261222T100000
 DTEND;TZID=America/New_York:20261222T113000
 SUMMARY:Holiday Tour: Love your Landmark
@@ -3352,10 +3245,10 @@ URL:https://www.eventbrite.com/e/holiday-tour-love-your-landmark-tickets-20
 END:VEVENT
 BEGIN:VEVENT
 UID:967cee1edf591ce4a7ade4c89b151892480778e5@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261222T100000
 DTEND;TZID=America/New_York:20261222T150000
-SUMMARY:Holiday Garden Railway at Morris Arboretum (daily through Dec 22)
+SUMMARY:Holiday Garden Railway at Morris Arboretum (daily through Dec 23)
 DESCRIPTION:Make your holiday even more magical with a visit to the Holiday
   Garden Railway\, as it is transformed for the season with thousands of tw
  inkling lights! See the enchanting rail cars in a festive wonderland of li
@@ -3370,7 +3263,7 @@ URL:https://www.morrisarboretum.org/see-do/events/holiday-garden-railway
 END:VEVENT
 BEGIN:VEVENT
 UID:738e18b1d6652db4c8c86abfcc4772b95537f922@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261222T183000
 DTEND;TZID=America/New_York:20261222T200000
 SUMMARY:December Full Moonlight Wellness Walk
@@ -3385,7 +3278,7 @@ CATEGORIES:Family Fun,Membership,Wellness
 END:VEVENT
 BEGIN:VEVENT
 UID:cba911f971ee5ec613f60c18c819e3e94295736f@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261223T090000
 DTEND;TZID=America/New_York:20261223T120000
 SUMMARY:Wednesday Volunteer Service Day
@@ -3405,7 +3298,7 @@ URL:https://fow.org/event/wednesday-volunteer-service-day-12-23-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:d65720bfc2dad0064b4d497f39e5287eff2d9b51@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261223T100000
 DTEND;TZID=America/New_York:20261223T180000
 SUMMARY:Free art show- Big Talent\, Small Works 10th Annual Sales Exhibitio
@@ -3427,7 +3320,7 @@ CATEGORIES:Art,Art Exhibitions,Arts & Culture,Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:2b405a8817fd6e45a65a9ce6c09bad2dbf33b6d5@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261223T120000
 DTEND;TZID=America/New_York:20261223T170000
 SUMMARY:Blend Your Own Adventure: Holiday Edition
@@ -3448,7 +3341,7 @@ CATEGORIES:Classes & Workshops
 END:VEVENT
 BEGIN:VEVENT
 UID:0e467cc1f0ec830b5cf90edf8696e5046863385e@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261223T150000
 DTEND;TZID=America/New_York:20261223T160000
 SUMMARY:Textile Arts Workshop: Mending Knitwear
@@ -3467,7 +3360,7 @@ URL:https://libwww.freelibrary.org/calendar/event/183406
 END:VEVENT
 BEGIN:VEVENT
 UID:51f14967ed77e96c76d65cce11046396b6c3904b@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261223T190000
 DTEND;TZID=America/New_York:20261223T210000
 SUMMARY:Full Moon Hike
@@ -3489,7 +3382,7 @@ URL:https://tylerarboretum.ticketapp.org/portal/product/28/event/66386338-3
 END:VEVENT
 BEGIN:VEVENT
 UID:f0c4aa25b76acf79ed611a834f2e7baea786da86@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261224T100000
 DTEND;TZID=America/New_York:20261224T160000
 SUMMARY:SNAP Benefit Application Support w/ PHAN
@@ -3508,7 +3401,7 @@ URL:https://nkcdc.org/event/snap-benefit-application-support-w-phan/2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:cfcecafb68da59d6ff2e835fc30c611fa45714e3@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261224T100000
 DTEND;TZID=America/New_York:20261224T113000
 SUMMARY:Guided Tour of Fairmount Water Works
@@ -3525,7 +3418,7 @@ URL:https://www.eventbrite.com/e/guided-tour-of-fairmount-water-works-ticke
 END:VEVENT
 BEGIN:VEVENT
 UID:cfc593a3288981571cc4168e13ec601158551aaa@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261224T143000
 DTEND;TZID=America/New_York:20261224T160000
 SUMMARY:ORCA General Meeting
@@ -3544,7 +3437,7 @@ CATEGORIES:Civic Association Meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:76ebc0db4f12d3e3e1d9023df6dff10c51ba10c3@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261224T190000
 DTEND;TZID=America/New_York:20261224T210000
 SUMMARY:This Is The Week That Is
@@ -3562,7 +3455,7 @@ CATEGORIES:Arts & Culture,Arts & Performance
 END:VEVENT
 BEGIN:VEVENT
 UID:911753a366a9497c3f7cae0edd7c4cdbefd7b36f@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Made in Philadelphia Holiday Market
@@ -3582,7 +3475,7 @@ CATEGORIES:Event,Events,Family,Family Activities,family and kid friendly,Fa
 END:VEVENT
 BEGIN:VEVENT
 UID:7790fa38afc0987c3cd2f165688eafb12a28d109@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261225T140000
 DTEND;TZID=America/New_York:20261225T160000
 SUMMARY:Cure Violence Kensington Friday Drop-In Hours
@@ -3604,7 +3497,7 @@ CATEGORIES:Kensington Engagement Center
 END:VEVENT
 BEGIN:VEVENT
 UID:8156027e207cf6a2bd398d3dc979293cb5292fb6@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261226T100000
 DTEND;TZID=America/New_York:20261226T180000
 SUMMARY:Free art show- Big Talent\, Small Works 10th Annual Sales Exhibitio
@@ -3626,7 +3519,7 @@ CATEGORIES:Art,Art Exhibitions,Arts & Culture,Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:ee46285e4b42da4926e029cd8a08ae60d1363fb8@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261226T130000
 DTEND;TZID=America/New_York:20261226T150000
 SUMMARY:FREE EVENT! Kwanzaa Celebration – All Welcome
@@ -3647,7 +3540,7 @@ URL:https://www.phillygoatproject.org/event-details/free-event-kwanzaa-cele
 END:VEVENT
 BEGIN:VEVENT
 UID:ba728c7f8ebfdb6821a4306e39d71654b244997f@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261226T130000
 DTEND;TZID=America/New_York:20261226T140000
 SUMMARY:Crochet Club: Sisters Interacting Through Stitches
@@ -3664,7 +3557,7 @@ URL:https://libwww.freelibrary.org/calendar/event/187151
 END:VEVENT
 BEGIN:VEVENT
 UID:28f4e3c57fc7ebfff0115d477c90bee2eaf551fe@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T210000
 SUMMARY:Holiday Cabins at Harper’s Garden
@@ -3683,7 +3576,7 @@ URL:https://www.harpersgardenphilly.com/holiday-cabins
 END:VEVENT
 BEGIN:VEVENT
 UID:d4169343be419c35e81f8663a0dfff3e7af88e40@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261227T090000
 DTEND;TZID=America/New_York:20261227T120000
 SUMMARY:Sunday Volunteer Service Day
@@ -3703,7 +3596,7 @@ URL:https://fow.org/event/sunday-volunteer-service-day-12-27-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:d988c45ee30aa6423eeafc465b6da4890bbd308d@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261227T100000
 DTEND;TZID=America/New_York:20261227T180000
 SUMMARY:Free art show- Big Talent\, Small Works 10th Annual Sales Exhibitio
@@ -3725,7 +3618,7 @@ CATEGORIES:Art,Art Exhibitions,Arts & Culture,Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:e294be224ee8735821830bd57d177a16b108fefb@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261227T103000
 DTEND;TZID=America/New_York:20261227T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -3743,7 +3636,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:2a181c697ba909ae861795b299e4463ce6bfd532@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261227T120000
 DTEND;TZID=America/New_York:20261227T160000
 SUMMARY:Winter Motherland: A Kwanzaa Creative Meet & Greet
@@ -3763,7 +3656,7 @@ URL:https://www.eventbrite.com/e/winter-motherland-a-kwanzaa-creative-meet-
 END:VEVENT
 BEGIN:VEVENT
 UID:5ff2748168c6b90c1eb9647c6f1b69821e162296@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261227T153000
 DTEND;TZID=America/New_York:20261227T200000
 SUMMARY:Germantown Jazz Festival: Winter Jazz Warm-Up
@@ -3784,7 +3677,7 @@ CATEGORIES:Art,Arts & Performance
 END:VEVENT
 BEGIN:VEVENT
 UID:59ba226c68bce990f3932c99ab1aeabf54c6fc2b@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Made in Philadelphia Holiday Market
@@ -3804,7 +3697,7 @@ CATEGORIES:Event,Events,Family,Family Activities,family and kid friendly,Fa
 END:VEVENT
 BEGIN:VEVENT
 UID:ba4882e26ecbd4cae84424ed8bcf7d1db3a8147c@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261228T070000
 DTEND;TZID=America/New_York:20261228T080000
 SUMMARY:Morning Wellness Walks at Awbury
@@ -3823,7 +3716,7 @@ URL:https://awbury.org/events-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:7f388fd14a47c1d383d818bb3e8a175a350c793d@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261228T100000
 DTEND;TZID=America/New_York:20261228T170000
 SUMMARY:Holiday Week | December 28
@@ -3843,7 +3736,7 @@ CATEGORIES:Art Exhibitions
 END:VEVENT
 BEGIN:VEVENT
 UID:e5091ccbe05ade343029ac8acb02f8f5c8b9446d@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261228T140000
 DTEND;TZID=America/New_York:20261228T150000
 SUMMARY:Adult Green Thumb Club
@@ -3856,7 +3749,7 @@ URL:https://libwww.freelibrary.org/calendar/event/187233
 END:VEVENT
 BEGIN:VEVENT
 UID:8383c7d2bdc6cf7f4dc4d7e86d34136a57d5df42@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261229T120000
 DTEND;TZID=America/New_York:20261229T160000
 SUMMARY:Mobile Constituent Services with State Rep Regina Young
@@ -3876,7 +3769,7 @@ URL:https://libwww.freelibrary.org/calendar/event/181684
 END:VEVENT
 BEGIN:VEVENT
 UID:286393ccbf3ae572d72c66b6abbb55fe59220a99@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261230T090000
 DTEND;TZID=America/New_York:20261230T120000
 SUMMARY:Wednesday Volunteer Service Day
@@ -3895,7 +3788,7 @@ URL:https://fow.org/event/wednesday-volunteer-service-day-12-30-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:d107a84cf979c2114acfbe092222bc6b3532398a@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261230T100000
 DTEND;TZID=America/New_York:20261230T180000
 SUMMARY:Free art show- Big Talent\, Small Works 10th Annual Sales Exhibitio
@@ -3917,7 +3810,7 @@ CATEGORIES:Art,Art Exhibitions,Arts & Culture,Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:663a6ef162f74599824dc7bcbed09a6c3e2a3bb7@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261230T103000
 DTEND;TZID=America/New_York:20261230T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -3935,7 +3828,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:efde2c2b9e160e6ae4aebc491f6bf68373992463@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261230T120000
 DTEND;TZID=America/New_York:20261230T130000
 SUMMARY:Wednesday Walk Abouts
@@ -3952,7 +3845,7 @@ URL:https://www.eventbrite.com/e/wednesday-walk-abouts-tickets-200692770278
 END:VEVENT
 BEGIN:VEVENT
 UID:7947e475df653a6f5a2810d853c27cc220690071@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261230T130000
 DTEND;TZID=America/New_York:20261230T140000
 SUMMARY:Animal Champions
@@ -3968,7 +3861,7 @@ URL:https://libwww.freelibrary.org/calendar/event/187338
 END:VEVENT
 BEGIN:VEVENT
 UID:e943e7503fd0333366ac693b57ce921eb0d47851@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261230T140000
 DTEND;TZID=America/New_York:20261230T150000
 SUMMARY:Succulent Workshop for Teens and Tweens
@@ -3989,7 +3882,7 @@ URL:https://www.eventbrite.com/e/succulent-workshop-for-teens-and-tweens-ti
 END:VEVENT
 BEGIN:VEVENT
 UID:fa503bcfeac838ab2e34831454862dd24f374017@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261230T150000
 DTEND;TZID=America/New_York:20261230T200000
 SUMMARY:Kwanzaa Celebration: Nia A Celebration of Purpose
@@ -4009,7 +3902,7 @@ URL:https://www.eventbrite.com/e/kwanzaa-celebration-nia-a-celebration-of-p
 END:VEVENT
 BEGIN:VEVENT
 UID:d898588535dcfbe4ed3d505eb07c6868993f2e8e@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Made in Philadelphia Holiday Market
@@ -4029,7 +3922,7 @@ CATEGORIES:Event,Events,Family,Family Activities,family and kid friendly,Fa
 END:VEVENT
 BEGIN:VEVENT
 UID:499f83e26dd9d3c15f8f978ac472a3772c302a1b@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261231T100000
 DTEND;TZID=America/New_York:20261231T200000
 SUMMARY:New Year’s Eve\, Steeped.
@@ -4049,7 +3942,7 @@ CATEGORIES:Food & Drink
 END:VEVENT
 BEGIN:VEVENT
 UID:7bedebe1315af02e3c63a7d17cfc85f593814fd6@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261231T100000
 DTEND;TZID=America/New_York:20261231T110000
 SUMMARY:Community Care with Southwest CDC
@@ -4069,7 +3962,7 @@ URL:https://libwww.freelibrary.org/calendar/event/187133
 END:VEVENT
 BEGIN:VEVENT
 UID:8d20df16be43421cce82abe5d6da681cb04637d3@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T210000
 SUMMARY:Holiday Cabins at Harper’s Garden
@@ -4088,7 +3981,7 @@ URL:https://www.harpersgardenphilly.com/holiday-cabins
 END:VEVENT
 BEGIN:VEVENT
 UID:9aec607f9a31797e36405eecc68f2f43ad98a674@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:New Year’s Day 2027 at Tattooed Mom
@@ -4107,7 +4000,7 @@ URL:https://www.tattooedmomphilly.com/event/new-years-day-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:8ea1394cd0c165e9a65c05e4317d259d6799abe3@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270101T130000
 DTEND;TZID=America/New_York:20270101T140000
 SUMMARY:1/1 @ 1 Walk at the Wissahickon with Philly Goat Project
@@ -4127,7 +4020,7 @@ URL:https://www.phillygoatproject.org/event-details/1-1-1-walk-at-the-wissa
 END:VEVENT
 BEGIN:VEVENT
 UID:84c204bdbdfa19f5fe7d97c875e035ef49366343@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T100000
 SUMMARY:New Year’s Resolution Nature Walk at John Heinz
@@ -4145,7 +4038,7 @@ URL:https://www.facebook.com/events/4114903785469766/?acontext=%7B%22event_
 END:VEVENT
 BEGIN:VEVENT
 UID:07ba4050694f774f03d33585cd2587b6933224d2@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270102T110000
 DTEND;TZID=America/New_York:20270102T120000
 SUMMARY:Guided Hike
@@ -4162,7 +4055,7 @@ CATEGORIES:Family-friendly,Free,Hike
 END:VEVENT
 BEGIN:VEVENT
 UID:c54f53fdbc73f0d8f83bf14bb8bedb2439d429e0@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270102T110000
 DTEND;TZID=America/New_York:20270102T120000
 SUMMARY:Story Time with Fairmount Water Works
@@ -4182,7 +4075,7 @@ URL:https://www.eventbrite.com/e/story-time-with-fairmount-water-works-tick
 END:VEVENT
 BEGIN:VEVENT
 UID:391cc45f571215927ff1908647c60f59a17f5599@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270102T140000
 DTEND;TZID=America/New_York:20270102T150000
 SUMMARY:Art of Alchemy Self-Guided Visit
@@ -4198,7 +4091,7 @@ URL:https://www.eventbrite.com/e/art-of-alchemy-self-guided-visit-registrat
 END:VEVENT
 BEGIN:VEVENT
 UID:7787c703989b478e484cbf20cbbf5289e28b0830@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270103T103000
 DTEND;TZID=America/New_York:20270103T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -4216,7 +4109,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:bb1c1af4e0c82bf693b4109d5f637317bea0c4e4@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270103T140000
 DTEND;TZID=America/New_York:20270103T160000
 SUMMARY:January Cobbs Creek Park Trash Clean Up
@@ -4236,7 +4129,7 @@ URL:https://phillymycoclub.com/event/january-cobbs-creek-park-trash-clean-u
 END:VEVENT
 BEGIN:VEVENT
 UID:8c46a7d0cf9c5869c0a6e86d5d06c613f82ae3d0@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270104T070000
 DTEND;TZID=America/New_York:20270104T080000
 SUMMARY:Morning Wellness Walks at Awbury
@@ -4255,7 +4148,7 @@ URL:https://awbury.org/events-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:3f22021e5bc1427e992c946b70af587bd714c6ea@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270104T080000
 DTEND;TZID=America/New_York:20270104T150000
 SUMMARY:Day-Off Camp
@@ -4274,8 +4167,28 @@ URL:https://schuylkillcenter.org/event/day-off-camp-29/
 CATEGORIES:Children,Day Off Camp
 END:VEVENT
 BEGIN:VEVENT
+UID:5ab0dfe01056d49601c4530a61f76e1ef4b15ebc@gridphilly.com
+DTSTAMP:20261223T061532Z
+DTSTART;TZID=America/New_York:20270105T093000
+DTEND;TZID=America/New_York:20270105T110000
+SUMMARY:Sprouts
+LOCATION:The Schuylkill Center for Environmental Education\, 8480 Hagy’s 
+ Mill Road\, Philadelphia\, PA\, 19128\, United States
+DESCRIPTION:Together with a favorite grown-up\, Sprouts discover and explor
+ e the wonders of nature through sensory focused classes. This program for 
+ little ones 18 months to 3 years and features walks\, art\, music and stor
+ ies as part of the hands-on\, emergent learning approach beloved in our Na
+ ture Preschool. It is a great way for your child to grow their roots in na
+ ture-based learning.\n\nOur Sprouts class is welcoming the winter season w
+ ith a cozy new routine.\n\nWe’ll begin indoors in a warm\, Nature Presch
+ ool…\n\nEvent website: https://schuylkillcenter.org/event/sprouts-178/\n
+ \nListing: https://gridphilly.com/event/sprouts-163/
+URL:https://schuylkillcenter.org/event/sprouts-178/
+CATEGORIES:Children
+END:VEVENT
+BEGIN:VEVENT
 UID:58cb8d1af318e18af57b7a7b2397b89a31251ef3@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270105T110000
 DTEND;TZID=America/New_York:20270105T120000
 SUMMARY:Forest Friends Story Hour
@@ -4292,7 +4205,7 @@ URL:https://www.eventbrite.com/e/forest-friends-story-hour-tickets-20067314
 END:VEVENT
 BEGIN:VEVENT
 UID:b689e1cd1fc8ed1636462d6459bbfaf83a8319ac@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270105T160000
 DTEND;TZID=America/New_York:20270105T210000
 SUMMARY:Holiday Cabins at Harper’s Garden
@@ -4311,7 +4224,7 @@ URL:https://www.harpersgardenphilly.com/holiday-cabins
 END:VEVENT
 BEGIN:VEVENT
 UID:56da02ec6fb5abfcbff1add202f698757e64518c@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270105T180000
 DTEND;TZID=America/New_York:20270105T200000
 SUMMARY:Author Event: Dr. Karabi Acharya on Multitudes
@@ -4332,7 +4245,7 @@ URL:https://www.eventbrite.com/e/author-event-dr-karabi-acharya-on-multitud
 END:VEVENT
 BEGIN:VEVENT
 UID:8e220cf2b2b0ed96621742ff0106ec04b08eba74@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270106T100000
 DTEND;TZID=America/New_York:20270106T180000
 SUMMARY:One Day Styrofoam Collection at Shift
@@ -4351,7 +4264,7 @@ URL:https://mainlineshift.com/event/styrofoam-collection/
 END:VEVENT
 BEGIN:VEVENT
 UID:c175f6cf6b7506e931e227ae1cc021eea1ab650e@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270106T100000
 DTEND;TZID=America/New_York:20270106T130000
 SUMMARY:Ecological Landscape Design
@@ -4371,7 +4284,7 @@ URL:https://tickets.mtcubacenter.org/webstore/shop/viewItems.aspx?cg=ga&c=C
 END:VEVENT
 BEGIN:VEVENT
 UID:c7058de60286496efcd56719543e82457ff91db5@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270106T103000
 DTEND;TZID=America/New_York:20270106T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -4389,7 +4302,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:31aad3ba34337b1fde4d7bc9ae795c0a5471edf0@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270106T180000
 DTEND;TZID=America/New_York:20270106T190000
 SUMMARY:Nature Hour: What Does It Mean to Love a Forest?
@@ -4408,7 +4321,7 @@ URL:https://www.eventbrite.com/e/nature-hour-what-does-it-mean-to-love-a-fo
 END:VEVENT
 BEGIN:VEVENT
 UID:b1c613e2e8127ae81b4f4c5d974f8ca0367b7770@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T193000
 SUMMARY:Outdoors Online: Winter Warriors
@@ -4427,7 +4340,7 @@ CATEGORIES:explore the natural world,general,virtual events
 END:VEVENT
 BEGIN:VEVENT
 UID:3b8ca8e6d1e3c69669fb52092738243d895e01f0@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270107T090000
 DTEND;TZID=America/New_York:20270107T113000
 SUMMARY:Volunteer – Winter Gardening
@@ -4447,8 +4360,28 @@ URL:https://www.natlands.org/event/volunteer-stoneleigh-2027-0107/
 CATEGORIES:Volunteer
 END:VEVENT
 BEGIN:VEVENT
+UID:d0958f739366ede2c4d4b8bce1777e74d174e799@gridphilly.com
+DTSTAMP:20261223T061532Z
+DTSTART;TZID=America/New_York:20270107T093000
+DTEND;TZID=America/New_York:20270107T110000
+SUMMARY:Sprouts
+LOCATION:The Schuylkill Center for Environmental Education\, 8480 Hagy’s 
+ Mill Road\, Philadelphia\, PA\, 19128\, United States
+DESCRIPTION:Together with a favorite grown-up\, Sprouts discover and explor
+ e the wonders of nature through sensory focused classes. This program for 
+ little ones 18 months to 3 years and features walks\, art\, music and stor
+ ies as part of the hands-on\, emergent learning approach beloved in our Na
+ ture Preschool. It is a great way for your child to grow their roots in na
+ ture-based learning.\n\nOur Sprouts class is welcoming the winter season w
+ ith a cozy new routine.\n\nWe’ll begin indoors in a warm\, Nature Presch
+ ool…\n\nEvent website: https://schuylkillcenter.org/event/sprouts-179/\n
+ \nListing: https://gridphilly.com/event/sprouts-164/
+URL:https://schuylkillcenter.org/event/sprouts-179/
+CATEGORIES:Children
+END:VEVENT
+BEGIN:VEVENT
 UID:3fe3b4f64b5877c6a6b63205a8db1cdca3001502@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270107T100000
 DTEND;TZID=America/New_York:20270107T110000
 SUMMARY:Community Care with Southwest CDC
@@ -4468,7 +4401,7 @@ URL:https://libwww.freelibrary.org/calendar/event/187133
 END:VEVENT
 BEGIN:VEVENT
 UID:54c8027b4435c5ca3fa3932b841fef8a2cb0ec84@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270107T130000
 DTEND;TZID=America/New_York:20270107T140000
 SUMMARY:Art of Alchemy Self-Guided Visit
@@ -4484,7 +4417,7 @@ URL:https://www.eventbrite.com/e/art-of-alchemy-self-guided-visit-registrat
 END:VEVENT
 BEGIN:VEVENT
 UID:c05a9b10f172ea9e2ff3d9dd566b34254f77343c@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270107T160000
 DTEND;TZID=America/New_York:20270107T173000
 SUMMARY:Owl Pellet Dissection and Owl Walk
@@ -4503,7 +4436,7 @@ URL:https://www.eventbrite.com/e/owl-pellet-dissection-and-owl-walk-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:18ca8b8cb9ab9c05163289c4c36838fe116f6383@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T193000
 SUMMARY:Bird Bingo with Ethan
@@ -4521,7 +4454,7 @@ URL:https://www.eventbrite.com/e/bird-bingo-with-ethan-tickets-200557373101
 END:VEVENT
 BEGIN:VEVENT
 UID:03f4e183bc1015c61195412e5add8ecc8c8a855b@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T203000
 SUMMARY:Restoring Glades\, Grasslands\, and Gardens (Online)
@@ -4540,7 +4473,7 @@ URL:https://tickets.mtcubacenter.org/webstore/shop/viewItems.aspx?cg=ga&c=G
 END:VEVENT
 BEGIN:VEVENT
 UID:2a8faa539ce69e30efb004ffd7d3d7fb9ed508e0@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270108T100000
 DTEND;TZID=America/New_York:20270108T110000
 SUMMARY:Project FeederWatch
@@ -4557,7 +4490,7 @@ URL:https://www.eventbrite.com/e/project-feederwatch-tickets-2006737018442
 END:VEVENT
 BEGIN:VEVENT
 UID:6aa12010f47d90d7f11c2f97fcc5102a8ae75854@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270108T110000
 DTEND;TZID=America/New_York:20270108T120000
 SUMMARY:Winter Campfire Elevenses
@@ -4578,7 +4511,7 @@ URL:https://www.eventbrite.com/e/winter-campfire-elevenses-tickets-20067301
 END:VEVENT
 BEGIN:VEVENT
 UID:33ee25e29a6aaae29ecc077a6af1c6d5dd80bd6f@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270108T170000
 DTEND;TZID=America/New_York:20270108T200000
 SUMMARY:Fridays After 5 – Through Your Eyes
@@ -4599,7 +4532,7 @@ CATEGORIES:Music
 END:VEVENT
 BEGIN:VEVENT
 UID:04a3c3186f308e4d6278206e30433d1943515987@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270108T170000
 DTEND;TZID=America/New_York:20270108T190000
 SUMMARY:Phantastic Felting Workshop
@@ -4615,7 +4548,7 @@ URL:https://www.eventbrite.com/e/phantastic-felting-workshop-tickets-200291
 END:VEVENT
 BEGIN:VEVENT
 UID:116aa2a80fd325f46539faa940eff3fcb7e164d8@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270108T190000
 DTEND;TZID=America/New_York:20270108T200000
 SUMMARY:Virtual Nature Book Club | Night Magic
@@ -4634,7 +4567,7 @@ URL:https://www.eventbrite.com/e/virtual-nature-book-club-night-magic-ticke
 END:VEVENT
 BEGIN:VEVENT
 UID:e57f212cdf50e81b795ea92d958924e75d0b4715@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270108T190000
 DTEND;TZID=America/New_York:20270108T210000
 SUMMARY:Night Hike: Starlight Hike
@@ -4656,7 +4589,7 @@ URL:https://tylerarboretum.ticketapp.org/portal/product/88/event/62313434-3
 END:VEVENT
 BEGIN:VEVENT
 UID:28fd0db0eb82aab0c691c19bbdc92cfb39958bd6@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270109T054500
 DTEND;TZID=America/New_York:20270109T071500
 SUMMARY:Early Morning Owl Prowl
@@ -4678,7 +4611,7 @@ URL:https://tylerarboretum.ticketapp.org/portal/product/84/event/62326362-3
 END:VEVENT
 BEGIN:VEVENT
 UID:53cc5c5e84899e52cbbc7e14fc92f21e2b61a98f@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270109T100000
 DTEND;TZID=America/New_York:20270109T120000
 SUMMARY:VU PHL + Global Citizen
@@ -4698,7 +4631,7 @@ URL:https://www.eventbrite.com/e/vu-phl-global-citizen-registration-2006524
 END:VEVENT
 BEGIN:VEVENT
 UID:1e66d90280576146799e81182a3d5e6fb30be6e8@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270109T100000
 DTEND;TZID=America/New_York:20270109T130000
 SUMMARY:Native Plant Seed Swap/Share & Winter Sowing Workshop
@@ -4717,7 +4650,7 @@ URL:https://www.facebook.com/groups/phillypollinators
 END:VEVENT
 BEGIN:VEVENT
 UID:a903b10eb2728740ad75a1cee85ce0dcc219546a@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270109T110000
 DTEND;TZID=America/New_York:20270109T120000
 SUMMARY:Winter Sowing Workshop
@@ -4737,7 +4670,7 @@ URL:https://www.eventbrite.com/e/winter-sowing-workshop-tickets-20026436129
 END:VEVENT
 BEGIN:VEVENT
 UID:0ff9915299af27195bd029d5ff2689fa54e99bb0@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270109T110000
 DTEND;TZID=America/New_York:20270109T120000
 SUMMARY:Bare Naked Trees
@@ -4753,7 +4686,7 @@ URL:http://morrisarboretum.org/see-do/events/bare-naked-trees
 END:VEVENT
 BEGIN:VEVENT
 UID:26911c39e6273ccc879d9ccec5e2edc9bb023aba@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270109T130000
 DTEND;TZID=America/New_York:20270109T150000
 SUMMARY:Wildlife in Winter at The Discovery Center
@@ -4774,7 +4707,7 @@ URL:https://www.discoveryphila.org/calendar-of-events/2027/1/9/wildlife-in-
 END:VEVENT
 BEGIN:VEVENT
 UID:c4b3244322a246f307ebc6a3322acc5631427f70@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270110T103000
 DTEND;TZID=America/New_York:20270110T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -4792,7 +4725,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:6e94edaea1b31462fbaf35d31d66c30ffebf66ac@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270110T130000
 DTEND;TZID=America/New_York:20270110T143000
 SUMMARY:Winter Gardening Workshop: Native Perennial Gardening
@@ -4816,7 +4749,7 @@ CATEGORIES:Classes & Workshops,Classes and Workshops,Gardening,Gardening &
 END:VEVENT
 BEGIN:VEVENT
 UID:24413c8b7f605262c1f4da667331416eb6c87abd@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270110T160000
 DTEND;TZID=America/New_York:20270110T210000
 SUMMARY:Holiday Cabins at Harper’s Garden
@@ -4835,7 +4768,7 @@ URL:https://www.harpersgardenphilly.com/holiday-cabins
 END:VEVENT
 BEGIN:VEVENT
 UID:65e0a738e5a4349c0282a43c92727f7b62713b12@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270111T070000
 DTEND;TZID=America/New_York:20270111T080000
 SUMMARY:Morning Wellness Walks at Awbury
@@ -4853,8 +4786,28 @@ DESCRIPTION:Awbury’s 56-acre landscape tucked away in Germantown is a ser
 URL:https://awbury.org/events-calendar/
 END:VEVENT
 BEGIN:VEVENT
+UID:db245007a86cf3f9b416cd39ab019081cb52a646@gridphilly.com
+DTSTAMP:20261223T061532Z
+DTSTART;TZID=America/New_York:20270112T093000
+DTEND;TZID=America/New_York:20270112T110000
+SUMMARY:Sprouts
+LOCATION:The Schuylkill Center for Environmental Education\, 8480 Hagy’s 
+ Mill Road\, Philadelphia\, PA\, 19128\, United States
+DESCRIPTION:Together with a favorite grown-up\, Sprouts discover and explor
+ e the wonders of nature through sensory focused classes. This program for 
+ little ones 18 months to 3 years and features walks\, art\, music and stor
+ ies as part of the hands-on\, emergent learning approach beloved in our Na
+ ture Preschool. It is a great way for your child to grow their roots in na
+ ture-based learning.\n\nOur Sprouts class is welcoming the winter season w
+ ith a cozy new routine.\n\nWe’ll begin indoors in a warm\, Nature Presch
+ ool…\n\nEvent website: https://schuylkillcenter.org/event/sprouts-180/\n
+ \nListing: https://gridphilly.com/event/sprouts-165/
+URL:https://schuylkillcenter.org/event/sprouts-180/
+CATEGORIES:Children
+END:VEVENT
+BEGIN:VEVENT
 UID:4f221bcf62ca560d7f663f1e7e8bf5503598b768@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270112T130000
 DTEND;TZID=America/New_York:20270112T153000
 SUMMARY:Winter Book Walk and Talk (rain date)
@@ -4874,7 +4827,7 @@ URL:https://fow.org/event/winter-book-walk-and-talk-rain-date/
 END:VEVENT
 BEGIN:VEVENT
 UID:be64670819f60ae3a142ec0848eb56ac1aa55c75@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270113T080000
 DTEND;TZID=America/New_York:20270113T170000
 SUMMARY:Venice Island Performing Arts Center’s Silent Book Club
@@ -4892,7 +4845,7 @@ CATEGORIES:Community Meetup,Free,Free Community Events,Social
 END:VEVENT
 BEGIN:VEVENT
 UID:e5e6ef1111342fdf9d6d179c378569d7694a3217@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270113T090000
 DTEND;TZID=America/New_York:20270113T170000
 SUMMARY:Art & Connect: Inspired by Nature Exhibit (Final Day)
@@ -4913,7 +4866,7 @@ CATEGORIES:arts & entertainment,general,NextGen
 END:VEVENT
 BEGIN:VEVENT
 UID:adad33714c7a0da0326d37f9a431305fb68b184f@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270113T103000
 DTEND;TZID=America/New_York:20270113T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -4931,7 +4884,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:d9b2104c589af6ef04c6b96c54378ccf22675a10@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270113T110000
 DTEND;TZID=America/New_York:20270113T121500
 SUMMARY:Nature in the Moment – 2-Part Series
@@ -4950,7 +4903,7 @@ URL:https://www.facebook.com/events/1090382487394409
 END:VEVENT
 BEGIN:VEVENT
 UID:5627ac7742b6c209d901d7e00a20dd74c164e0da@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270113T180000
 DTEND;TZID=America/New_York:20270113T200000
 SUMMARY:Venice Island Performing Arts Center’s Silent Book Club
@@ -4968,7 +4921,7 @@ CATEGORIES:Community Meetup,Free,Free Community Events,Social
 END:VEVENT
 BEGIN:VEVENT
 UID:948d634f689b16c11bed6043c84bd3ecf1d8d881@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270113T190000
 DTEND;TZID=America/New_York:20270113T210000
 SUMMARY:INTENSIVE SCREENWRITING WORKSHOP
@@ -4983,8 +4936,28 @@ URL:https://siftmedia215.org/intensive-screenwriting-workshop/
 CATEGORIES:Classes & Workshops,Clean-ups,Film,Food & Drink
 END:VEVENT
 BEGIN:VEVENT
+UID:817e65d8fe0540c099f2eaf1e3b7545d2a5c0c0c@gridphilly.com
+DTSTAMP:20261223T061532Z
+DTSTART;TZID=America/New_York:20270114T093000
+DTEND;TZID=America/New_York:20270114T110000
+SUMMARY:Sprouts
+LOCATION:The Schuylkill Center for Environmental Education\, 8480 Hagy’s 
+ Mill Road\, Philadelphia\, PA\, 19128\, United States
+DESCRIPTION:Together with a favorite grown-up\, Sprouts discover and explor
+ e the wonders of nature through sensory focused classes. This program for 
+ little ones 18 months to 3 years and features walks\, art\, music and stor
+ ies as part of the hands-on\, emergent learning approach beloved in our Na
+ ture Preschool. It is a great way for your child to grow their roots in na
+ ture-based learning.\n\nOur Sprouts class is welcoming the winter season w
+ ith a cozy new routine.\n\nWe’ll begin indoors in a warm\, Nature Presch
+ ool…\n\nEvent website: https://schuylkillcenter.org/event/sprouts-181/\n
+ \nListing: https://gridphilly.com/event/sprouts-166/
+URL:https://schuylkillcenter.org/event/sprouts-181/
+CATEGORIES:Children
+END:VEVENT
+BEGIN:VEVENT
 UID:3a2048d7794d0495c833af786b46f52b9936814b@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270114T100000
 DTEND;TZID=America/New_York:20270114T110000
 SUMMARY:Community Care with Southwest CDC
@@ -5004,7 +4977,7 @@ URL:https://libwww.freelibrary.org/calendar/event/187133
 END:VEVENT
 BEGIN:VEVENT
 UID:0d0d510e6d3136986b84b4ca446b2563da82fd87@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270115T080000
 DTEND;TZID=America/New_York:20270115T150000
 SUMMARY:Day-Off Camp
@@ -5024,7 +4997,7 @@ CATEGORIES:Children,Day Off Camp
 END:VEVENT
 BEGIN:VEVENT
 UID:41b0770df97721d37fc3625352d0796aeaab4863@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270115T100000
 DTEND;TZID=America/New_York:20270115T120000
 SUMMARY:Nature Photography
@@ -5044,7 +5017,7 @@ URL:https://tickets.mtcubacenter.org/webstore/shop/viewItems.aspx?cg=ga&c=A
 END:VEVENT
 BEGIN:VEVENT
 UID:d7be2a60e91aaf541cf8f845640f639983b5a171@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270115T183000
 DTEND;TZID=America/New_York:20270115T200000
 SUMMARY:Kundalini Illumination
@@ -5064,7 +5037,7 @@ CATEGORIES:Classes & Workshops,Community Meetup,Health & Wellness,Special E
 END:VEVENT
 BEGIN:VEVENT
 UID:76df1d7c2a218ad65339903656fce21ac6e29f64@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270116T080000
 DTEND;TZID=America/New_York:20270116T190000
 SUMMARY:Harriett’s presents PHILLY IN DC: A Day Trip
@@ -5085,7 +5058,7 @@ URL:https://www.eventbrite.com/e/harrietts-presents-philly-in-dc-a-day-trip
 END:VEVENT
 BEGIN:VEVENT
 UID:a4278ea0054196503a4d6b54ef78d9c3cc2be071@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270116T100000
 DTEND;TZID=America/New_York:20270116T113000
 SUMMARY:Nature Heals Sound Bath with Cricket
@@ -5100,7 +5073,7 @@ URL:https://www.facebook.com/events/1564044775207600/1641265310818879/
 END:VEVENT
 BEGIN:VEVENT
 UID:ad143d7a51f8a6b26769fc499b9217c4bb920236@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270116T100000
 DTEND;TZID=America/New_York:20270116T120000
 SUMMARY:Nature Knits Workshop – 3 Part Series
@@ -5118,7 +5091,7 @@ URL:https://www.facebook.com/events/1580689723855714/1654405129817506/
 END:VEVENT
 BEGIN:VEVENT
 UID:82a8a96e6c395f158d87aadd78dc1ada56e19435@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270116T100000
 DTEND;TZID=America/New_York:20270116T120000
 SUMMARY:Restoration Workday
@@ -5138,7 +5111,7 @@ CATEGORIES:Free,Volunteer
 END:VEVENT
 BEGIN:VEVENT
 UID:079af2fa104df630b7ee25975219a2e38a14ee1e@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270116T100000
 DTEND;TZID=America/New_York:20270116T120000
 SUMMARY:Winter Seed Sowing Workshop
@@ -5157,7 +5130,7 @@ URL:https://www.facebook.com/events/1188758170156100/1188758173489433/?acti
 END:VEVENT
 BEGIN:VEVENT
 UID:36fde4764972d2d986379bf2c282cc0874e07224@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270116T120000
 DTEND;TZID=America/New_York:20270116T150000
 SUMMARY:Philly Goat Project Christmas Tree Cycle
@@ -5175,7 +5148,7 @@ URL:https://www.instagram.com/p/DhAsYUTRp-_/
 END:VEVENT
 BEGIN:VEVENT
 UID:1e7145f5a1b74ba8999d216f018cb016952542d3@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270116T130000
 DTEND;TZID=America/New_York:20270116T150000
 SUMMARY:How to Draw Raptors
@@ -5195,7 +5168,7 @@ URL:https://tickets.mtcubacenter.org/webstore/shop/viewItems.aspx?cg=ga&c=A
 END:VEVENT
 BEGIN:VEVENT
 UID:678014c53a10f3321a06e652dadffa8df1319dbb@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270117T103000
 DTEND;TZID=America/New_York:20270117T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -5213,7 +5186,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:5e87a8b8216dd0b7ff5e9b490da12cfeafc39578@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270117T110000
 DTEND;TZID=America/New_York:20270117T130000
 SUMMARY:The Philly Coffee Tour – FAIRMOUNT
@@ -5234,7 +5207,7 @@ URL:https://www.eventbrite.com/e/the-philly-coffee-tour-fairmount-tickets-2
 END:VEVENT
 BEGIN:VEVENT
 UID:ccab54d9af048ae3d8b6a918c3b6d28584be31f2@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270118T070000
 DTEND;TZID=America/New_York:20270118T080000
 SUMMARY:Morning Wellness Walks at Awbury
@@ -5253,7 +5226,7 @@ URL:https://awbury.org/events-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:7cee9f6c75e1cfdf42d52ccd6a102a4647991db9@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270118T080000
 DTEND;TZID=America/New_York:20270118T150000
 SUMMARY:Day-Off Camp
@@ -5273,7 +5246,7 @@ CATEGORIES:Children,Day Off Camp
 END:VEVENT
 BEGIN:VEVENT
 UID:767e99f4d461ced866dbe23c84a312e951f343b3@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270118T090000
 DTEND;TZID=America/New_York:20270118T120000
 SUMMARY:Martin Luther King Jr. Volunteer Day of Service
@@ -5295,7 +5268,7 @@ CATEGORIES:Event
 END:VEVENT
 BEGIN:VEVENT
 UID:62702197ec4f324fcb82680ae75bd0ccb2f74b7b@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270118T110000
 DTEND;TZID=America/New_York:20270118T133000
 SUMMARY:MLK Day of Service
@@ -5315,7 +5288,7 @@ CATEGORIES:Free,Volunteer
 END:VEVENT
 BEGIN:VEVENT
 UID:f332c82468adba5e5bfda9e149208526dffeaa36@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270118T193000
 DTEND;TZID=America/New_York:20270118T223000
 SUMMARY:Men of Soul MLK Day Show!
@@ -5333,8 +5306,28 @@ URL:https://eventvesta.com/events/175687/t/tickets
 CATEGORIES:Music
 END:VEVENT
 BEGIN:VEVENT
+UID:2c4c3d08d7cb712fea321b825ddecf36f3706d80@gridphilly.com
+DTSTAMP:20261223T061532Z
+DTSTART;TZID=America/New_York:20270119T093000
+DTEND;TZID=America/New_York:20270119T110000
+SUMMARY:Sprouts
+LOCATION:The Schuylkill Center for Environmental Education\, 8480 Hagy’s 
+ Mill Road\, Philadelphia\, PA\, 19128\, United States
+DESCRIPTION:Together with a favorite grown-up\, Sprouts discover and explor
+ e the wonders of nature through sensory focused classes. This program for 
+ little ones 18 months to 3 years and features walks\, art\, music and stor
+ ies as part of the hands-on\, emergent learning approach beloved in our Na
+ ture Preschool. It is a great way for your child to grow their roots in na
+ ture-based learning.\n\nOur Sprouts class is welcoming the winter season w
+ ith a cozy new routine.\n\nWe’ll begin indoors in a warm\, Nature Presch
+ ool…\n\nEvent website: https://schuylkillcenter.org/event/sprouts-182/\n
+ \nListing: https://gridphilly.com/event/sprouts-167/
+URL:https://schuylkillcenter.org/event/sprouts-182/
+CATEGORIES:Children
+END:VEVENT
+BEGIN:VEVENT
 UID:728b80a4be377bd30a4997a355b484d87910412c@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270119T170000
 DTEND;TZID=America/New_York:20270119T200000
 SUMMARY:Fridays After 5 – Stitch Please!
@@ -5354,7 +5347,7 @@ CATEGORIES:Art Exhibitions
 END:VEVENT
 BEGIN:VEVENT
 UID:696ec94899cefa411e63ef4b9301164233805ca0@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270120T103000
 DTEND;TZID=America/New_York:20270120T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -5372,7 +5365,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:961bac5569ec14a6352a459afef4e8764b00d5c6@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270120T173000
 DTEND;TZID=America/New_York:20270120T190000
 SUMMARY:Crop Planning Workshop for Philly-Area Growers
@@ -5390,8 +5383,28 @@ DESCRIPTION:Wednesday\, January 20\n\n5:30–7 pm\n\nCost: Free\n\nPhiladel
 URL:https://pasa.tfaforms.net/1823
 END:VEVENT
 BEGIN:VEVENT
+UID:fa8545dcb1e981f4ab854089e4b9b25897392797@gridphilly.com
+DTSTAMP:20261223T061532Z
+DTSTART;TZID=America/New_York:20270121T093000
+DTEND;TZID=America/New_York:20270121T110000
+SUMMARY:Sprouts
+LOCATION:The Schuylkill Center for Environmental Education\, 8480 Hagy’s 
+ Mill Road\, Philadelphia\, PA\, 19128\, United States
+DESCRIPTION:Together with a favorite grown-up\, Sprouts discover and explor
+ e the wonders of nature through sensory focused classes. This program for 
+ little ones 18 months to 3 years and features walks\, art\, music and stor
+ ies as part of the hands-on\, emergent learning approach beloved in our Na
+ ture Preschool. It is a great way for your child to grow their roots in na
+ ture-based learning.\n\nOur Sprouts class is welcoming the winter season w
+ ith a cozy new routine.\n\nWe’ll begin indoors in a warm\, Nature Presch
+ ool…\n\nEvent website: https://schuylkillcenter.org/event/sprouts-183/\n
+ \nListing: https://gridphilly.com/event/sprouts-168/
+URL:https://schuylkillcenter.org/event/sprouts-183/
+CATEGORIES:Children
+END:VEVENT
+BEGIN:VEVENT
 UID:15379fefcd34d7bb29e26dbc3eb1da8c3f836286@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270121T100000
 DTEND;TZID=America/New_York:20270121T110000
 SUMMARY:Community Care with Southwest CDC
@@ -5411,7 +5424,7 @@ URL:https://libwww.freelibrary.org/calendar/event/187133
 END:VEVENT
 BEGIN:VEVENT
 UID:19959935b9bc04b337d32c2bc64188de01618049@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270123T120000
 DTEND;TZID=America/New_York:20270123T150000
 SUMMARY:Philly Goat Project Christmas Tree Cycle
@@ -5429,7 +5442,7 @@ URL:https://www.instagram.com/p/DhAsYUTRp-_/
 END:VEVENT
 BEGIN:VEVENT
 UID:442a0cef3de6bfad4050c8bc3502fa6b02fc0451@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270124T103000
 DTEND;TZID=America/New_York:20270124T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -5447,7 +5460,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:ee7bcffe742438c03a9ab49448fc44a9cdfa9067@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270124T140000
 DTEND;TZID=America/New_York:20270124T160000
 SUMMARY:Tu B’Shevat Gathering and Arboretum Tour
@@ -5466,7 +5479,7 @@ URL:https://laurelhillphl.com/event/tu-bshevat/
 END:VEVENT
 BEGIN:VEVENT
 UID:16bf2a0c11f50306b0d64f620750759ab8c9c710@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270125T070000
 DTEND;TZID=America/New_York:20270125T080000
 SUMMARY:Morning Wellness Walks at Awbury
@@ -5484,8 +5497,28 @@ DESCRIPTION:Awbury’s 56-acre landscape tucked away in Germantown is a ser
 URL:https://awbury.org/events-calendar/
 END:VEVENT
 BEGIN:VEVENT
+UID:67831dc6359e60f622a1b78befce0112b5b99b4f@gridphilly.com
+DTSTAMP:20261223T061532Z
+DTSTART;TZID=America/New_York:20270126T093000
+DTEND;TZID=America/New_York:20270126T110000
+SUMMARY:Sprouts
+LOCATION:The Schuylkill Center for Environmental Education\, 8480 Hagy’s 
+ Mill Road\, Philadelphia\, PA\, 19128\, United States
+DESCRIPTION:Together with a favorite grown-up\, Sprouts discover and explor
+ e the wonders of nature through sensory focused classes. This program for 
+ little ones 18 months to 3 years and features walks\, art\, music and stor
+ ies as part of the hands-on\, emergent learning approach beloved in our Na
+ ture Preschool. It is a great way for your child to grow their roots in na
+ ture-based learning.\n\nOur Sprouts class is welcoming the winter season w
+ ith a cozy new routine.\n\nWe’ll begin indoors in a warm\, Nature Presch
+ ool…\n\nEvent website: https://schuylkillcenter.org/event/sprouts-184/\n
+ \nListing: https://gridphilly.com/event/sprouts-169/
+URL:https://schuylkillcenter.org/event/sprouts-184/
+CATEGORIES:Children
+END:VEVENT
+BEGIN:VEVENT
 UID:1e5a58838a8f0c588e3c9a9996e0e071e4acb954@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270127T103000
 DTEND;TZID=America/New_York:20270127T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -5503,7 +5536,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:81fad32c751c7604435432f938a7085417d3402c@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270127T180000
 DTEND;TZID=America/New_York:20270127T193000
 SUMMARY:Hybrid Public Projects Meeting
@@ -5522,8 +5555,28 @@ DESCRIPTION:In person at the Waldorf School of Philadelphia’s Great Hall
 URL:https://fow.org/event/hybrid-public-projects-meeting/
 END:VEVENT
 BEGIN:VEVENT
+UID:31d2e21ab518292f0e58f2e53f43f7aa5d5eebe3@gridphilly.com
+DTSTAMP:20261223T061532Z
+DTSTART;TZID=America/New_York:20270128T093000
+DTEND;TZID=America/New_York:20270128T110000
+SUMMARY:Sprouts
+LOCATION:The Schuylkill Center for Environmental Education\, 8480 Hagy’s 
+ Mill Road\, Philadelphia\, PA\, 19128\, United States
+DESCRIPTION:Together with a favorite grown-up\, Sprouts discover and explor
+ e the wonders of nature through sensory focused classes. This program for 
+ little ones 18 months to 3 years and features walks\, art\, music and stor
+ ies as part of the hands-on\, emergent learning approach beloved in our Na
+ ture Preschool. It is a great way for your child to grow their roots in na
+ ture-based learning.\n\nOur Sprouts class is welcoming the winter season w
+ ith a cozy new routine.\n\nWe’ll begin indoors in a warm\, Nature Presch
+ ool…\n\nEvent website: https://schuylkillcenter.org/event/sprouts-185/\n
+ \nListing: https://gridphilly.com/event/sprouts-170/
+URL:https://schuylkillcenter.org/event/sprouts-185/
+CATEGORIES:Children
+END:VEVENT
+BEGIN:VEVENT
 UID:62c4fc69581e0c1a923b1ae4cac2af922b548561@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270128T100000
 DTEND;TZID=America/New_York:20270128T110000
 SUMMARY:Community Care with Southwest CDC
@@ -5543,7 +5596,7 @@ URL:https://libwww.freelibrary.org/calendar/event/187133
 END:VEVENT
 BEGIN:VEVENT
 UID:f3fa72933ccc689569dac9c98dd592c22c4e1165@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270129T080000
 DTEND;TZID=America/New_York:20270129T150000
 SUMMARY:Day-Off Camp
@@ -5563,7 +5616,7 @@ CATEGORIES:Children,Day Off Camp
 END:VEVENT
 BEGIN:VEVENT
 UID:3e55621fe414008236238dc72c2e91be3c877376@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270130T100000
 DTEND;TZID=America/New_York:20270130T120000
 SUMMARY:Seed Stewards: Seed Packing Party
@@ -5582,7 +5635,7 @@ URL:https://www.discoveryphila.org/calendar-of-events/2027/1/30/seed-stewar
 END:VEVENT
 BEGIN:VEVENT
 UID:030b071275eaf8a836d1e7cc8188bcabb469d662@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270131T103000
 DTEND;TZID=America/New_York:20270131T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -5600,7 +5653,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:aeccd0ab66a476fa08eee4f9183905d6179ae68c@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270201T070000
 DTEND;TZID=America/New_York:20270201T080000
 SUMMARY:Morning Wellness Walks at Awbury
@@ -5618,8 +5671,28 @@ DESCRIPTION:Awbury’s 56-acre landscape tucked away in Germantown is a ser
 URL:https://awbury.org/events-calendar/
 END:VEVENT
 BEGIN:VEVENT
+UID:4bd27afb6f747d90424eb78af2a879c31a904ef8@gridphilly.com
+DTSTAMP:20261223T061532Z
+DTSTART;TZID=America/New_York:20270202T093000
+DTEND;TZID=America/New_York:20270202T110000
+SUMMARY:Sprouts
+LOCATION:The Schuylkill Center for Environmental Education\, 8480 Hagy’s 
+ Mill Road\, Philadelphia\, PA\, 19128\, United States
+DESCRIPTION:Together with a favorite grown-up\, Sprouts discover and explor
+ e the wonders of nature through sensory focused classes. This program for 
+ little ones 18 months to 3 years and features walks\, art\, music and stor
+ ies as part of the hands-on\, emergent learning approach beloved in our Na
+ ture Preschool. It is a great way for your child to grow their roots in na
+ ture-based learning.\n\nOur Sprouts class is welcoming the winter season w
+ ith a cozy new routine.\n\nWe’ll begin indoors in a warm\, Nature Presch
+ ool…\n\nEvent website: https://schuylkillcenter.org/event/sprouts-186/\n
+ \nListing: https://gridphilly.com/event/sprouts-171/
+URL:https://schuylkillcenter.org/event/sprouts-186/
+CATEGORIES:Children
+END:VEVENT
+BEGIN:VEVENT
 UID:92afd53be3353d7010ef5faf0c4524205f721a96@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270203T103000
 DTEND;TZID=America/New_York:20270203T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -5637,7 +5710,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:09fef9ff175816155fd94a145d5a2ad244f0653e@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270203T110000
 DTEND;TZID=America/New_York:20270203T121500
 SUMMARY:Nature in the Moment – 2-Part Series
@@ -5655,8 +5728,28 @@ DESCRIPTION:This program is specifically designed for individuals living wi
 URL:https://www.facebook.com/events/1090382487394409
 END:VEVENT
 BEGIN:VEVENT
+UID:732c98ca54403e014675dfdd36cafb36aee216a5@gridphilly.com
+DTSTAMP:20261223T061532Z
+DTSTART;TZID=America/New_York:20270204T093000
+DTEND;TZID=America/New_York:20270204T110000
+SUMMARY:Sprouts
+LOCATION:The Schuylkill Center for Environmental Education\, 8480 Hagy’s 
+ Mill Road\, Philadelphia\, PA\, 19128\, United States
+DESCRIPTION:Together with a favorite grown-up\, Sprouts discover and explor
+ e the wonders of nature through sensory focused classes. This program for 
+ little ones 18 months to 3 years and features walks\, art\, music and stor
+ ies as part of the hands-on\, emergent learning approach beloved in our Na
+ ture Preschool. It is a great way for your child to grow their roots in na
+ ture-based learning.\n\nOur Sprouts class is welcoming the winter season w
+ ith a cozy new routine.\n\nWe’ll begin indoors in a warm\, Nature Presch
+ ool…\n\nEvent website: https://schuylkillcenter.org/event/sprouts-187/\n
+ \nListing: https://gridphilly.com/event/sprouts-172/
+URL:https://schuylkillcenter.org/event/sprouts-187/
+CATEGORIES:Children
+END:VEVENT
+BEGIN:VEVENT
 UID:7d4fcf09baa710274fe91bb307652f7272f57e8f@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270204T100000
 DTEND;TZID=America/New_York:20270204T110000
 SUMMARY:Community Care with Southwest CDC
@@ -5676,7 +5769,7 @@ URL:https://libwww.freelibrary.org/calendar/event/187133
 END:VEVENT
 BEGIN:VEVENT
 UID:198c1d28119d46718993383950602854f46093c4@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270204T120000
 DTEND;TZID=America/New_York:20270204T130000
 SUMMARY:Art At Noon – Curator Talk With Paola Morsiani
@@ -5696,7 +5789,7 @@ CATEGORIES:Black History,History
 END:VEVENT
 BEGIN:VEVENT
 UID:707eb47e44d276bfb3ff26d28a106e92e2a2b430@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270206T110000
 DTEND;TZID=America/New_York:20270206T120000
 SUMMARY:Guided Hike
@@ -5714,7 +5807,7 @@ CATEGORIES:Family-friendly,Free,Hike
 END:VEVENT
 BEGIN:VEVENT
 UID:dd59f9ca117661773e5db6faa2ca1ecc4d3489bb@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270207T103000
 DTEND;TZID=America/New_York:20270207T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -5732,7 +5825,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:bb9c6f96f205d279d53776a192758a47df727cfd@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270208T070000
 DTEND;TZID=America/New_York:20270208T080000
 SUMMARY:Morning Wellness Walks at Awbury
@@ -5750,8 +5843,28 @@ DESCRIPTION:Awbury’s 56-acre landscape tucked away in Germantown is a ser
 URL:https://awbury.org/events-calendar/
 END:VEVENT
 BEGIN:VEVENT
+UID:7b36925b9b094018e72db3b23ce48e7d3bf6a0f5@gridphilly.com
+DTSTAMP:20261223T061532Z
+DTSTART;TZID=America/New_York:20270209T093000
+DTEND;TZID=America/New_York:20270209T110000
+SUMMARY:Sprouts
+LOCATION:The Schuylkill Center for Environmental Education\, 8480 Hagy’s 
+ Mill Road\, Philadelphia\, PA\, 19128\, United States
+DESCRIPTION:Together with a favorite grown-up\, Sprouts discover and explor
+ e the wonders of nature through sensory focused classes. This program for 
+ little ones 18 months to 3 years and features walks\, art\, music and stor
+ ies as part of the hands-on\, emergent learning approach beloved in our Na
+ ture Preschool. It is a great way for your child to grow their roots in na
+ ture-based learning.\n\nOur Sprouts class is welcoming the winter season w
+ ith a cozy new routine.\n\nWe’ll begin indoors in a warm\, Nature Presch
+ ool…\n\nEvent website: https://schuylkillcenter.org/event/sprouts-188/\n
+ \nListing: https://gridphilly.com/event/sprouts-173/
+URL:https://schuylkillcenter.org/event/sprouts-188/
+CATEGORIES:Children
+END:VEVENT
+BEGIN:VEVENT
 UID:8362ac46939f3e5c81a5588c9dadb1e737dbe959@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270210T103000
 DTEND;TZID=America/New_York:20270210T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -5769,7 +5882,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:b3f3c103a3b53f39653cfaa8a11d1f0c2bf00353@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270210T190000
 DTEND;TZID=America/New_York:20270210T210000
 SUMMARY:INTENSIVE SCREENWRITING WORKSHOP
@@ -5784,8 +5897,28 @@ URL:https://siftmedia215.org/intensive-screenwriting-workshop/
 CATEGORIES:Classes & Workshops,Clean-ups,Film,Food & Drink
 END:VEVENT
 BEGIN:VEVENT
+UID:0ffa1b15648c1b3c8742b0545eb6105a2eaee0a4@gridphilly.com
+DTSTAMP:20261223T061532Z
+DTSTART;TZID=America/New_York:20270211T093000
+DTEND;TZID=America/New_York:20270211T110000
+SUMMARY:Sprouts
+LOCATION:The Schuylkill Center for Environmental Education\, 8480 Hagy’s 
+ Mill Road\, Philadelphia\, PA\, 19128\, United States
+DESCRIPTION:Together with a favorite grown-up\, Sprouts discover and explor
+ e the wonders of nature through sensory focused classes. This program for 
+ little ones 18 months to 3 years and features walks\, art\, music and stor
+ ies as part of the hands-on\, emergent learning approach beloved in our Na
+ ture Preschool. It is a great way for your child to grow their roots in na
+ ture-based learning.\n\nOur Sprouts class is welcoming the winter season w
+ ith a cozy new routine.\n\nWe’ll begin indoors in a warm\, Nature Presch
+ ool…\n\nEvent website: https://schuylkillcenter.org/event/sprouts-189/\n
+ \nListing: https://gridphilly.com/event/sprouts-174/
+URL:https://schuylkillcenter.org/event/sprouts-189/
+CATEGORIES:Children
+END:VEVENT
+BEGIN:VEVENT
 UID:ae9fe77f879bf70dbe935ec9cd107aed49a783b2@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270211T100000
 DTEND;TZID=America/New_York:20270211T110000
 SUMMARY:Community Care with Southwest CDC
@@ -5805,7 +5938,7 @@ URL:https://libwww.freelibrary.org/calendar/event/187133
 END:VEVENT
 BEGIN:VEVENT
 UID:76e82d74071a69d3cefd89b7733922e889b680c2@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270211T120000
 DTEND;TZID=America/New_York:20270211T130000
 SUMMARY:Art At Noon – Curator Talk on Willie Cole
@@ -5824,7 +5957,7 @@ URL:https://eventvesta.com/events/172128/t/tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:3d1aab60b0f34267c148142821048219b52ccd99@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270212T080000
 DTEND;TZID=America/New_York:20270212T150000
 SUMMARY:Day-Off Camp
@@ -5844,7 +5977,7 @@ CATEGORIES:Children,Day Off Camp
 END:VEVENT
 BEGIN:VEVENT
 UID:1c689fc7e4371eee91dfed5f1eddb33531780e2d@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Moore College of Art & Design Young Artist Workshop College Portfol
@@ -5868,7 +6001,7 @@ CATEGORIES:Art,Artists' Workshop Series,Workshop
 END:VEVENT
 BEGIN:VEVENT
 UID:0d7a45146b0fb9c087906c057f8ff37c37f8ac46@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270214T103000
 DTEND;TZID=America/New_York:20270214T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -5886,7 +6019,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:3ad3f2acaa6afb1fe038426beb1303213339c803@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270215T070000
 DTEND;TZID=America/New_York:20270215T080000
 SUMMARY:Morning Wellness Walks at Awbury
@@ -5905,7 +6038,7 @@ URL:https://awbury.org/events-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:84d8d52d609adbc32be6f3231310b1cd4b56df35@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270215T080000
 DTEND;TZID=America/New_York:20270215T150000
 SUMMARY:Day-Off Camp
@@ -5925,7 +6058,7 @@ CATEGORIES:Children,Day Off Camp
 END:VEVENT
 BEGIN:VEVENT
 UID:a1d7acf09b21d0eefa047823c6d79a80f1504c8a@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270215T083000
 DTEND;TZID=America/New_York:20270215T153000
 SUMMARY:Presidents Day – School Day Off Camp
@@ -5942,8 +6075,28 @@ DESCRIPTION:Turn your child’s day off into a day they’ll remember. Awbu
 URL:https://awbury.org/event/presidents-day-school-day-off-camp/
 END:VEVENT
 BEGIN:VEVENT
+UID:74668cd7d8074a7a2c49fca503591fd9c3331084@gridphilly.com
+DTSTAMP:20261223T061532Z
+DTSTART;TZID=America/New_York:20270216T093000
+DTEND;TZID=America/New_York:20270216T110000
+SUMMARY:Sprouts
+LOCATION:The Schuylkill Center for Environmental Education\, 8480 Hagy’s 
+ Mill Road\, Philadelphia\, PA\, 19128\, United States
+DESCRIPTION:Together with a favorite grown-up\, Sprouts discover and explor
+ e the wonders of nature through sensory focused classes. This program for 
+ little ones 18 months to 3 years and features walks\, art\, music and stor
+ ies as part of the hands-on\, emergent learning approach beloved in our Na
+ ture Preschool. It is a great way for your child to grow their roots in na
+ ture-based learning.\n\nOur Sprouts class is welcoming the winter season w
+ ith a cozy new routine.\n\nWe’ll begin indoors in a warm\, Nature Presch
+ ool…\n\nEvent website: https://schuylkillcenter.org/event/sprouts-190/\n
+ \nListing: https://gridphilly.com/event/sprouts-175/
+URL:https://schuylkillcenter.org/event/sprouts-190/
+CATEGORIES:Children
+END:VEVENT
+BEGIN:VEVENT
 UID:8b2271c5e5d27bf346b43bead44b044440114f2e@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270217T103000
 DTEND;TZID=America/New_York:20270217T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -5960,8 +6113,28 @@ DESCRIPTION:Wednesday\, December 2 – Wednesday\, March 31 •\n\nWednesda
 URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
+UID:fe460d9894be025e3bdfc5b800d2c2c1f831fd26@gridphilly.com
+DTSTAMP:20261223T061532Z
+DTSTART;TZID=America/New_York:20270218T093000
+DTEND;TZID=America/New_York:20270218T110000
+SUMMARY:Sprouts
+LOCATION:The Schuylkill Center for Environmental Education\, 8480 Hagy’s 
+ Mill Road\, Philadelphia\, PA\, 19128\, United States
+DESCRIPTION:Together with a favorite grown-up\, Sprouts discover and explor
+ e the wonders of nature through sensory focused classes. This program for 
+ little ones 18 months to 3 years and features walks\, art\, music and stor
+ ies as part of the hands-on\, emergent learning approach beloved in our Na
+ ture Preschool. It is a great way for your child to grow their roots in na
+ ture-based learning.\n\nOur Sprouts class is welcoming the winter season w
+ ith a cozy new routine.\n\nWe’ll begin indoors in a warm\, Nature Presch
+ ool…\n\nEvent website: https://schuylkillcenter.org/event/sprouts-191/\n
+ \nListing: https://gridphilly.com/event/sprouts-176/
+URL:https://schuylkillcenter.org/event/sprouts-191/
+CATEGORIES:Children
+END:VEVENT
+BEGIN:VEVENT
 UID:28b5ac572a33fbaea2552a7592203f9438c6b170@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270218T100000
 DTEND;TZID=America/New_York:20270218T110000
 SUMMARY:Community Care with Southwest CDC
@@ -5981,7 +6154,7 @@ URL:https://libwww.freelibrary.org/calendar/event/187133
 END:VEVENT
 BEGIN:VEVENT
 UID:5841be81197f3720088d2e0e391aafa9e5b6a401@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Moore College of Art & Design Young Artist Workshop College Portfol
@@ -6005,7 +6178,7 @@ CATEGORIES:Art,Artists' Workshop Series,Workshop
 END:VEVENT
 BEGIN:VEVENT
 UID:187ff8c87c1256a6d1b24e2262df50e25df77c5a@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270220T100000
 DTEND;TZID=America/New_York:20270220T120000
 SUMMARY:Restoration Workday
@@ -6025,7 +6198,7 @@ CATEGORIES:Free,Volunteer
 END:VEVENT
 BEGIN:VEVENT
 UID:e4e92b0789be9251920b577e71ccf84a043cf05e@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270221T100000
 DTEND;TZID=America/New_York:20270221T113000
 SUMMARY:Nature Heals Sound Bath with Cricket
@@ -6040,7 +6213,7 @@ URL:https://www.facebook.com/events/1564044775207600/1641265310818879/
 END:VEVENT
 BEGIN:VEVENT
 UID:caf64183afbc0e3157d6aa749116c7386a172514@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270221T103000
 DTEND;TZID=America/New_York:20270221T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -6058,7 +6231,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:b83cafce41d79a6b28cc59df5e6ae6b7c33d2178@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270222T070000
 DTEND;TZID=America/New_York:20270222T080000
 SUMMARY:Morning Wellness Walks at Awbury
@@ -6076,8 +6249,28 @@ DESCRIPTION:Awbury’s 56-acre landscape tucked away in Germantown is a ser
 URL:https://awbury.org/events-calendar/
 END:VEVENT
 BEGIN:VEVENT
+UID:1894615f0f1608feda34b517dec0e9d14fe4e59b@gridphilly.com
+DTSTAMP:20261223T061532Z
+DTSTART;TZID=America/New_York:20270223T093000
+DTEND;TZID=America/New_York:20270223T110000
+SUMMARY:Sprouts
+LOCATION:The Schuylkill Center for Environmental Education\, 8480 Hagy’s 
+ Mill Road\, Philadelphia\, PA\, 19128\, United States
+DESCRIPTION:Together with a favorite grown-up\, Sprouts discover and explor
+ e the wonders of nature through sensory focused classes. This program for 
+ little ones 18 months to 3 years and features walks\, art\, music and stor
+ ies as part of the hands-on\, emergent learning approach beloved in our Na
+ ture Preschool. It is a great way for your child to grow their roots in na
+ ture-based learning.\n\nOur Sprouts class is welcoming the winter season w
+ ith a cozy new routine.\n\nWe’ll begin indoors in a warm\, Nature Presch
+ ool…\n\nEvent website: https://schuylkillcenter.org/event/sprouts-192/\n
+ \nListing: https://gridphilly.com/event/sprouts-177/
+URL:https://schuylkillcenter.org/event/sprouts-192/
+CATEGORIES:Children
+END:VEVENT
+BEGIN:VEVENT
 UID:8fa648a2cc829471ec48df09354081b5161040a2@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270224T103000
 DTEND;TZID=America/New_York:20270224T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -6094,8 +6287,28 @@ DESCRIPTION:Wednesday\, December 2 – Wednesday\, March 31 •\n\nWednesda
 URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
+UID:cf9338bcfc8371a04efc97b70b44930de45e4841@gridphilly.com
+DTSTAMP:20261223T061532Z
+DTSTART;TZID=America/New_York:20270225T093000
+DTEND;TZID=America/New_York:20270225T110000
+SUMMARY:Sprouts
+LOCATION:The Schuylkill Center for Environmental Education\, 8480 Hagy’s 
+ Mill Road\, Philadelphia\, PA\, 19128\, United States
+DESCRIPTION:Together with a favorite grown-up\, Sprouts discover and explor
+ e the wonders of nature through sensory focused classes. This program for 
+ little ones 18 months to 3 years and features walks\, art\, music and stor
+ ies as part of the hands-on\, emergent learning approach beloved in our Na
+ ture Preschool. It is a great way for your child to grow their roots in na
+ ture-based learning.\n\nOur Sprouts class is welcoming the winter season w
+ ith a cozy new routine.\n\nWe’ll begin indoors in a warm\, Nature Presch
+ ool…\n\nEvent website: https://schuylkillcenter.org/event/sprouts-193/\n
+ \nListing: https://gridphilly.com/event/sprouts-178/
+URL:https://schuylkillcenter.org/event/sprouts-193/
+CATEGORIES:Children
+END:VEVENT
+BEGIN:VEVENT
 UID:a63b17bcbf9ad1f89d13bf6ad1dfeabee28bb601@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270225T100000
 DTEND;TZID=America/New_York:20270225T110000
 SUMMARY:Community Care with Southwest CDC
@@ -6115,7 +6328,7 @@ URL:https://libwww.freelibrary.org/calendar/event/187133
 END:VEVENT
 BEGIN:VEVENT
 UID:669e2ffbc8073c3b94435719d26a8db0996ed1eb@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Moore College of Art & Design Young Artist Workshop College Portfol
@@ -6139,7 +6352,7 @@ CATEGORIES:Art,Artists' Workshop Series,Workshop
 END:VEVENT
 BEGIN:VEVENT
 UID:45d6c055db6f1415c8a2e8b9583f569640c43b71@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270227T100000
 DTEND;TZID=America/New_York:20270227T120000
 SUMMARY:Nature Knits Workshop – 3 Part Series
@@ -6157,7 +6370,7 @@ URL:https://www.facebook.com/events/1580689723855714/1654405129817506/
 END:VEVENT
 BEGIN:VEVENT
 UID:f151477fbe9353f3c7c61679b873dc3b2e85d495@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270227T100000
 DTEND;TZID=America/New_York:20270227T120000
 SUMMARY:Winter Seed Sowing Workshop
@@ -6176,7 +6389,7 @@ URL:https://www.facebook.com/events/1188758170156100/1188758173489433/?acti
 END:VEVENT
 BEGIN:VEVENT
 UID:8aa4101beb4772607bd343ba40d00a5e3489f966@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270228T103000
 DTEND;TZID=America/New_York:20270228T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -6194,7 +6407,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:e63669caea064be4d4819d80c36750324515499e@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270301T070000
 DTEND;TZID=America/New_York:20270301T080000
 SUMMARY:Morning Wellness Walks at Awbury
@@ -6213,7 +6426,7 @@ URL:https://awbury.org/events-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:979edb2c8761f2e9d49ce9410ffd1a8ffda8a088@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270303T103000
 DTEND;TZID=America/New_York:20270303T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -6231,7 +6444,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:c82deddf162815940a64926b367d869832bb9643@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270303T180000
 DTEND;TZID=America/New_York:20270303T210000
 SUMMARY:2027 Solas Awards
@@ -6251,7 +6464,7 @@ URL:https://www.eventbrite.com/e/2027-solas-awards-tickets-2005094846662
 END:VEVENT
 BEGIN:VEVENT
 UID:4efbc2d30be4536cfabc8ff2fd649a6a33cf4b38@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270304T100000
 DTEND;TZID=America/New_York:20270304T110000
 SUMMARY:Community Care with Southwest CDC
@@ -6271,7 +6484,7 @@ URL:https://libwww.freelibrary.org/calendar/event/187133
 END:VEVENT
 BEGIN:VEVENT
 UID:efe50ea41abfd95bb622fdbaf9d047777806843f@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270305T080000
 DTEND;TZID=America/New_York:20270305T150000
 SUMMARY:Day-Off Camp
@@ -6291,7 +6504,7 @@ CATEGORIES:Children,Day Off Camp
 END:VEVENT
 BEGIN:VEVENT
 UID:dbc512ffdf886027c5d6aa1340f3a773d950ac03@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270305T120000
 DTEND;TZID=America/New_York:20270305T170000
 SUMMARY:One Art Volunteer Day
@@ -6305,7 +6518,7 @@ URL:https://www.eventbrite.com/e/one-art-volunteer-day-tickets-199214711264
 END:VEVENT
 BEGIN:VEVENT
 UID:2b422f7ab9c375a05a92b39891d75a04d54733eb@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Moore College of Art & Design Young Artist Workshop College Portfol
@@ -6329,7 +6542,7 @@ CATEGORIES:Art,Artists' Workshop Series,Workshop
 END:VEVENT
 BEGIN:VEVENT
 UID:45534a9abefc0e4311719e0d9a425cc836b2958a@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270307T103000
 DTEND;TZID=America/New_York:20270307T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -6347,7 +6560,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:b9dd91b3a54a088558425119b024c6e3e2b6537b@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270308T070000
 DTEND;TZID=America/New_York:20270308T080000
 SUMMARY:Morning Wellness Walks at Awbury
@@ -6366,7 +6579,7 @@ URL:https://awbury.org/events-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:09252b548bd27975594a9f22d5c5a11963576ea6@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270309T090000
 DTEND;TZID=America/New_York:20270309T120000
 SUMMARY:Beginning Your Farm Transition Process
@@ -6387,7 +6600,7 @@ URL:https://www.eventbrite.com/e/beginning-your-farm-transition-process-tic
 END:VEVENT
 BEGIN:VEVENT
 UID:f6f7c0dde8c875ba2c1785d57d75978a37164ffa@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270310T080000
 DTEND;TZID=America/New_York:20270310T150000
 SUMMARY:Day-Off Camp
@@ -6407,7 +6620,7 @@ CATEGORIES:Children,Day Off Camp
 END:VEVENT
 BEGIN:VEVENT
 UID:bb56e67fec3288c169b43222eb77c29a45feee57@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270310T083000
 DTEND;TZID=America/New_York:20270310T153000
 SUMMARY:Eid al-Fitr – School Day Off Camp
@@ -6424,7 +6637,7 @@ URL:https://awbury.org/event/eid-al-fitr-school-day-off-camp/
 END:VEVENT
 BEGIN:VEVENT
 UID:79d03236cdbdd18fc6bf0beb79cea13512fd8bbb@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270310T103000
 DTEND;TZID=America/New_York:20270310T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -6442,7 +6655,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:eaad7d00cec933a91fd30f8ad8ca0ac00e1282cd@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270310T190000
 DTEND;TZID=America/New_York:20270310T210000
 SUMMARY:INTENSIVE SCREENWRITING WORKSHOP
@@ -6458,7 +6671,7 @@ CATEGORIES:Classes & Workshops,Clean-ups,Film,Food & Drink
 END:VEVENT
 BEGIN:VEVENT
 UID:23d1cce1ef288c7304face9187e8c6f9654119ee@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270310T193000
 DTEND;TZID=America/New_York:20270310T213000
 SUMMARY:Spring Series 2027
@@ -6477,7 +6690,7 @@ CATEGORIES:Arts & Performance
 END:VEVENT
 BEGIN:VEVENT
 UID:bc18f593f16e8590647a833c44fbfaf352d5816a@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270311T100000
 DTEND;TZID=America/New_York:20270311T110000
 SUMMARY:Community Care with Southwest CDC
@@ -6497,7 +6710,7 @@ URL:https://libwww.freelibrary.org/calendar/event/187133
 END:VEVENT
 BEGIN:VEVENT
 UID:9ca6e3c4540830992bf9e41b7357fb7725e8a586@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Moore College of Art & Design Young Artist Workshop College Portfol
@@ -6521,7 +6734,7 @@ CATEGORIES:Art,Artists' Workshop Series,Workshop
 END:VEVENT
 BEGIN:VEVENT
 UID:dd6e6b5ce97f40cec92a8fd1bfecfebbc9df64b0@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270313T193000
 DTEND;TZID=America/New_York:20270313T213000
 SUMMARY:Spring Series 2027
@@ -6540,7 +6753,7 @@ CATEGORIES:Arts & Performance
 END:VEVENT
 BEGIN:VEVENT
 UID:1b8818a9fca3c8cf588b40653c0e7534bb65a53a@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270314T103000
 DTEND;TZID=America/New_York:20270314T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -6558,7 +6771,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:7eec7c039046931302268fc09dccae0fb84a0ebd@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270314T123000
 DTEND;TZID=America/New_York:20270314T153000
 SUMMARY:Philadelphia LGBTQ+ & Alternative Wedding Expo (Free)
@@ -6577,7 +6790,7 @@ URL:https://www.rainbowweddingnetwork.com/2027/philadelphia-pa
 END:VEVENT
 BEGIN:VEVENT
 UID:abd3f7dd5eb30dc7ce0103a0eac0a1e386c1b7c8@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270315T070000
 DTEND;TZID=America/New_York:20270315T080000
 SUMMARY:Morning Wellness Walks at Awbury
@@ -6596,7 +6809,7 @@ URL:https://awbury.org/events-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:9a34fb19b40e74c7b98698da334314cec8b06d35@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270316T193000
 DTEND;TZID=America/New_York:20270316T213000
 SUMMARY:Spring Series 2027
@@ -6615,7 +6828,7 @@ CATEGORIES:Arts & Performance
 END:VEVENT
 BEGIN:VEVENT
 UID:b15d5076c0b85463fc800fa5203594761b5d7da4@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270317T103000
 DTEND;TZID=America/New_York:20270317T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -6633,7 +6846,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:6ff4b28f49d894584b44a04627e3e958a59d6be0@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270318T100000
 DTEND;TZID=America/New_York:20270318T110000
 SUMMARY:Community Care with Southwest CDC
@@ -6653,7 +6866,7 @@ URL:https://libwww.freelibrary.org/calendar/event/187133
 END:VEVENT
 BEGIN:VEVENT
 UID:e87c1daae4a9b2aed412819e58aaf762fddfa96b@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270319T193000
 DTEND;TZID=America/New_York:20270319T213000
 SUMMARY:Spring Series 2027
@@ -6672,7 +6885,7 @@ CATEGORIES:Arts & Performance
 END:VEVENT
 BEGIN:VEVENT
 UID:946a62b28e245fbe70724cb3843f9c7a07de5367@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Moore College of Art & Design Young Artist Workshop College Portfol
@@ -6696,7 +6909,7 @@ CATEGORIES:Art,Artists' Workshop Series,Workshop
 END:VEVENT
 BEGIN:VEVENT
 UID:32e61b2a097159bc236d5ff02e2857f8a5d6d27e@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270321T103000
 DTEND;TZID=America/New_York:20270321T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -6714,7 +6927,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:ba1ee1436697604bc7726a539e67f8b6ac33032a@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270322T070000
 DTEND;TZID=America/New_York:20270322T080000
 SUMMARY:Morning Wellness Walks at Awbury
@@ -6733,7 +6946,7 @@ URL:https://awbury.org/events-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:83d887b2e9dcfe3a5887b81c25c9ac9099453f4a@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270322T080000
 DTEND;TZID=America/New_York:20270322T150000
 SUMMARY:Day-Off Camp
@@ -6753,7 +6966,7 @@ CATEGORIES:Children,Day Off Camp
 END:VEVENT
 BEGIN:VEVENT
 UID:e39aacfb96bf191c982135ec640e65096b885d09@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270323T080000
 DTEND;TZID=America/New_York:20270323T150000
 SUMMARY:Day-Off Camp
@@ -6773,7 +6986,7 @@ CATEGORIES:Children,Day Off Camp
 END:VEVENT
 BEGIN:VEVENT
 UID:db4990525eed7682b38dcf3c39bc92a3ccbf9818@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270324T080000
 DTEND;TZID=America/New_York:20270324T150000
 SUMMARY:Day-Off Camp
@@ -6793,7 +7006,7 @@ CATEGORIES:Children,Day Off Camp
 END:VEVENT
 BEGIN:VEVENT
 UID:a41940e865f25a743013ad49dd6f1bf3b874e47f@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270324T103000
 DTEND;TZID=America/New_York:20270324T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -6811,7 +7024,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:dafdff952bdf65425b741670df87ee290af94e54@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270325T080000
 DTEND;TZID=America/New_York:20270325T150000
 SUMMARY:Day-Off Camp
@@ -6831,7 +7044,7 @@ CATEGORIES:Children,Day Off Camp
 END:VEVENT
 BEGIN:VEVENT
 UID:4a15ac04ef612bc345914328820c346e6932ab5d@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270325T100000
 DTEND;TZID=America/New_York:20270325T110000
 SUMMARY:Community Care with Southwest CDC
@@ -6851,7 +7064,7 @@ URL:https://libwww.freelibrary.org/calendar/event/187133
 END:VEVENT
 BEGIN:VEVENT
 UID:6fe1dd05f66f2e46f7360658b9161db1a229f3d3@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270326T080000
 DTEND;TZID=America/New_York:20270326T150000
 SUMMARY:Day-Off Camp
@@ -6871,7 +7084,7 @@ CATEGORIES:Children,Day Off Camp
 END:VEVENT
 BEGIN:VEVENT
 UID:adadffc29dc8520750a98b7ebd85e758d362a80f@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:Moore College of Art & Design Young Artist Workshop College Portfol
@@ -6895,7 +7108,7 @@ CATEGORIES:Art,Artists' Workshop Series,Workshop
 END:VEVENT
 BEGIN:VEVENT
 UID:83e40c92edac4cd35cf802b864e36d38d14adf6a@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270328T103000
 DTEND;TZID=America/New_York:20270328T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -6913,7 +7126,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:218b5f58fe50ecc06b38d2718edc335c61e50be4@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270329T070000
 DTEND;TZID=America/New_York:20270329T080000
 SUMMARY:Morning Wellness Walks at Awbury
@@ -6932,7 +7145,7 @@ URL:https://awbury.org/events-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:74b2af43a1a64f4f12835e7ab369137e33de5c9e@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270331T103000
 DTEND;TZID=America/New_York:20270331T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -6950,7 +7163,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:c07cc6859e945dfd0b647b0ffc8ec8459c6eb18a@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270401T100000
 DTEND;TZID=America/New_York:20270401T110000
 SUMMARY:Community Care with Southwest CDC
@@ -6970,7 +7183,7 @@ URL:https://libwww.freelibrary.org/calendar/event/187133
 END:VEVENT
 BEGIN:VEVENT
 UID:c4970fa11ba8835b27df3a9314ade1fa24f29a30@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270402T120000
 DTEND;TZID=America/New_York:20270402T170000
 SUMMARY:One Art Volunteer Day
@@ -6984,7 +7197,7 @@ URL:https://www.eventbrite.com/e/one-art-volunteer-day-tickets-199214711364
 END:VEVENT
 BEGIN:VEVENT
 UID:48d2181f57dbdbe4076631c8d9dd3a10f05c7836@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Moore College of Art & Design Young Artist Workshop College Portfol
@@ -7008,7 +7221,7 @@ CATEGORIES:Art,Artists' Workshop Series,Workshop
 END:VEVENT
 BEGIN:VEVENT
 UID:e4f3fb532c0d0ff0f9748f98b135a55b2938f887@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270404T103000
 DTEND;TZID=America/New_York:20270404T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7026,7 +7239,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:0c117fa9a1f98532fe15b52f50c62d3ee36fa14f@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270407T103000
 DTEND;TZID=America/New_York:20270407T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7044,7 +7257,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:26bdceb88cf1d52a442d755a00a43b56a1cb29d3@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270408T100000
 DTEND;TZID=America/New_York:20270408T110000
 SUMMARY:Community Care with Southwest CDC
@@ -7064,7 +7277,7 @@ URL:https://libwww.freelibrary.org/calendar/event/187133
 END:VEVENT
 BEGIN:VEVENT
 UID:cad2053daad8367f107b9330ff7cb0c45afae4db@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Moore College of Art & Design Young Artist Workshop College Portfol
@@ -7088,7 +7301,7 @@ CATEGORIES:Art,Artists' Workshop Series,Workshop
 END:VEVENT
 BEGIN:VEVENT
 UID:f216ae7fb52073372559c17345199781c823b8e3@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270411T103000
 DTEND;TZID=America/New_York:20270411T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7106,7 +7319,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:4823bb1cfb0f675d0bea43f38ea04f58d54ff7fd@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270413T173000
 DTEND;TZID=America/New_York:20270413T200000
 SUMMARY:Science: Film Night: The Pollinators
@@ -7127,7 +7340,7 @@ URL:https://www.eventbrite.com/e/science-film-night-the-pollinators-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:3470cc420c03f37dcd099ecb450ce4f2a5df586d@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270414T103000
 DTEND;TZID=America/New_York:20270414T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7145,7 +7358,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:3a2e816c8bb2d078b7181b5a8f1f92d349ed6e1e@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270415T100000
 DTEND;TZID=America/New_York:20270415T110000
 SUMMARY:Community Care with Southwest CDC
@@ -7165,7 +7378,7 @@ URL:https://libwww.freelibrary.org/calendar/event/187133
 END:VEVENT
 BEGIN:VEVENT
 UID:4d31490b8ddc47e963918dd7853ad80af31b41f5@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Moore College of Art & Design Young Artist Workshop College Portfol
@@ -7189,7 +7402,7 @@ CATEGORIES:Art,Artists' Workshop Series,Workshop
 END:VEVENT
 BEGIN:VEVENT
 UID:8d26b00c4ca740c175c4ce6716809b727297c3c3@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270418T103000
 DTEND;TZID=America/New_York:20270418T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7207,7 +7420,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:06a89aeb424644033cb42360c6d7b8e9ba95ba2f@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270421T103000
 DTEND;TZID=America/New_York:20270421T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7225,7 +7438,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:d0781c5d880346326686da171cc20c899e72b208@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270422T100000
 DTEND;TZID=America/New_York:20270422T110000
 SUMMARY:Community Care with Southwest CDC
@@ -7245,7 +7458,7 @@ URL:https://libwww.freelibrary.org/calendar/event/187133
 END:VEVENT
 BEGIN:VEVENT
 UID:a70aa61a4a6e01813256bbfc237965aadbdd974a@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270425T103000
 DTEND;TZID=America/New_York:20270425T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7263,7 +7476,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:f7b523ef076c0326b48bce30c5fd4b6be5c9eb6b@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270428T103000
 DTEND;TZID=America/New_York:20270428T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7281,7 +7494,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:1c77288225a3fc45d7138176620ded30c3386198@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270429T100000
 DTEND;TZID=America/New_York:20270429T110000
 SUMMARY:Community Care with Southwest CDC
@@ -7301,7 +7514,7 @@ URL:https://libwww.freelibrary.org/calendar/event/187133
 END:VEVENT
 BEGIN:VEVENT
 UID:4ca91befc82fa0b456897579c46f22b01958aa3d@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270502T103000
 DTEND;TZID=America/New_York:20270502T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7319,7 +7532,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:d38cb59b580a82feb9c61191937814358c71d4f1@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270505T103000
 DTEND;TZID=America/New_York:20270505T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7337,7 +7550,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:824684523b4ca5356f128af1332e66706f1403df@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270509T103000
 DTEND;TZID=America/New_York:20270509T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7355,7 +7568,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:e0e3afba0444f53f8e71b151fcfb227b406f0e06@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270512T103000
 DTEND;TZID=America/New_York:20270512T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7373,7 +7586,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:4f3865521791ed7f842730ef0afe22424edf6c83@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270516T103000
 DTEND;TZID=America/New_York:20270516T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7391,7 +7604,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:dc0c74d3aea67721999faffb65eae52d5318bbd6@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270519T103000
 DTEND;TZID=America/New_York:20270519T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7409,7 +7622,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:80284ced1229bb84c36b6032100df9a0644e6111@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270523T103000
 DTEND;TZID=America/New_York:20270523T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7427,7 +7640,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:ec4f2b2c18fa226aa3b3348e89bf2a92c9aae415@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270526T103000
 DTEND;TZID=America/New_York:20270526T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7445,7 +7658,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:63f82b4c361401d88bbb32d14e143c8fd814d386@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270530T103000
 DTEND;TZID=America/New_York:20270530T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7463,7 +7676,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:9c0181a65ea6d45f7718ab474db86dc22477c9bf@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270602T103000
 DTEND;TZID=America/New_York:20270602T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7481,7 +7694,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:dd4675738e65cbfff706fbb96b9985475a6e2aca@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270606T103000
 DTEND;TZID=America/New_York:20270606T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7499,7 +7712,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:9be1b3e58ef0e3fa82e2008f6be7b6d822a5bfed@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270609T103000
 DTEND;TZID=America/New_York:20270609T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7517,7 +7730,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:f37f708db89b679c82ad171c5dd8f8b90da22023@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270613T103000
 DTEND;TZID=America/New_York:20270613T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7535,7 +7748,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:bf36f9cc0df24a97869f5861a399c42c5fff3df6@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270616T103000
 DTEND;TZID=America/New_York:20270616T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7553,7 +7766,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:74f516ebc971184e3e962a2d53ae16a3553781a0@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270620T103000
 DTEND;TZID=America/New_York:20270620T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7571,7 +7784,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:2a160c7704c803f7747a11e417e64db53f40fb46@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270623T103000
 DTEND;TZID=America/New_York:20270623T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7589,7 +7802,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:942d83fe4b9db059b32ee103b09a759a5b91d853@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270627T103000
 DTEND;TZID=America/New_York:20270627T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7607,7 +7820,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:0f7af7ff4187e83b7e0fc19b7d39439758b18417@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270630T103000
 DTEND;TZID=America/New_York:20270630T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7625,7 +7838,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:0e42b0a96e5d9968e87ffcbffe810caf427d7cba@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270704T103000
 DTEND;TZID=America/New_York:20270704T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7643,7 +7856,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:9395faebdc8eac0ceff39f883de715cfbd1ec54f@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270707T103000
 DTEND;TZID=America/New_York:20270707T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7661,7 +7874,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:97020f9eae3ddbd2103fa0e2c58ec5ada1907776@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270711T103000
 DTEND;TZID=America/New_York:20270711T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7679,7 +7892,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:787cbcd66059e78b5621fdf0a6c5b3ada477a779@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270714T103000
 DTEND;TZID=America/New_York:20270714T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7697,7 +7910,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:87d5355940c8d52e34600a287a324b6ce0d962cf@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270718T103000
 DTEND;TZID=America/New_York:20270718T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7715,7 +7928,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:903ab996e1ba0cafa8f2cc4926bc2ecd95cff214@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270721T103000
 DTEND;TZID=America/New_York:20270721T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7733,7 +7946,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:6e24792e11ca29fd3e2751072e617b470721e127@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270725T103000
 DTEND;TZID=America/New_York:20270725T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7751,7 +7964,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:325ff474baf344361000349437c9a1d5a6a16b32@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270728T103000
 DTEND;TZID=America/New_York:20270728T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7769,7 +7982,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:0ee9c3ddbf39f414d1fb5a6ca80689896d39f62a@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270801T103000
 DTEND;TZID=America/New_York:20270801T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7787,7 +8000,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:94e050da636ac8f80a3726c4d2941dc9f99f4ae1@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270804T103000
 DTEND;TZID=America/New_York:20270804T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7805,7 +8018,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:bcc916c73fc56d20d453ce60c06fb5f1707937b3@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270808T103000
 DTEND;TZID=America/New_York:20270808T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7823,7 +8036,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:60b769b2c6c7f005b9a7c72bb6bd9be719664dc9@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270811T103000
 DTEND;TZID=America/New_York:20270811T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7841,7 +8054,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:92b778aadadea912b167702fa87f339b0a976621@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270815T103000
 DTEND;TZID=America/New_York:20270815T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7859,7 +8072,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:55e75adb5f547d9b3ec2afc955d1a840f1433361@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270818T103000
 DTEND;TZID=America/New_York:20270818T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7877,7 +8090,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:07f136339d14d59278188f369ad8e47393601a53@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270822T103000
 DTEND;TZID=America/New_York:20270822T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7895,7 +8108,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:6cc3cf3e9382972f80edb82e769352824c6e1be0@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270825T103000
 DTEND;TZID=America/New_York:20270825T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7913,7 +8126,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:0c20836e4529b54c7014971358d1bfd49aca7ea0@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270829T103000
 DTEND;TZID=America/New_York:20270829T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7931,7 +8144,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:c1d74d81091c07b226e5f3274beb39bf52db18b4@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270901T103000
 DTEND;TZID=America/New_York:20270901T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7949,7 +8162,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:767e4c1f29701fbe7a719d83c89e1f8d62891b6d@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270905T103000
 DTEND;TZID=America/New_York:20270905T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7967,7 +8180,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:7a193acdbbd7514dda0ab8fcb57e8f191be0282e@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270908T103000
 DTEND;TZID=America/New_York:20270908T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -7985,7 +8198,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:a32aa54a93a1cbee4994925d1f89930d93e12619@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270912T103000
 DTEND;TZID=America/New_York:20270912T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -8003,7 +8216,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:3716a1d9929ea0f46ba8bbf655f7189f48ed5ed6@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270915T103000
 DTEND;TZID=America/New_York:20270915T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -8021,7 +8234,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:6cb198dec233b74c47c2dba406aadf85d90b2e8f@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270919T103000
 DTEND;TZID=America/New_York:20270919T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -8039,7 +8252,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:671ee24285c0f67bdb9fb3164c2563fe3e847867@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270922T103000
 DTEND;TZID=America/New_York:20270922T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -8057,7 +8270,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:53feeff40582cc574208f4aaffe5043e526d82bc@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270926T103000
 DTEND;TZID=America/New_York:20270926T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -8075,7 +8288,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:fdedb1986cbeb693ebd3b82f330f4b53d4277618@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20270929T103000
 DTEND;TZID=America/New_York:20270929T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -8093,7 +8306,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:99f268098acd0b06743129d3e5d18ba50d05c408@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20271003T103000
 DTEND;TZID=America/New_York:20271003T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -8111,7 +8324,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:f8644ef945628aaf937dbec9ed9f412143ce4ae2@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20271006T103000
 DTEND;TZID=America/New_York:20271006T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -8129,7 +8342,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:c4408d1612dbe8920680c2f65bbab97b0a4535e2@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20271010T103000
 DTEND;TZID=America/New_York:20271010T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -8147,7 +8360,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:c222921a67c51eb462e628878c136eec71f3611d@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20271013T103000
 DTEND;TZID=America/New_York:20271013T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -8165,7 +8378,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:d3b082d1478f061c74a03d2b8a3ee078ff19bdb9@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20271017T103000
 DTEND;TZID=America/New_York:20271017T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -8183,7 +8396,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:9b8c246e017825edd85dafb7d9d7944fba44d0c7@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20271020T103000
 DTEND;TZID=America/New_York:20271020T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -8201,7 +8414,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:9eb450a1ebb6956e78b5e8d831d3f9e0acbb5fa7@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20271024T103000
 DTEND;TZID=America/New_York:20271024T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -8219,7 +8432,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:17ed4f9588438d41ed0b91f712aad6e3ed274fef@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20271027T103000
 DTEND;TZID=America/New_York:20271027T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -8237,7 +8450,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:0d8de51a2a6e4ce1c29bb5c799bfe036541bd22d@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20271031T103000
 DTEND;TZID=America/New_York:20271031T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -8255,7 +8468,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:94a64ae6e4bbf1265e8aec5b9bc18161dc60fc5d@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20271103T103000
 DTEND;TZID=America/New_York:20271103T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -8273,7 +8486,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:0da2d74895df717a25d9c64561e3ecc311c63679@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20271107T103000
 DTEND;TZID=America/New_York:20271107T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -8291,7 +8504,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:f7793dd8ff6dc975371ea9938ab90655f703fb77@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20271110T103000
 DTEND;TZID=America/New_York:20271110T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -8309,7 +8522,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:d767f58793cb0db53911358d9a75f14ce47afc5c@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20271114T103000
 DTEND;TZID=America/New_York:20271114T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -8327,7 +8540,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:2c41c8f388da3efd0f02d3c85ccc4bb533ec190d@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20271117T103000
 DTEND;TZID=America/New_York:20271117T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -8345,7 +8558,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:c14e9e27856a7838d63ecdf775d88ad11ad87045@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20271121T103000
 DTEND;TZID=America/New_York:20271121T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -8363,7 +8576,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:d97235d50c34ec688178940861d86d973a1aa83b@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20271124T103000
 DTEND;TZID=America/New_York:20271124T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -8381,7 +8594,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:b631b15312203e3ec02d3ccae1e7d095ecd0b3e4@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20271128T103000
 DTEND;TZID=America/New_York:20271128T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -8399,7 +8612,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:076bdf4d679461a23431e43807c59eaf93babc17@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20271201T103000
 DTEND;TZID=America/New_York:20271201T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -8417,7 +8630,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:71c1af15a1b61a3bf3360576a2352581f24612f9@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20271205T103000
 DTEND;TZID=America/New_York:20271205T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -8435,7 +8648,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:936dbef3329f80f9a741a05cb5fadd1d70437533@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20271208T103000
 DTEND;TZID=America/New_York:20271208T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -8453,7 +8666,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:b6a971edb96253e439cc2e05ed3fbe2933cda70d@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20271212T103000
 DTEND;TZID=America/New_York:20271212T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -8471,7 +8684,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:e336f010def2ebd7ec5b1edb06f0098a1a69af60@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20271215T103000
 DTEND;TZID=America/New_York:20271215T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -8489,7 +8702,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:12b9062e1d6b5fc6317806be19eff3a13308ef9d@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20271219T103000
 DTEND;TZID=America/New_York:20271219T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum
@@ -8507,7 +8720,7 @@ URL:https://www.morrisarboretum.org/see-do/events/winter-wellness-walks
 END:VEVENT
 BEGIN:VEVENT
 UID:e8edb4eb7c3e12b866685b45a06d3717de07cc83@gridphilly.com
-DTSTAMP:20261222T232038Z
+DTSTAMP:20261223T061532Z
 DTSTART;TZID=America/New_York:20271222T103000
 DTEND;TZID=America/New_York:20271222T113000
 SUMMARY:Winter Wellness Walks at Morris Arboretum

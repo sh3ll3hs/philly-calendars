@@ -1,20 +1,5 @@
 [
  {
-  "venue": "Sellersville Theater",
-  "title": "An Evening of Charlie Brown Jazz with the Eric Mintel Quartet",
-  "subtitle": null,
-  "date": "2026-12-22",
-  "show_time": "19:30",
-  "doors_time": "19:00",
-  "set_times": [],
-  "url": "https://www.st94.com/events/an-evening-of-charlie-brown-jazz-with-the-eric-mintel-quartet-2/",
-  "ticket_url": "https://www.etix.com/ticket/p/65814179/an-evening-of-charlie-brown-jazz-with-the-eric-mintel-quartet-sellersville-sellersville-theater-1894",
-  "price": "$15 to $47",
-  "source": "html",
-  "needs_manual": false,
-  "room": "Sellersville Theater 1894"
- },
- {
   "venue": "Parx Casino",
   "title": "Sway Duo featuring Joanne Farrell",
   "subtitle": null,
@@ -4352,21 +4337,6 @@
   "source": "html",
   "needs_manual": false,
   "room": "TD Pavilion"
- },
- {
-  "venue": "Parx Casino",
-  "title": "Randy Houser",
-  "subtitle": null,
-  "date": "2027-07-10",
-  "show_time": "20:00",
-  "doors_time": null,
-  "set_times": [],
-  "url": "https://www.parxcasino.com/bensalem/calendar",
-  "ticket_url": null,
-  "price": null,
-  "source": "json",
-  "needs_manual": false,
-  "room": "Xcite Center"
  },
  {
   "venue": "Highmark Mann",

@@ -1,5 +1,4 @@
 venue,title,subtitle,date,show_time,doors_time,set_times,url,ticket_url,price,source,needs_manual,room
-Sellersville Theater,An Evening of Charlie Brown Jazz with the Eric Mintel Quartet,,2026-12-22,19:30,19:00,,https://www.st94.com/events/an-evening-of-charlie-brown-jazz-with-the-eric-mintel-quartet-2/,https://www.etix.com/ticket/p/65814179/an-evening-of-charlie-brown-jazz-with-the-eric-mintel-quartet-sellersville-sellersville-theater-1894,$15 to $47,html,False,Sellersville Theater 1894
 Parx Casino,Sway Duo featuring Joanne Farrell,,2026-12-23,17:00,,,https://www.parxcasino.com/bensalem/calendar,,,json,False,Liberty Bell Gastropub
 Sellersville Theater,Songs For The Season sung by Eddie Bruce ft. Sue Matsuki,,2026-12-23,19:30,19:00,,https://www.st94.com/events/eddie-bruce-sings-songs-for-the-season/,https://www.etix.com/ticket/p/64887074/songs-for-the-season-sung-by-eddie-bruce-ftsue-matsuki-sellersville-sellersville-theater-1894,$35 to $62,html,False,Sellersville Theater 1894
 Parx Casino,Kyla Nicole Healey,Holiday Show,2026-12-23,20:00,,,https://www.parxcasino.com/bensalem/calendar,,,json,False,360
@@ -290,7 +289,6 @@ Parx Casino,Gary Owen,,2027-06-12,20:00,,,https://www.parxcasino.com/bensalem/ca
 Parx Casino,The Man In Black,A Tribute To Johnny Cash,2027-06-19,20:00,,,https://www.parxcasino.com/bensalem/calendar,,,json,False,Xcite Center
 Parx Casino,Sarah Silverman LIVE,,2027-06-26,20:00,,,https://www.parxcasino.com/bensalem/calendar,,,json,False,Xcite Center
 Highmark Mann,Third Eye Blind & 311,with Saves The Day,2027-07-09,18:15,17:00,,https://highmarkmann.org/events/2027-07-09/third-eye-blind-311,https://www.ticketmaster.com/event/020065829C6C75E1,,html,False,TD Pavilion
-Parx Casino,Randy Houser,,2027-07-10,20:00,,,https://www.parxcasino.com/bensalem/calendar,,,json,False,Xcite Center
 Highmark Mann,Matchbox Twenty,,2027-07-17,19:30,18:00,,https://highmarkmann.org/events/2027-07-17/matchbox-twenty,https://www.ticketmaster.com/event/02006541CDABDF32,,html,False,TD Pavilion
 Highmark Mann,Leon Bridges,,2027-07-28,19:30,18:00,,https://highmarkmann.org/events/2027-07-28/leon-bridges,https://www.ticketmaster.com/event/0200653EAA31A9CF,,html,False,TD Pavilion
 Highmark Mann,All Time Low,,2027-08-13,18:30,17:30,,https://highmarkmann.org/events/2027-08-13/all-time-low,https://www.ticketmaster.com/event/0200657DD50279CD,,html,False,TD Pavilion
