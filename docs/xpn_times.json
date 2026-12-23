@@ -2939,12 +2939,6 @@
   "time": null,
   "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Ftophouse-the-bigger-picture-tour-harrisburg-pennsylvania-01-28-2027%2Fevent%2F0200652B2C5DE883&amp;utm_medium=affiliate&amp;utm_source=jambase"
  },
- "518797": {
-  "checked": "2026-12-17",
-  "source": "http:403",
-  "time": null,
-  "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Ftell-me-lies-the-fleetwood-mac-harrisburg-pennsylvania-02-20-2027%2Fevent%2F02006521AA462646&amp;utm_medium=affiliate&amp;utm_source=jambase"
- },
  "518798": {
   "checked": "2026-12-17",
   "source": "http:403",
@@ -6832,5 +6826,329 @@
   "source": "show",
   "time": "18:30",
   "url": "https://highmarkmann.org/events/2027-08-13/all-time-low"
+ },
+ "523498": {
+  "checked": "2026-12-23",
+  "source": "venue-site:118northwayne.com",
+  "time": "19:30",
+  "url": "https://www.tixr.com/groups/118north/events/the-gab-cinque-band-billy-walton-band-214698?utm_campaign=jambase&amp;utm_source=jambase"
+ },
+ "523499": {
+  "checked": "2026-12-23",
+  "source": "venue-site:118northwayne.com",
+  "time": "20:00",
+  "url": "https://www.tixr.com/groups/118north/events/norside-odyssey-lab-219325?utm_campaign=jambase&amp;utm_source=jambase"
+ },
+ "523500": {
+  "checked": "2026-12-23",
+  "source": "venue-site:118northwayne.com",
+  "time": "20:00",
+  "url": "https://www.tixr.com/groups/118north/events/pressing-strings-218606?utm_campaign=jambase&amp;utm_source=jambase"
+ },
+ "523501": {
+  "checked": "2026-12-23",
+  "source": "venue-site:118northwayne.com",
+  "time": "20:00",
+  "url": "https://www.tixr.com/groups/118north/events/you-purple-virgin-219326?utm_campaign=jambase&amp;utm_source=jambase"
+ },
+ "523502": {
+  "checked": "2026-12-23",
+  "source": "venue-site:118northwayne.com",
+  "time": "20:00",
+  "url": "https://www.tixr.com/groups/118north/events/howard-louis-218613?utm_campaign=jambase&amp;utm_source=jambase"
+ },
+ "523503": {
+  "checked": "2026-12-23",
+  "source": "http:403",
+  "time": null,
+  "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fcomeback-kid-allentown-pennsylvania-03-02-2027%2Fevent%2F3000658E0812972E&amp;utm_medium=affiliate&amp;utm_source=jambase"
+ },
+ "523504": {
+  "checked": "2026-12-23",
+  "source": "http:403",
+  "time": null,
+  "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Freel-big-fish-turn-the-radio-allentown-pennsylvania-06-18-2027%2Fevent%2F3000658EE5477836&amp;utm_medium=affiliate&amp;utm_source=jambase"
+ },
+ "523505": {
+  "checked": "2026-12-23",
+  "source": "venue-site:ardmoremusichall.com",
+  "time": "20:00",
+  "url": "https://www.tixr.com/groups/ardmoremusichall/events/melvin-seals-jgb-195534?utm_campaign=jambase&amp;utm_source=jambase"
+ },
+ "523506": {
+  "checked": "2026-12-23",
+  "source": "jsonld",
+  "time": "11:00",
+  "url": "https://www.ardmoremusichall.com/?utm_source=jambase"
+ },
+ "523507": {
+  "checked": "2026-12-23",
+  "source": "venue-site:ardmoremusichall.com",
+  "time": "11:00",
+  "url": "https://www.tixr.com/groups/ardmoremusichall/events/alex-the-kaleidoscope-212148?utm_campaign=jambase&amp;utm_source=jambase"
+ },
+ "523508": {
+  "checked": "2026-12-23",
+  "source": "venue-site:ardmoremusichall.com",
+  "time": "20:00",
+  "url": "https://www.tixr.com/groups/ardmoremusichall/events/the-bowie-80th-birthday-bash-candy-volcano-212307?utm_campaign=jambase&amp;utm_source=jambase"
+ },
+ "523509": {
+  "checked": "2026-12-23",
+  "source": "jsonld",
+  "time": "16:00",
+  "url": "https://www.ardmoremusichall.com/?utm_source=jambase"
+ },
+ "523510": {
+  "checked": "2026-12-23",
+  "source": "venue-site:ardmoremusichall.com",
+  "time": "11:45",
+  "url": "https://www.tixr.com/groups/ardmoremusichall/events/music-of-taylor-swift-more-for-kids-ft-miss-cantaloupe-friends-218446?utm_campaign=jambase&amp;utm_source=jambase"
+ },
+ "523511": {
+  "checked": "2026-12-23",
+  "source": "venue-site:ardmoremusichall.com",
+  "time": "19:30",
+  "url": "https://www.tixr.com/groups/ardmoremusichall/events/donna-the-buffalo-213882?utm_campaign=jambase&amp;utm_source=jambase"
+ },
+ "523512": {
+  "checked": "2026-12-23",
+  "source": "venue-site:ardmoremusichall.com",
+  "time": "20:00",
+  "url": "https://www.tixr.com/groups/ardmoremusichall/events/the-white-buffalo-213529?utm_campaign=jambase&amp;utm_source=jambase"
+ },
+ "523513": {
+  "checked": "2026-12-23",
+  "source": "venue-site:ardmoremusichall.com",
+  "time": "20:00",
+  "url": "https://www.tixr.com/groups/ardmoremusichall/events/foy-vance-174691?utm_source=jambase&amp;utm_campaign=jambase"
+ },
+ "523514": {
+  "checked": "2026-12-23",
+  "source": "venue-site:ardmoremusichall.com",
+  "time": "20:00",
+  "url": "https://www.tixr.com/groups/ardmoremusichall/events/shadowgrass-213209?utm_campaign=jambase&amp;utm_source=jambase"
+ },
+ "523515": {
+  "checked": "2026-12-23",
+  "source": "jsonld",
+  "time": "19:00",
+  "url": "https://prod-nts-api.seeticketsusa.us/v1.0.0/promote/YWZmOlNUVVMtNzA4MjcxOjE4/clickthru?utm_source=jambase"
+ },
+ "523516": {
+  "checked": "2026-12-23",
+  "source": "http:530",
+  "time": null,
+  "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fsilent-civilian-rebirth-of-the-dingbatz-tickets%2F15113963%3FREFERRAL_ID%3Dtmfeed&amp;utm_medium=affiliate&amp;utm_source=jambase"
+ },
+ "523517": {
+  "checked": "2026-12-23",
+  "source": "http:403",
+  "time": null,
+  "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fanthrophobia-frank-phobias-60th-birthday-bash-lititz-pennsylvania-03-06-2027%2Fevent%2F02006591DA53D261&amp;utm_medium=affiliate&amp;utm_source=jambase"
+ },
+ "523518": {
+  "checked": "2026-12-23",
+  "source": "venue-site:milkboyphilly.com",
+  "time": "20:30",
+  "url": "https://www.tixr.com/groups/milkboy/events/the-sponges-n2n-206217?utm_campaign=jambase&amp;utm_source=jambase"
+ },
+ "523519": {
+  "checked": "2026-12-23",
+  "source": "venue-site:milkboyphilly.com",
+  "time": "19:00",
+  "url": "https://www.tixr.com/groups/milkboy/events/hue-219327?utm_campaign=jambase&amp;utm_source=jambase"
+ },
+ "523520": {
+  "checked": "2026-12-23",
+  "source": "venue-site:milkboyphilly.com",
+  "time": "20:00",
+  "url": "https://www.tixr.com/groups/milkboy/events/post-saga-album-release-219591?utm_campaign=jambase&amp;utm_source=jambase"
+ },
+ "523521": {
+  "checked": "2026-12-23",
+  "source": "venue-site:milkboyphilly.com",
+  "time": "20:30",
+  "url": "https://www.tixr.com/groups/milkboy/events/squeaky-feet-218585?utm_campaign=jambase&amp;utm_source=jambase"
+ },
+ "523522": {
+  "checked": "2026-12-23",
+  "source": "http:530",
+  "time": null,
+  "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fdoom-gong-nikki-lopez-philly-tickets%2F15097473&amp;utm_medium=affiliate&amp;utm_source=jambase"
+ },
+ "523523": {
+  "checked": "2026-12-23",
+  "source": "http:530",
+  "time": null,
+  "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fzouz-nikki-lopez-philly-tickets%2F15101293&amp;utm_medium=affiliate&amp;utm_source=jambase"
+ },
+ "523524": {
+  "checked": "2026-12-23",
+  "source": "jsonld",
+  "time": "19:00",
+  "url": "https://link.dice.fm/K8bd46ae51eb?utm_source=jambase"
+ },
+ "523525": {
+  "checked": "2026-12-23",
+  "source": "venue-site:r5productions.com (name match)",
+  "time": "20:00",
+  "url": "https://etix.prf.hn/click/camref:1101lGKCg/destination:https://www.etix.com/ticket/p/49271276/couch-dog-philadelphia-philamoca?utm_source=jambase"
+ },
+ "523526": {
+  "checked": "2026-12-23",
+  "source": "http:403",
+  "time": null,
+  "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fsoulfly-nailbomb-incite-reading-pennsylvania-05-01-2027%2Fevent%2F0200658EED39C3B3&amp;utm_medium=affiliate&amp;utm_source=jambase"
+ },
+ "523527": {
+  "checked": "2026-12-23",
+  "source": "http:403",
+  "time": null,
+  "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fkorpiklaani-reading-pennsylvania-05-13-2027%2Fevent%2F0200658ED9E6A726&amp;utm_medium=affiliate&amp;utm_source=jambase"
+ },
+ "523528": {
+  "checked": "2026-12-23",
+  "source": "http:403",
+  "time": null,
+  "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fotep-reading-pennsylvania-05-28-2027%2Fevent%2F02006591A1A67666&amp;utm_medium=affiliate&amp;utm_source=jambase"
+ },
+ "523529": {
+  "checked": "2026-12-23",
+  "source": "blocked-site",
+  "time": null,
+  "url": "https://www.axs.com/events/1754482/reel-big-fish-tickets?cid=usaffjambase&amp;utm_source=jambase"
+ },
+ "523530": {
+  "checked": "2026-12-23",
+  "source": "no-time-found",
+  "time": null,
+  "url": "https://theticketing.co/e/sambafeb21?utm_medium=referral&amp;utm_campaign=jambase_integration&amp;utm_source=jambase"
+ },
+ "523531": {
+  "checked": "2026-12-23",
+  "source": "no-time-found",
+  "time": null,
+  "url": "https://theticketing.co/e/bigdamnband?utm_medium=referral&amp;utm_campaign=jambase_integration&amp;utm_source=jambase"
+ },
+ "523532": {
+  "checked": "2026-12-23",
+  "source": "no-time-found",
+  "time": null,
+  "url": "https://theticketing.co/e/animenight?utm_medium=referral&amp;utm_campaign=jambase_integration&amp;utm_source=jambase"
+ },
+ "523533": {
+  "checked": "2026-12-23",
+  "source": "http:403",
+  "time": null,
+  "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fmayday-parade-a-lesson-in-romantics-philadelphia-pennsylvania-05-24-2027%2Fevent%2F02006588BFB3BF7C&amp;utm_medium=affiliate&amp;utm_source=jambase"
+ },
+ "523534": {
+  "checked": "2026-12-23",
+  "source": "no-time-found",
+  "time": null,
+  "url": "http://www.philauu.org/?utm_source=jambase"
+ },
+ "523535": {
+  "checked": "2026-12-23",
+  "source": "blocked-site",
+  "time": null,
+  "url": "https://www.tixr.com/groups/themillrockdale/events/emmanuel-ohmeng-iii-perpetual-motion-altruistic-vision-gps-214952?utm_campaign=jambase&amp;utm_source=jambase"
+ },
+ "523536": {
+  "checked": "2026-12-23",
+  "source": "jsonld",
+  "time": "15:00",
+  "url": "https://www.jambase.com/show/eddie-lightner-the-potomac-pickers-the-mill-at-rockdale-20270411"
+ },
+ "523537": {
+  "checked": "2026-12-23",
+  "source": "jsonld",
+  "time": "18:30",
+  "url": "https://link.dice.fm/Nea233ca24da?utm_source=jambase"
+ },
+ "523538": {
+  "checked": "2026-12-23",
+  "source": "no-time-found",
+  "time": null,
+  "url": "https://www.jambase.com/show/lydia-loveless-the-state-theatre-the-attic-20270312"
+ },
+ "523539": {
+  "checked": "2026-12-23",
+  "source": "http:403",
+  "time": null,
+  "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fluke-combs-uk-asbury-park-new-jersey-04-23-2027%2Fevent%2F000065884E1B119C&amp;utm_medium=affiliate&amp;utm_source=jambase"
+ },
+ "523540": {
+  "checked": "2026-12-23",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://link.dice.fm/y1b1e9a2bcff?utm_source=jambase"
+ },
+ "523541": {
+  "checked": "2026-12-23",
+  "source": "venue-site:undergroundarts.org",
+  "time": "20:30",
+  "url": "https://www.tixr.com/groups/undergroundarts/events/underground-arts-discotopia-with-robert-drake-219312?utm_campaign=jambase&amp;utm_source=jambase"
+ },
+ "523542": {
+  "checked": "2026-12-23",
+  "source": "venue-site:undergroundarts.org",
+  "time": "20:00",
+  "url": "https://www.tixr.com/groups/undergroundarts/events/underground-arts-high-june-218587?utm_campaign=jambase&amp;utm_source=jambase"
+ },
+ "523543": {
+  "checked": "2026-12-23",
+  "source": "venue-site:undergroundarts.org",
+  "time": "20:30",
+  "url": "https://www.tixr.com/groups/undergroundarts/events/underground-arts-york-street-hustle-plays-amy-winehouse-218614?utm_campaign=jambase&amp;utm_source=jambase"
+ },
+ "523544": {
+  "checked": "2026-12-23",
+  "source": "venue-site:undergroundarts.org",
+  "time": "18:45",
+  "url": "https://www.tixr.com/groups/undergroundarts/events/underground-arts-unto-others-219233?utm_campaign=jambase&amp;utm_source=jambase"
+ },
+ "523545": {
+  "checked": "2026-12-23",
+  "source": "venue-site:undergroundarts.org",
+  "time": "20:00",
+  "url": "https://www.tixr.com/groups/undergroundarts/events/underground-arts-windhand-216770?utm_campaign=jambase&amp;utm_source=jambase"
+ },
+ "523546": {
+  "checked": "2026-12-23",
+  "source": "venue-site:aeg:Union Transfer (name match)",
+  "time": "19:00",
+  "url": "http://www.utphilly.com/?utm_source=jambase"
+ },
+ "523547": {
+  "checked": "2026-12-23",
+  "source": "venue-site:aeg:Union Transfer",
+  "time": "20:00",
+  "url": "https://www.axs.com/events/1749686/ladytron-tickets?cid=usaffjambase&amp;utm_source=jambase"
+ },
+ "523548": {
+  "checked": "2026-12-23",
+  "source": "venue-site:aeg:Union Transfer",
+  "time": "20:00",
+  "url": "https://www.axs.com/events/1746671/mike-tickets?cid=usaffjambase&amp;utm_source=jambase"
+ },
+ "523549": {
+  "checked": "2026-12-23",
+  "source": "blocked-site",
+  "time": null,
+  "url": "https://www.tixr.com/groups/wowphilly/events/octave-cat-project-warehouse-set-solar-circuit-sidechain-set-wessanders-b2b-jezze-b-closing-set-219462"
+ },
+ "523550": {
+  "checked": "2026-12-23",
+  "source": "blocked-site",
+  "time": null,
+  "url": "https://www.tixr.com/groups/wowphilly/events/sanzu-x-7l-deathmatch-tour-rd-2-218791?utm_campaign=jambase&amp;utm_source=jambase"
+ },
+ "523551": {
+  "checked": "2026-12-23",
+  "source": "http:403",
+  "time": null,
+  "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fslayyyter-wort-man-in-the-world-philadelphia-pennsylvania-06-15-2027%2Fevent%2F30006555D1C10EFC&amp;utm_medium=affiliate&amp;utm_source=jambase"
  }
 }
