@@ -49,6 +49,13 @@
 "rsvp": "https://www.eventbrite.com/e/volunteer-with-chicago-furniture-bank-tickets-2007535864813"
 }
 },
+"https://buildoutalliance.org/upcoming-events/2027-02-nyc-kickoff-social-with-aiany-lgbtqia-alliance": {
+"events": [],
+"fetched": "2026-12-24",
+"info": {
+"rsvp": "https://www.eventbrite.com/e/kickoff-social-with-aiany-lgbtqia-alliance-tickets-2007691666821"
+}
+},
 "https://buildoutalliance.org/upcoming-events/2027-03-sf-queer-bowling-with-mbc": {
 "events": [],
 "fetched": "2026-12-21",
@@ -174,12 +181,12 @@
 }
 }
 },
-"last_run": "2026-12-24T06:22:50.110060+00:00",
+"last_run": "2026-12-24T17:32:36.190982+00:00",
 "sources": {
 "qt_buildout": {
 "checked": "2026-12-24",
 "error": "",
-"events": 5
+"events": 6
 },
 "qt_lgbttech": {
 "checked": "2026-12-24",

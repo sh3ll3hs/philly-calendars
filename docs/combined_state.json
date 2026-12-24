@@ -126,7 +126,7 @@
 },
 "https://statesidelive.com/events-and-entertainment/events/holiday-music-12-26": {
 "events": [],
-"fetched": "2026-12-13"
+"fetched": "2026-12-24"
 },
 "https://statesidelive.com/events-and-entertainment/events/lunch-with-santa-12-20": {
 "events": [],
@@ -134,7 +134,7 @@
 },
 "https://statesidelive.com/events-and-entertainment/events/lunch-with-santa-12-27": {
 "events": [],
-"fetched": "2026-12-15"
+"fetched": "2026-12-24"
 },
 "https://statesidelive.com/events-and-entertainment/events/new-years-eve-live-philly": {
 "events": [],
@@ -142,7 +142,7 @@
 },
 "https://statesidelive.com/events-and-entertainment/events/philadelphia-vs-houston": {
 "events": [],
-"fetched": "2026-12-13"
+"fetched": "2026-12-24"
 },
 "https://statesidelive.com/events-and-entertainment/events/philadelphia-vs-seattle": {
 "events": [],
@@ -5540,7 +5540,7 @@
 "fetched": "2026-12-18"
 }
 },
-"last_run": "2026-12-24T06:21:58.811009+00:00",
+"last_run": "2026-12-24T17:31:50.097788+00:00",
 "sources": {
 "2ndstfestival": {
 "checked": "2026-12-24",
@@ -6110,7 +6110,7 @@
 "pennmuseum": {
 "checked": "2026-12-24",
 "error": "",
-"events": 13
+"events": 14
 },
 "philaathenaeum": {
 "checked": "2026-12-24",
@@ -6145,7 +6145,7 @@
 "phillyjazzscene": {
 "checked": "2026-12-24",
 "error": "",
-"events": 114
+"events": 115
 },
 "phillyorchards": {
 "checked": "2026-12-24",
