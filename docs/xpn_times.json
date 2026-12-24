@@ -7120,5 +7120,17 @@
   "source": "http:403",
   "time": null,
   "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fslayyyter-wort-man-in-the-world-philadelphia-pennsylvania-06-15-2027%2Fevent%2F30006555D1C10EFC&amp;utm_medium=affiliate&amp;utm_source=jambase"
+ },
+ "523766": {
+  "checked": "2026-12-24",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://hvstage.org/event/rbc-indie-series-teen-idle-with-gazee/"
+ },
+ "523772": {
+  "checked": "2026-12-24",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://events.humanitix.com/west-art-presents-snacktime"
  }
 }

@@ -4322,20 +4322,5 @@
   "source": "html",
   "needs_manual": false,
   "room": "TD Pavilion"
- },
- {
-  "venue": "The Queen",
-  "title": "Lyric Drive & Friends",
-  "subtitle": "with Special Guests Phil Young and Dave Mauk",
-  "date": "2027-12-23",
-  "show_time": "20:00",
-  "doors_time": "19:00",
-  "set_times": [],
-  "url": "https://thequeenwilmington.com/events/lyric-drive-friends/",
-  "ticket_url": "https://www.ticketmaster.com/lyric-drive-friends-wilmington-delaware-12-23-2026/event/0200658292926086",
-  "price": null,
-  "source": "html",
-  "needs_manual": false,
-  "room": "The Crown"
  }
 ]
