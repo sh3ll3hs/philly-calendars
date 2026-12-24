@@ -107,6 +107,24 @@
   "url": "https://phillygaycalendar.com/events/strip-thursdays-all-male-revue/",
   "venue": "Bar X"
  },
+ "29449-2026-12-31": {
+  "address": "255 S Camac St, Philadelphia, PA 19107, USA",
+  "all_day": false,
+  "cats": [
+   "Performance"
+  ],
+  "date": "2026-12-31",
+  "desc": "Thursday nights at Bar X turn up the heat, and it starts early. 9:00 PM: All American Boys Real Men of Philly Male Revue presents a warm-up you don\u2019t want to miss, featuring your fav jocks. Get there early, grab\u2026",
+  "end": "2026-12-31T23:55:00",
+  "id": 29449,
+  "performers": "",
+  "start": "2026-12-31T21:00:00",
+  "ticket": "",
+  "time": "4:00 PM \u2013 6:55 PM",
+  "title": "Men of Philly Male Revue",
+  "url": "https://phillygaycalendar.com/events/strip-thursdays-all-male-revue/",
+  "venue": "Bar X"
+ },
  "30290-2026-10-31": {
   "address": "1 Boathouse Row, Philadelphia, PA 19130",
   "all_day": false,
@@ -6966,6 +6984,67 @@
   "url": "https://phillygaycalendar.com/events/queer-run-holiday-lights-run/",
   "venue": "Uptown Beer Garden"
  },
+ "47426-2026-12-31": {
+  "address": "1509 South Street, Philadelphia, PA 19146, USA",
+  "all_day": false,
+  "cats": [
+   "Dance Party",
+   "Drag",
+   "Seasonal / Holiday"
+  ],
+  "date": "2026-12-31",
+  "desc": "Start the new year off right with a night of drag. A special New Year's Eve show hosted by Miss Lisa Lisa, featuring Brittany Lynn, Theo Retical, Athena Chanteuse, Karen Vonsay and Calliope, with an NYE toast. Tables can be\u2026",
+  "end": "2027-01-01T02:00:00",
+  "id": 47426,
+  "performers": "Athena Chanteuse, Brittany Lynn, Calliope, Karen Vonsay, Lisa Lisa, Theo Retical Balls",
+  "start": "2026-12-31T22:00:00",
+  "ticket": "https://www.instagram.com/p/Dggpc6nsBKv/",
+  "time": "5:00 PM \u2013 9:00 PM",
+  "title": "New Year\u2019s Eve Party",
+  "url": "https://phillygaycalendar.com/events/new-years-eve-party/",
+  "venue": "Bob & Barbara's"
+ },
+ "47428-2026-12-31": {
+  "address": "700 North 2nd Street, Philadelphia, PA",
+  "all_day": false,
+  "cats": [
+   "Dance Party",
+   "Lesbian",
+   "Seasonal / Holiday",
+   "Trans"
+  ],
+  "date": "2026-12-31",
+  "desc": "Bug Bop is a hyperpop focused party built for the trans, sapphic, and queer community. Ring in 2027 upstairs at The 700 with tunes by Callaia, Firestone, Gravers Lane, Deluxe Ultra, and miip miip. Includes the countdown to Northern Liberties\u2026",
+  "end": "2027-01-01T02:00:00",
+  "id": 47428,
+  "performers": "Callaia, Deluxe Ultra, Firestone, Gravers Lane, miip miip",
+  "start": "2026-12-31T21:00:00",
+  "ticket": "https://www.instagram.com/p/Dgf2XIuCT6o/",
+  "time": "4:00 PM \u2013 9:00 PM",
+  "title": "Bug Bop NYE",
+  "url": "https://phillygaycalendar.com/events/bug-bop-nye/",
+  "venue": "The 700 (Upstairs)"
+ },
+ "47430-2026-12-31": {
+  "address": "Above Rosie's Tacos, 624 S 6th Street",
+  "all_day": false,
+  "cats": [
+   "Dance Party",
+   "Lesbian",
+   "Seasonal / Holiday"
+  ],
+  "date": "2026-12-31",
+  "desc": "A New Year's Eve celebration just for the shes, theys, and gays. Two floors, dancing, drink specials, a midnight champagne toast, balloons, bubbles and door prizes in a private, safe, joyful space. Upstairs, dance all night under the disco ball\u2026",
+  "end": "2027-01-01T02:00:00",
+  "id": 47430,
+  "performers": "DJ Lexcstacy",
+  "start": "2026-12-31T21:00:00",
+  "ticket": "https://sickening.events/e/sip-city-sapphic-sparkle-nye/tickets",
+  "time": "4:00 PM \u2013 9:00 PM",
+  "title": "New Queers Eve: Sapphic Sparkle",
+  "url": "https://phillygaycalendar.com/events/new-queers-eve-sapphic-sparkle/",
+  "venue": "CLUB 624"
+ },
  "47463-2026-12-10": {
   "address": "1705 Chancellor Street, Philadelphia, PA 19103, USA",
   "all_day": false,
@@ -7310,6 +7389,25 @@
   "url": "https://phillygaycalendar.com/events/holiday-game-night/",
   "venue": "Arts Ballroom"
  },
+ "47658-2026-12-31": {
+  "address": "254, South 12th Street, Philadelphia, PA",
+  "all_day": false,
+  "cats": [
+   "Lesbian",
+   "People of Color"
+  ],
+  "date": "2026-12-31",
+  "desc": "New Queer's Eve: The Masquerade is a New Year's Eve party presented by SWAY Philly at 254 South 12th in the Gayborhood. The organizer bills it as Philly's biggest LGBT+ NYE party and the first one in the Gayborhood in\u2026",
+  "end": "2027-01-01T02:00:00",
+  "id": 47658,
+  "performers": "",
+  "start": "2026-12-31T22:00:00",
+  "ticket": "https://www.instagram.com/p/Dgu2cCLm6-g/?img_index=1",
+  "time": "5:00 PM \u2013 9:00 PM",
+  "title": "New Queer\u2019s Eve: The Masquerade",
+  "url": "https://phillygaycalendar.com/events/new-queers-eve-the-masquerade/",
+  "venue": "254"
+ },
  "47679-2026-12-15": {
   "address": "102 S 13th St, Philadelphia, PA 19107, USA",
   "all_day": false,
@@ -7467,6 +7565,26 @@
   "time": "2:00 PM \u2013 4:00 PM",
   "title": "Dykes Who Draw: Photo Booth Strip Decorating",
   "url": "https://phillygaycalendar.com/events/dykes-who-draw-photo-booth-strip-decorating/",
+  "venue": "Val's Lesbian Bar"
+ },
+ "47709-2026-12-31": {
+  "address": "605 S 3rd St, Philadelphia, PA 19147",
+  "all_day": false,
+  "cats": [
+   "Dance Party",
+   "Lesbian",
+   "Seasonal / Holiday"
+  ],
+  "date": "2026-12-31",
+  "desc": "Shed your skin, dance off the past year and maybe find someone to kiss at midnight. New Year's Eve at the lesbian bar with a lineup of DJs, GoGo dancers, tarot reading and more. Lighting by Vivian Black.",
+  "end": "2027-01-01T02:00:00",
+  "id": 47709,
+  "performers": "Adab, Ashleigh, Crittr, Discoplay, DIY FFS, Full Fat Dairy, Lorboo, One Eleven, Savvy Baby, Security Dog, St. Ro King, Tiffany Carr",
+  "start": "2026-12-31T19:00:00",
+  "ticket": "https://www.instagram.com/p/Dgx7e96BKHa/",
+  "time": "2:00 PM \u2013 9:00 PM",
+  "title": "NYE 2027 at Val\u2019s Lesbian Bar",
+  "url": "https://phillygaycalendar.com/events/nye-2027-at-vals-lesbian-bar/",
   "venue": "Val's Lesbian Bar"
  },
  "47727-2026-12-16": {
@@ -7744,6 +7862,45 @@
   "time": "4:00 PM \u2013 9:00 PM",
   "title": "Planet Jo: Holiday Dance Party",
   "url": "https://phillygaycalendar.com/events/planet-jo-holiday-dance-party/",
+  "venue": "Franky Bradley's"
+ },
+ "47844-2026-12-31": {
+  "address": "216 S 11th St, Philadelphia, PA 19107, USA",
+  "all_day": false,
+  "cats": [
+   "Dance Party",
+   "Drag",
+   "Seasonal / Holiday"
+  ],
+  "date": "2026-12-31",
+  "desc": "New Year's Eve disco party at Strangelove's, presented with Henn House Events. Music on the second floor by Sunryze, plus pop up drag performances on the 2nd floor. GA access includes a second floor cash bar and light bites. VIP\u2026",
+  "end": "2027-01-01T02:00:00",
+  "id": 47844,
+  "performers": "Sunryze",
+  "start": "2026-12-31T21:00:00",
+  "ticket": "https://www.instagram.com/p/Dg68Guvxbco/",
+  "time": "4:00 PM \u2013 9:00 PM",
+  "title": "NYE 2027 Disco",
+  "url": "https://phillygaycalendar.com/events/nye-2027-disco/",
+  "venue": "Strangelove\u2019s"
+ },
+ "47848-2026-12-31": {
+  "address": "1320 Chancellor St, Philadelphia, PA 19107, USA",
+  "all_day": false,
+  "cats": [
+   "Dance Party",
+   "Seasonal / Holiday"
+  ],
+  "date": "2026-12-31",
+  "desc": "Ring in 2027 at Franky Bradley's across five rooms: Franky's Club with Kid Roc & Apollo, West Club with Chris Urban, Franky's Main Bar with Ian Saint Laurent, The Disco with Flakka fr. Bria G, and The Atrium with Xio.\u2026",
+  "end": "2027-01-01T02:00:00",
+  "id": 47848,
+  "performers": "Apollo, Bria G, Chris Urban, Flakka, Ian Saint Laurent, Kid Roc, XIO",
+  "start": "2026-12-31T21:00:00",
+  "ticket": "https://www.eventbrite.com/e/nye-27-tickets-2006344801310?aff=ebdsoporgprofile",
+  "time": "4:00 PM \u2013 9:00 PM",
+  "title": "New Year\u2019s Eve 2027",
+  "url": "https://phillygaycalendar.com/events/new-years-eve-2027/",
   "venue": "Franky Bradley's"
  },
  "47893-2026-12-19": {
@@ -8249,5 +8406,25 @@
   "title": "Sleepover: Basic Instinct",
   "url": "https://phillygaycalendar.com/events/sleepover-basic-instinct/",
   "venue": "254"
+ },
+ "48159-2026-12-31": {
+  "address": "206 Quince Street, Philadelphia, PA, USA",
+  "all_day": false,
+  "cats": [
+   "Dance Party",
+   "Leather",
+   "Seasonal / Holiday"
+  ],
+  "date": "2026-12-31",
+  "desc": "The Philadelphians MC present Crank Shaft, a New Year's Eve gear party. Drop the Ball(s) with music by Catharsis. Four floors, four times the fun.",
+  "end": "2027-01-01T02:00:00",
+  "id": 48159,
+  "performers": "Catharsis",
+  "start": "2026-12-31T22:00:00",
+  "ticket": "https://www.instagram.com/p/DhPVDuah3IR/",
+  "time": "5:00 PM \u2013 9:00 PM",
+  "title": "Crank Shaft Gear Party \u2013 Drop the Ball(s)",
+  "url": "https://phillygaycalendar.com/events/crank-shaft-gear-party-drop-the-balls/",
+  "venue": "The Bike Stop"
  }
 }

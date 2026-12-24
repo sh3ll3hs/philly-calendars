@@ -1,65 +1,5 @@
 [
  {
-  "venue": "Parx Casino",
-  "title": "Sway Duo featuring Joanne Farrell",
-  "subtitle": null,
-  "date": "2026-12-23",
-  "show_time": "17:00",
-  "doors_time": null,
-  "set_times": [],
-  "url": "https://www.parxcasino.com/bensalem/calendar",
-  "ticket_url": null,
-  "price": null,
-  "source": "json",
-  "needs_manual": false,
-  "room": "Liberty Bell Gastropub"
- },
- {
-  "venue": "Sellersville Theater",
-  "title": "Songs For The Season sung by Eddie Bruce ft. Sue Matsuki",
-  "subtitle": null,
-  "date": "2026-12-23",
-  "show_time": "19:30",
-  "doors_time": "19:00",
-  "set_times": [],
-  "url": "https://www.st94.com/events/eddie-bruce-sings-songs-for-the-season/",
-  "ticket_url": "https://www.etix.com/ticket/p/64887074/songs-for-the-season-sung-by-eddie-bruce-ftsue-matsuki-sellersville-sellersville-theater-1894",
-  "price": "$35 to $62",
-  "source": "html",
-  "needs_manual": false,
-  "room": "Sellersville Theater 1894"
- },
- {
-  "venue": "Parx Casino",
-  "title": "Kyla Nicole Healey",
-  "subtitle": "Holiday Show",
-  "date": "2026-12-23",
-  "show_time": "20:00",
-  "doors_time": null,
-  "set_times": [],
-  "url": "https://www.parxcasino.com/bensalem/calendar",
-  "ticket_url": null,
-  "price": null,
-  "source": "json",
-  "needs_manual": false,
-  "room": "360"
- },
- {
-  "venue": "The Queen",
-  "title": "Lyric Drive & Friends",
-  "subtitle": "with Special Guests Phil Young and Dave Mauk",
-  "date": "2026-12-23",
-  "show_time": "20:00",
-  "doors_time": "19:00",
-  "set_times": [],
-  "url": "https://thequeenwilmington.com/events/lyric-drive-friends/",
-  "ticket_url": "https://www.ticketmaster.com/lyric-drive-friends-wilmington-delaware-12-23-2026/event/0200658292926086",
-  "price": null,
-  "source": "html",
-  "needs_manual": false,
-  "room": "The Crown"
- },
- {
   "venue": "Sellersville Theater",
   "title": "Christmas Eve Lunch",
   "subtitle": null,
@@ -4382,5 +4322,20 @@
   "source": "html",
   "needs_manual": false,
   "room": "TD Pavilion"
+ },
+ {
+  "venue": "The Queen",
+  "title": "Lyric Drive & Friends",
+  "subtitle": "with Special Guests Phil Young and Dave Mauk",
+  "date": "2027-12-23",
+  "show_time": "20:00",
+  "doors_time": "19:00",
+  "set_times": [],
+  "url": "https://thequeenwilmington.com/events/lyric-drive-friends/",
+  "ticket_url": "https://www.ticketmaster.com/lyric-drive-friends-wilmington-delaware-12-23-2026/event/0200658292926086",
+  "price": null,
+  "source": "html",
+  "needs_manual": false,
+  "room": "The Crown"
  }
 ]
