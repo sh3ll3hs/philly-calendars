@@ -1,37 +1,5 @@
 [
  {
-  "venue": "Sellersville Theater",
-  "title": "Christmas Eve Lunch",
-  "subtitle": null,
-  "date": "2026-12-24",
-  "show_time": "11:00",
-  "doors_time": null,
-  "set_times": [],
-  "url": "https://www.st94.com/events/christmas-eve-luncheon-4/",
-  "ticket_url": "https://www.etix.com/ticket/p/42986076/christmas-eve-lunch-sellersville-the-washington-house",
-  "price": null,
-  "source": "html",
-  "needs_manual": false,
-  "room": "The Washington House"
- },
- {
-  "venue": "SOUTH Jazz Club",
-  "title": "Maya Belardo & V Shayne Frederick: Home for the Holidays",
-  "subtitle": null,
-  "date": "2026-12-24",
-  "show_time": "18:30",
-  "doors_time": null,
-  "set_times": [
-   "18:30",
-   "21:00"
-  ],
-  "url": "https://www.southjazzkitchen.com/event/maya-belardo-v-shayne-frederick-home-for-the-holidays-dec-24-630pm-900pm/",
-  "ticket_url": null,
-  "price": null,
-  "source": "html",
-  "needs_manual": false
- },
- {
   "venue": "Dawson Street Pub",
   "title": "Billy Penn Band with Cosmik Caravan and Ms. J and the Cresson St. Band",
   "subtitle": null,
@@ -1103,6 +1071,23 @@
   "room": "The Washington House"
  },
  {
+  "venue": "SOUTH Jazz Club",
+  "title": "The One People Band with Eric Wortham & Zeek Burse",
+  "subtitle": null,
+  "date": "2027-01-22",
+  "show_time": "19:00",
+  "doors_time": null,
+  "set_times": [
+   "19:00",
+   "21:30"
+  ],
+  "url": "https://www.southjazzkitchen.com/event/the-one-people-band-with-eric-wortham-zeek-burse-fri-sat-sun-jan-22-24-showtimes-vary-by-day/",
+  "ticket_url": null,
+  "price": null,
+  "source": "html-detail",
+  "needs_manual": false
+ },
+ {
   "venue": "Parx Casino",
   "title": "Ashanti",
   "subtitle": null,
@@ -1163,6 +1148,23 @@
   "room": "Xlounge"
  },
  {
+  "venue": "SOUTH Jazz Club",
+  "title": "The One People Band with Eric Wortham & Zeek Burse",
+  "subtitle": null,
+  "date": "2027-01-23",
+  "show_time": "19:00",
+  "doors_time": null,
+  "set_times": [
+   "19:00",
+   "21:30"
+  ],
+  "url": "https://www.southjazzkitchen.com/event/the-one-people-band-with-eric-wortham-zeek-burse-fri-sat-sun-jan-22-24-showtimes-vary-by-day/",
+  "ticket_url": null,
+  "price": null,
+  "source": "html-detail",
+  "needs_manual": false
+ },
+ {
   "venue": "Parx Casino",
   "title": "Almost Queen",
   "subtitle": "A Tribute To Queen",
@@ -1221,6 +1223,23 @@
   "source": "html",
   "needs_manual": false,
   "room": "Sellersville Theater 1894"
+ },
+ {
+  "venue": "SOUTH Jazz Club",
+  "title": "The One People Band with Eric Wortham & Zeek Burse",
+  "subtitle": null,
+  "date": "2027-01-24",
+  "show_time": "18:00",
+  "doors_time": null,
+  "set_times": [
+   "18:00",
+   "20:30"
+  ],
+  "url": "https://www.southjazzkitchen.com/event/the-one-people-band-with-eric-wortham-zeek-burse-fri-sat-sun-jan-22-24-showtimes-vary-by-day/",
+  "ticket_url": null,
+  "price": null,
+  "source": "html-detail",
+  "needs_manual": false
  },
  {
   "venue": "Sellersville Theater",

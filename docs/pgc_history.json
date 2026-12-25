@@ -7903,6 +7903,25 @@
   "url": "https://phillygaycalendar.com/events/new-years-eve-2027/",
   "venue": "Franky Bradley's"
  },
+ "47887-2027-01-01": {
+  "address": "1221 St James St, Philadelphia, PA 19107, USA",
+  "all_day": false,
+  "cats": [
+   "Dance Party",
+   "Lesbian"
+  ],
+  "date": "2027-01-01",
+  "desc": "All members of LGBTQ+ community & friends welcome to join us on the dance to bring in the New Year of 2027 together. Marianne\u2019s Mixers Presents: New Year\u2019s Day Dance Party The ball drops at 6:30. Who says you have\u2026",
+  "end": "2027-01-01T19:00:00",
+  "id": 47887,
+  "performers": "",
+  "start": "2027-01-01T15:00:00",
+  "ticket": "https://mariannesmixers.com",
+  "time": "10:00 AM \u2013 2:00 PM",
+  "title": "Marianne\u2019s Mixers present New year\u2019s Day Dance Party",
+  "url": "https://phillygaycalendar.com/events/mariannes-mixers-present-new-years-day-dance-party/",
+  "venue": "Voyeur Nightclub"
+ },
  "47893-2026-12-19": {
   "address": "101 Asbury Avenue, Asbury Park, NJ, USA",
   "all_day": false,
@@ -8094,6 +8113,26 @@
   "url": "https://phillygaycalendar.com/events/gilmore-girls-trivia/",
   "venue": "Little Gay Pub"
  },
+ "47954-2027-01-01": {
+  "address": "1123 Walnut St, Philadelphia, PA 19107",
+  "all_day": false,
+  "cats": [
+   "Dance Party",
+   "Drag",
+   "Seasonal / Holiday"
+  ],
+  "date": "2027-01-01",
+  "desc": "A New Year's Day night of music and drag at Little Big Planet with Moon Baby, Kasbaun, Brooke Falls, Scuemi and Polly Esther.",
+  "end": "2027-01-01T23:00:00",
+  "id": 47954,
+  "performers": "Brooke Falls, Kasbaun, Polly Esther, Scuemi, The Moon Baby",
+  "start": "2027-01-01T20:00:00",
+  "ticket": "https://www.instagram.com/p/DhBpkzUhutt/",
+  "time": "3:00 PM \u2013 6:00 PM",
+  "title": "Lets Have a Ball!",
+  "url": "https://phillygaycalendar.com/events/lets-have-a-ball/",
+  "venue": "Little Big Planet"
+ },
  "48007-2026-12-21": {
   "address": "254, South 12th Street, Philadelphia, PA",
   "all_day": false,
@@ -8151,6 +8190,27 @@
   "title": "Annual Holiday Dinner To-Go",
   "url": "https://phillygaycalendar.com/events/annual-holiday-dinner-to-go/",
   "venue": "Church of St Luke and the Epiphany"
+ },
+ "48023-2027-01-01": {
+  "address": "907 E Cathedral Road, Philadelphia, PA 19128",
+  "all_day": false,
+  "cats": [
+   "Community",
+   "Health & Wellness",
+   "Outdoor",
+   "Seasonal / Holiday"
+  ],
+  "date": "2027-01-01",
+  "desc": "Celebrate New Year's Day 2027 with a hike in the Wissahickon with your Out on the Trails hosts. A simple 2.5-3 mile loop with minimal elevation gain, 2/10 difficulty, about 90 minutes. Kid-friendly, and dogs on leash are welcome. The\u2026",
+  "end": "2027-01-01T14:00:00",
+  "id": 48023,
+  "performers": "@adventures.with.victor, Alyssa, Eden, Paige",
+  "start": "2027-01-01T11:00:00",
+  "ticket": "https://www.instagram.com/p/DhG6LQox4Ot/",
+  "time": "6:00 AM \u2013 9:00 AM",
+  "title": "First Gay Hike 2027 and Social",
+  "url": "https://phillygaycalendar.com/events/first-gay-hike-2027-and-social/",
+  "venue": "Wissahickon Valley Park (Houston Meadows)"
  },
  "48046-2026-12-24": {
   "address": "243 S Camac St, Philadelphia, PA 19107, USA",
