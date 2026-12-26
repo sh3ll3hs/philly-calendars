@@ -8585,5 +8585,99 @@
   "title": "Nut Cracker",
   "url": "https://phillygaycalendar.com/events/nut-cracker/",
   "venue": "Fabrika"
+ },
+ "48223-2026-12-27": {
+  "address": "1705 Chancellor Street, Philadelphia, PA 19103, USA",
+  "all_day": false,
+  "cats": [
+   "Dance Party"
+  ],
+  "date": "2026-12-27",
+  "desc": "Join us Sunday nights in Rittenhouse Square at Stir Lounge with cocktails, dancing, and live male performances.",
+  "end": "2026-12-27T23:00:00",
+  "id": 48223,
+  "performers": "Blake Banx, El Papi Chase",
+  "start": "2026-12-27T19:00:00",
+  "ticket": "",
+  "time": "2:00 PM \u2013 6:00 PM",
+  "title": "The Boys of Philly",
+  "url": "https://phillygaycalendar.com/events/the-boys-of-philly/",
+  "venue": "Stir Lounge"
+ },
+ "48245-2026-12-27": {
+  "address": "1320 Chancellor St, Philadelphia, PA 19107, USA",
+  "all_day": false,
+  "cats": [
+   "Arts & Theater",
+   "Drag"
+  ],
+  "date": "2026-12-27",
+  "desc": "Philly's premier drag show, featuring the best of Philadelphia and beyond. A special Sapphi and Jaffe edition with Sapphira Crist\u00e1l and Eric Jaffe, music by DJ Drootrax, Eli Fogner and special guests.",
+  "end": "2026-12-27T23:00:00",
+  "id": 48245,
+  "performers": "Drootrax, Eli Fogner, Sapphira Cristal",
+  "start": "2026-12-27T20:00:00",
+  "ticket": "https://www.instagram.com/p/DhWSpwpyyqW/",
+  "time": "3:00 PM \u2013 6:00 PM",
+  "title": "Showtime: Special Sapphi and Jaffe Edition",
+  "url": "https://phillygaycalendar.com/events/showtime-special-sapphi-and-jaffe-edition/",
+  "venue": "Franky Bradley's"
+ },
+ "48247-2026-12-29": {
+  "address": "102 S 13th St, Philadelphia, PA 19107, USA",
+  "all_day": false,
+  "cats": [
+   "Celebrity",
+   "Trivia"
+  ],
+  "date": "2026-12-29",
+  "desc": "The last trivia night of 2026 at The Little Gay Pub, with a Vanderpump Rules theme. Hosted by Bravo Stone Manor and Bravo While Baked. Doors open at 4pm.",
+  "end": "2026-12-29T22:30:00",
+  "id": 48247,
+  "performers": "Bravo Stone Manor, Bravo While Baked",
+  "start": "2026-12-29T19:30:00",
+  "ticket": "https://www.instagram.com/p/DhS4vstKyGk/",
+  "time": "2:30 PM \u2013 5:30 PM",
+  "title": "Vanderpump Rules Trivia",
+  "url": "https://phillygaycalendar.com/events/vanderpump-rules-trivia/",
+  "venue": "Little Gay Pub"
+ },
+ "48358-2026-12-26": {
+  "address": "605 S 3rd St, Philadelphia, PA 19147",
+  "all_day": false,
+  "cats": [
+   "Community",
+   "Lesbian"
+  ],
+  "date": "2026-12-26",
+  "desc": "A Butch-Femme mixer at Val's Lesbian Bar.",
+  "end": "2026-12-26T19:00:00",
+  "id": 48358,
+  "performers": "",
+  "start": "2026-12-26T16:00:00",
+  "ticket": "https://www.instagram.com/p/DhOQzrbGL0k/",
+  "time": "11:00 AM \u2013 2:00 PM",
+  "title": "Butch-Femme Mixer",
+  "url": "https://phillygaycalendar.com/events/butch-femme-mixer/",
+  "venue": "Val's Lesbian Bar"
+ },
+ "48360-2026-12-26": {
+  "address": "605 S 3rd St, Philadelphia, PA 19147",
+  "all_day": false,
+  "cats": [
+   "Dance Party",
+   "Lesbian"
+  ],
+  "date": "2026-12-26",
+  "desc": "Too Many Girlfriends, a free dance party.",
+  "end": "2026-12-27T02:00:00",
+  "id": 48360,
+  "performers": "",
+  "start": "2026-12-26T21:00:00",
+  "ticket": "https://www.instagram.com/p/DhOQzrbGL0k/",
+  "time": "4:00 PM \u2013 9:00 PM",
+  "title": "Too Many Girlfriends! Free Dance Party",
+  "url": "https://phillygaycalendar.com/events/too-many-girlfriends-free-dance-party/",
+  "venue": "Val's Lesbian Bar"
  }
 }
