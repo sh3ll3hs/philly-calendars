@@ -2979,21 +2979,6 @@
  },
  {
   "venue": "The Queen",
-  "title": "Damn The Torpedoes: Tom Petty Concert Experience",
-  "subtitle": null,
-  "date": "2027-03-13",
-  "show_time": "20:00",
-  "doors_time": "19:00",
-  "set_times": [],
-  "url": "https://thequeenwilmington.com/events/damn-the-torpedoes-tom-petty-concert-experience/",
-  "ticket_url": "https://www.ticketmaster.com/damn-the-torpedoes-tom-petty-concert-wilmington-delaware-03-13-2027/event/0200656392A537DE",
-  "price": null,
-  "source": "html",
-  "needs_manual": false,
-  "room": "The Crown"
- },
- {
-  "venue": "The Queen",
   "title": "Alaska Thunderf*ck: The Revolution Tour",
   "subtitle": null,
   "date": "2027-03-13",
@@ -3006,6 +2991,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "The Main Hall"
+ },
+ {
+  "venue": "The Queen",
+  "title": "Damn The Torpedoes: Tom Petty Concert Experience",
+  "subtitle": null,
+  "date": "2027-03-13",
+  "show_time": "20:00",
+  "doors_time": "19:00",
+  "set_times": [],
+  "url": "https://thequeenwilmington.com/events/damn-the-torpedoes-tom-petty-concert-experience/",
+  "ticket_url": "https://www.ticketmaster.com/damn-the-torpedoes-tom-petty-concert-wilmington-delaware-03-13-2027/event/0200656392A537DE",
+  "price": null,
+  "source": "html",
+  "needs_manual": false,
+  "room": "The Crown"
  },
  {
   "venue": "Parx Casino",
@@ -4118,6 +4118,21 @@
   "room": "Xcite Center"
  },
  {
+  "venue": "Sellersville Theater",
+  "title": "High Noon - A Tribute To Lynyrd Skynyrd & Southern Rock",
+  "subtitle": null,
+  "date": "2027-05-28",
+  "show_time": "20:00",
+  "doors_time": "19:30",
+  "set_times": [],
+  "url": "https://www.st94.com/events/high-noon-a-tribute-to-lynyrd-skynyrd-southern-rock-7/",
+  "ticket_url": "https://www.etix.com/ticket/p/74004174/high-noon-a-tribute-to-lynyrd-skynyrd-southern-rock-sellersville-sellersville-theater-1894",
+  "price": null,
+  "source": "html",
+  "needs_manual": false,
+  "room": "Sellersville Theater 1894"
+ },
+ {
   "venue": "Highmark Mann",
   "title": "Two Friends",
   "subtitle": null,
@@ -4251,6 +4266,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "TD Pavilion"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Randy Houser",
+  "subtitle": null,
+  "date": "2027-07-10",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
  },
  {
   "venue": "Highmark Mann",
