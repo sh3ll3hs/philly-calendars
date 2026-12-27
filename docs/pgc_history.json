@@ -524,6 +524,25 @@
   "url": "https://phillygaycalendar.com/events/showtunes-sunday-at-tavern-on-camac/",
   "venue": "Tavern on Camac"
  },
+ "37804-2027-01-03": {
+  "address": "243 S Camac St, Philadelphia, PA 19107, USA",
+  "all_day": false,
+  "cats": [
+   "Performance",
+   "Karaoke"
+  ],
+  "date": "2027-01-03",
+  "desc": "EVERY SUNDAYShowtunes Sunday at Tavern on CamacEvery Sunday from 8pm-1am!Come see my cultivated collection of videos from the best of Broadway, Tv, and Movies-ALL SHOWTUNES! SING OUT LOUISE!Free event!T.O.C.TAVERN ON CAMAC PRESENTSShowtunes SundayVIDEO DJING BY BRITTANY LYNN\u201cCURATED COLLECTION OF THE\u2026",
+  "end": "2027-01-03T23:55:00",
+  "id": 37804,
+  "performers": "",
+  "start": "2027-01-03T20:00:00",
+  "ticket": "",
+  "time": "3:00 PM \u2013 6:55 PM",
+  "title": "Showtunes Sunday",
+  "url": "https://phillygaycalendar.com/events/showtunes-sunday-at-tavern-on-camac/",
+  "venue": "Tavern on Camac"
+ },
  "38809-2026-11-27": {
   "address": "254, South 12th Street, Philadelphia, PA",
   "all_day": false,
@@ -1225,26 +1244,6 @@
   "url": "https://phillygaycalendar.com/events/outpro-meaningful-lgbtq-networking/",
   "venue": "Little Gay Pub"
  },
- "44099-2026-10-27": {
-  "address": "79 Nassau Street, Princeton, NJ",
-  "all_day": false,
-  "cats": [
-   "Arts & Theater",
-   "Halloween",
-   "Sober"
-  ],
-  "date": "2026-10-27",
-  "desc": "B-sharp, B-natural, Be YOU - in costume! Connect with fellow music lovers over some frighteningly fun pre-concert festivities before experiencing mezzo-soprano Ema Nikolovska and guitarist Sean Shibe in their genre-defying program inspired by Virginia Woolf\u2019s \"Orlando\" with your new connections.\u2026",
-  "end": "2026-10-27T21:30:00",
-  "id": 44099,
-  "performers": "Ema Nikolovska",
-  "start": "2026-10-27T18:30:00",
-  "ticket": "https://concerts.princeton.edu/events/26-27-do-re-meet-lgbtqia-and-allies-mingle-nikolovska-shibe/",
-  "time": "2:30 PM \u2013 5:30 PM",
-  "title": "Do-Re-Meet: LGBTQIA+ Halloween Mingle + Concert",
-  "url": "https://phillygaycalendar.com/events/do-re-meet-lgbtqia-halloween-mingle-concert/",
-  "venue": "Maclean House"
- },
  "44235-2026-11-01": {
   "address": "615 N Broad St, Philadelphia, PA 19123, USA",
   "all_day": false,
@@ -1348,26 +1347,6 @@
   "url": "https://phillygaycalendar.com/events/queens-giving-rooted-together-in-joy/",
   "venue": "Asian Arts Initiative"
  },
- "44394-2026-10-27": {
-  "address": "216 S 11th St, Philadelphia, PA 19107, USA",
-  "all_day": false,
-  "cats": [
-   "Community",
-   "Drag",
-   "Halloween"
-  ],
-  "date": "2026-10-27",
-  "desc": "Get Ready for the Ultimate Dragula Viewing Experience! Hello Uglies! \ud83d\udcfa Join us for an electrifying weekly drag viewing of Season 7 of The Boulet Brothers Dragula, where we\u2019ll be spilling blood (and tea) all night at Strangelove's! Bring your\u2026",
-  "end": "2026-10-27T21:00:00",
-  "id": 44394,
-  "performers": "Onyx Ondyx, Pi",
-  "start": "2026-10-27T19:00:00",
-  "ticket": "https://www.instagram.com/p/DeCphC8RMs8/",
-  "time": "3:00 PM",
-  "title": "The Boulet Brothers Dragula Season 7 Weekly Viewing Party",
-  "url": "https://phillygaycalendar.com/events/the-boulet-brothers-dragula-season-7-weekly-viewing-party/",
-  "venue": "Strangelove\u2019s"
- },
  "44464-2026-12-05": {
   "address": "4014 Walnut Street, Philadelphia, PA",
   "all_day": false,
@@ -1467,26 +1446,6 @@
   "title": "80s Prom Night \u2013 A PGMC Dance Party",
   "url": "https://phillygaycalendar.com/events/80s-prom-night-a-pgmc-dance-party/",
   "venue": "Voyeur Nightclub"
- },
- "44545-2026-10-27": {
-  "address": "330 South 13th Street, Philadelphia, PA, USA",
-  "all_day": false,
-  "cats": [
-   "Sober",
-   "Talks & Workshops",
-   "Trans"
-  ],
-  "date": "2026-10-27",
-  "desc": "Join us for a free Gender Affirming Voice Workshop with Wes Harris of Philadelphia Voice Studio on Tuesday, October 27th from 6-8pm! Wes Harris (he/they) is a music educator and voice coach who specializes in gender-affirming voice and communication. He\u2026",
-  "end": "2026-10-27T20:00:00",
-  "id": 44545,
-  "performers": "Wes Harris",
-  "start": "2026-10-27T18:00:00",
-  "ticket": "https://www.waygay.org/calendar",
-  "time": "2:00 PM \u2013 4:00 PM",
-  "title": "Gender-Affirming Voice Workshop with Wes Harris",
-  "url": "https://phillygaycalendar.com/events/gender-affirming-voice-workshop-with-wes-harris/",
-  "venue": "Church of St Luke and the Epiphany"
  },
  "44545-2026-12-08": {
   "address": "330 South 13th Street, Philadelphia, PA, USA",
@@ -2271,22 +2230,6 @@
   "url": "https://phillygaycalendar.com/events/nightmare-on-sway-street-the-sway-halloween-bash/",
   "venue": "World Cafe Live"
  },
- "44778-2026-10-27": {
-  "address": "1220 Chancellor street",
-  "all_day": false,
-  "cats": [],
-  "date": "2026-10-27",
-  "desc": "Welcome to Soap on a Rope!Get ready for an unforgettable evening as the Philly Bondage Club teams up with Club Philly for the very first time! Dive into a world of exploration and freedom, where all gender identities are celebrated\u2026",
-  "end": "2026-10-27T22:00:00",
-  "id": 44778,
-  "performers": "",
-  "start": "2026-10-27T20:00:00",
-  "ticket": "https://www.instagram.com/p/DeiCiFtlVgX/?img_index=1",
-  "time": "4:00 PM",
-  "title": "Soap on a Rope",
-  "url": "https://phillygaycalendar.com/events/soap-on-a-rope/",
-  "venue": "Club Philly"
- },
  "44780-2026-11-11": {
   "address": "Above Rosie's Tacos, 624 S 6th Street",
   "all_day": false,
@@ -2461,25 +2404,6 @@
   "title": "A Second Healing: A Gathering",
   "url": "https://phillygaycalendar.com/events/a-second-healing-a-gathering/",
   "venue": "Church of St Luke and the Epiphany"
- },
- "44891-2026-10-27": {
-  "address": "101 Asbury Avenue, Asbury Park, NJ, USA",
-  "all_day": false,
-  "cats": [
-   "Drag",
-   "Halloween"
-  ],
-  "date": "2026-10-27",
-  "desc": "Join us every Tuesday at Paradise for Bingo with Jolina Jasmine \u2014 where the balls are rolling, the prizes are flowing, and the energy is absolutely electric! Jolina brings the glam, the giggles, and just the right amount of sass\u2026",
-  "end": "2026-10-27T23:30:00",
-  "id": 44891,
-  "performers": "Jolina Jasmine",
-  "start": "2026-10-27T21:00:00",
-  "ticket": "https://www.paradisenj.com",
-  "time": "5:00 PM \u2013 7:30 PM",
-  "title": "Bingo",
-  "url": "https://phillygaycalendar.com/events/bingo-4/",
-  "venue": "Paradise"
  },
  "44899-2026-12-05": {
   "address": "1009 Canal St, Philadelphia, PA, USA",
@@ -2842,6 +2766,25 @@
   "id": 45036,
   "performers": "Blake Banx, El Papi Chase",
   "start": "2026-12-27T17:00:00",
+  "ticket": "",
+  "time": "12:00 PM \u2013 5:00 PM",
+  "title": "Boyz of Philly",
+  "url": "https://phillygaycalendar.com/events/boyz-of-philly/",
+  "venue": "Stir Lounge"
+ },
+ "45036-2027-01-03": {
+  "address": "1705 Chancellor Street, Philadelphia, PA 19103, USA",
+  "all_day": false,
+  "cats": [
+   "Dance Party",
+   "Happy Hour"
+  ],
+  "date": "2027-01-03",
+  "desc": "Philly's sexiest men are dancing at Stir in Rittenhouse on Sundays starting at 5pm for Happy Hour.",
+  "end": "2027-01-03T22:00:00",
+  "id": 45036,
+  "performers": "Blake Banx, El Papi Chase",
+  "start": "2027-01-03T17:00:00",
   "ticket": "",
   "time": "12:00 PM \u2013 5:00 PM",
   "title": "Boyz of Philly",
@@ -3625,6 +3568,25 @@
   "id": 45997,
   "performers": "",
   "start": "2026-12-27T12:00:00",
+  "ticket": "https://fabrikaphilly.com/events/drag-brunch-sunday?utm_source=phillygaycalendar&utm_medium=calendar&utm_campaign=drag-brunch",
+  "time": "7:00 AM \u2013 10:45 AM",
+  "title": "Drag Brunch at Fabrika",
+  "url": "https://phillygaycalendar.com/events/drag-brunch-at-fabrika-2/",
+  "venue": "Fabrika"
+ },
+ "45997-2027-01-03": {
+  "address": "1108 Frankford Ave, Philadelphia, PA 19125, USA",
+  "all_day": false,
+  "cats": [
+   "Brunch",
+   "Drag"
+  ],
+  "date": "2027-01-03",
+  "desc": "Drag Brunch at Fabrika, every Sunday in Fishtown. Brunch starts at 12:00 PM and the show begins at 1:00 PM: iconic queens, rotating guest performers and RuPaul's Drag Race alumni on Fabrika's 360\u00b0 hydraulic stage, with a full brunch menu\u2026",
+  "end": "2027-01-03T15:45:00",
+  "id": 45997,
+  "performers": "",
+  "start": "2027-01-03T12:00:00",
   "ticket": "https://fabrikaphilly.com/events/drag-brunch-sunday?utm_source=phillygaycalendar&utm_medium=calendar&utm_campaign=drag-brunch",
   "time": "7:00 AM \u2013 10:45 AM",
   "title": "Drag Brunch at Fabrika",
@@ -8585,6 +8547,46 @@
   "title": "Nut Cracker",
   "url": "https://phillygaycalendar.com/events/nut-cracker/",
   "venue": "Fabrika"
+ },
+ "48171-2027-01-03": {
+  "address": "2101 E York St, Philadelphia PA 19125",
+  "all_day": false,
+  "cats": [
+   "Identity",
+   "Lesbian",
+   "Seasonal / Holiday"
+  ],
+  "date": "2027-01-03",
+  "desc": "ButchFemme Philly's January bar night with a New Year's Eve theme. Rewear your sparkles and sequins, or put on your best suit and tie, and count down to midnight (or 6pm) surrounded by butches and femmes. Billiards, foosball, darts, and\u2026",
+  "end": "2027-01-03T19:00:00",
+  "id": 48171,
+  "performers": "",
+  "start": "2027-01-03T16:00:00",
+  "ticket": "https://www.instagram.com/p/DhOCotrkU44/",
+  "time": "11:00 AM \u2013 2:00 PM",
+  "title": "New Year\u2019s Eve Themed Bar Night",
+  "url": "https://phillygaycalendar.com/events/new-years-eve-themed-bar-night/",
+  "venue": "The Monkey Club"
+ },
+ "48173-2027-01-03": {
+  "address": "605 S 3rd St, Philadelphia, PA 19147",
+  "all_day": false,
+  "cats": [
+   "Community",
+   "Lesbian",
+   "Talks & Workshops"
+  ],
+  "date": "2027-01-03",
+  "desc": "A Charmer workshop: an afternoon of intention setting and intuitive collage vision boards as we dream of the growth and joy 2027 will bring. You don't need to be gay to attend, but it certainly helps. All materials included.",
+  "end": "2027-01-03T18:00:00",
+  "id": 48173,
+  "performers": "",
+  "start": "2027-01-03T16:00:00",
+  "ticket": "https://www.instagram.com/p/DhG373UOd8D/",
+  "time": "11:00 AM \u2013 1:00 PM",
+  "title": "2027: Your Gayest Year Yet! Intention Setting & Vision Boards",
+  "url": "https://phillygaycalendar.com/events/2027-your-gayest-year-yet-intention-setting-vision-boards/",
+  "venue": "Val's Lesbian Bar"
  },
  "48223-2026-12-27": {
   "address": "1705 Chancellor Street, Philadelphia, PA 19103, USA",

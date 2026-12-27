@@ -258,7 +258,7 @@
   "url": "https://www.tickettailor.com/events/jerseyshoreartscenter/2220539"
  },
  "514029": {
-  "checked": "2026-12-20",
+  "checked": "2026-12-27",
   "source": "http:200",
   "time": null,
   "url": "http://www.dawsonstreetpub.com"
@@ -383,12 +383,6 @@
   "time": "20:00",
   "url": "https://www.ticketmaster.com/event/02006554AEC28578"
  },
- "514735": {
-  "checked": "2026-11-08",
-  "source": "evening-time-near-date",
-  "time": "20:00",
-  "url": "https://newhopewinery.com/event/jeffrey-gaines-4/"
- },
  "514737": {
   "checked": "2026-11-08",
   "source": "evening-time-near-date",
@@ -400,12 +394,6 @@
   "source": "evening-time-near-date",
   "time": "20:00",
   "url": "https://newhopewinery.com/event/dar-williams/"
- },
- "514877": {
-  "checked": "2026-11-08",
-  "source": "venue-site:milkboyphilly.com",
-  "time": "20:30",
-  "url": "https://www.tixr.com/groups/milkboy/events/stargazer-lily-album-release--208609"
  },
  "514880": {
   "checked": "2026-11-15",
@@ -504,7 +492,7 @@
   "url": "https://folkclub.org/"
  },
  "515890": {
-  "checked": "2026-12-20",
+  "checked": "2026-12-27",
   "source": "no-time-found",
   "time": null,
   "url": "https://folkclub.org/"
@@ -550,12 +538,6 @@
   "source": "show",
   "time": "18:00",
   "url": "https://www.st94.com/events/the-land-of-ozz-the-ultimate-ozzy-osbourne-experience-6-pm-2/"
- },
- "516499": {
-  "checked": "2026-11-08",
-  "source": "venue-site:118northwayne.com",
-  "time": "20:00",
-  "url": "https://www.tixr.com/groups/118north/events/molly-martin-208605"
  },
  "516501": {
   "checked": "2026-11-08",
@@ -618,7 +600,7 @@
   "url": "https://dice.fm/partner/tickets/event/v3536l-hot-freaks-5th-feb-ukie-club-philadelphia-tickets?dice_id=10595515&amp;dice_channel=web&amp;dice_tags=organic&amp;dice_campaign=DICE&amp;dice_feature=mio_marketing&amp;_branch_match_id=1427047065559758097&amp;utm_source=web&amp;utm_campaign=DICE&amp;utm_medium=mio_marketing&amp;_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1S8ysDBNNDM2sUxNNbevK0pNSy0qysxLj08qyi8vTi2yDU5MSyzKBAASXopHOwAAAA%3D%3D&amp;lng=en-US"
  },
  "516555": {
-  "checked": "2026-12-20",
+  "checked": "2026-12-27",
   "source": "no-time-found",
   "time": null,
   "url": "https://www.ensembleartsphilly.org/tickets-and-events/resident-companies/philadelphia-chamber-music-society/brooklyn-rider"
@@ -676,12 +658,6 @@
   "source": "venue-site:ardmoremusichall.com",
   "time": "19:00",
   "url": "https://www.tixr.com/groups/ardmoremusichall/events/silverada-210355"
- },
- "516767": {
-  "checked": "2026-11-09",
-  "source": "evening-time-on-event-page",
-  "time": "19:00",
-  "url": "https://pennlivearts.org/event/DelbertAnderson27"
  },
  "516771": {
   "checked": "2026-11-09",
@@ -1086,19 +1062,19 @@
   "url": "https://thecolonialtheatre.com/events/live-music/emmaline-be-my-valentine-tour/"
  },
  "517746": {
-  "checked": "2026-12-20",
+  "checked": "2026-12-27",
   "source": "http:200",
   "time": null,
   "url": "http://www.dawsonstreetpub.com"
  },
  "517748": {
-  "checked": "2026-12-20",
+  "checked": "2026-12-27",
   "source": "http:200",
   "time": null,
   "url": "http://www.dawsonstreetpub.com"
  },
  "517750": {
-  "checked": "2026-12-20",
+  "checked": "2026-12-27",
   "source": "http:200",
   "time": null,
   "url": "http://www.dawsonstreetpub.com"
@@ -1571,12 +1547,6 @@
   "time": "20:00",
   "url": "https://www.st94.com/events/the-philly-funksion-ft-tim-hutson-carl-cox/"
  },
- "518343": {
-  "checked": "2026-11-18",
-  "source": "jsonld",
-  "time": "20:00",
-  "url": "https://amtshows.com/show/santana-planet-of-free-will-global-tour-2027/"
- },
  "518345": {
   "checked": "2026-11-18",
   "source": "show",
@@ -1588,18 +1558,6 @@
   "source": "show",
   "time": "19:30",
   "url": "https://www.st94.com/events/avi-kaplan-down-the-divine-tour/"
- },
- "518349": {
-  "checked": "2026-12-23",
-  "source": "http:403",
-  "time": null,
-  "url": "https://boxoffice.amtshows.com/online/mapSelect.asp?doWork::WSmap::loadMap=Load&amp;createBO::WSmap=1&amp;BOparam::WSmap::loadMap::performance_ids=D2ACDF9F-4370-4A26-ABD7-D1DD4060315B&amp;_gl=1*18cdvb8*_gcl_au*MTE1ODQ0NzM3NC4xNzkzNzMyODE4LjIyNjExOTEyLjE3OTUwMTEwMDkuMTc5NTAxMTAwOC4xODAxMjQ2OTI1LjE3OTUwMTEwMDkuMTc5NTAxMTAwOA.."
- },
- "518351": {
-  "checked": "2026-12-23",
-  "source": "http:403",
-  "time": null,
-  "url": "https://boxoffice.amtshows.com/online/mapSelect.asp?doWork::WSmap::loadMap=Load&amp;createBO::WSmap=1&amp;BOparam::WSmap::loadMap::performance_ids=EFC827E1-079E-4FD2-BB81-3C3A9275F055&amp;_gl=1*1q5zt5t*_gcl_au*MTE1ODQ0NzM3NC4xNzkzNzMyODE4LjE1NTA4MzE5OTUuMTc5MzczMzIwNC4xNzkzNzMzMjAzLjE1NDAwMTc5MjQuMTc5MzczMzIwNC4xNzkzNzMzMjAz"
  },
  "518358": {
   "checked": "2026-12-23",
@@ -2020,12 +1978,6 @@
   "source": "blocked-site",
   "time": null,
   "url": "https://www.axs.com/events/1542695/leonid-friends-tickets?cid=usaffjambase&amp;utm_source=jambase"
- },
- "518563": {
-  "checked": "2026-12-24",
-  "source": "http:403",
-  "time": null,
-  "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2F20-years-of-cabinet-w-mike-wilkes-barre-pennsylvania-12-26-2026%2Fevent%2F020065329ECCCA35%3Futm_content%3Dhotevent&amp;utm_medium=affiliate&amp;utm_source=jambase"
  },
  "518564": {
   "checked": "2026-12-24",
@@ -2650,12 +2602,6 @@
   "source": "venue-site:aeg:Union Transfer",
   "time": "19:30",
   "url": "https://www.axs.com/events/1679514/silversun-pickups-tickets?cid=usaffjambase"
- },
- "518718": {
-  "checked": "2026-11-19",
-  "source": "venue-site:aeg:Union Transfer",
-  "time": "20:00",
-  "url": "https://www.axs.com/events/1447996/blondshell-tickets?cid=usaffjambase&amp;utm_source=jambase"
  },
  "518719": {
   "checked": "2026-11-19",
@@ -3959,12 +3905,6 @@
   "time": "19:30",
   "url": "https://www.tixr.com/groups/ardmoremusichall/events/teenage-fanclub-214916"
  },
- "519290": {
-  "checked": "2026-11-20",
-  "source": "jsonld",
-  "time": "20:00",
-  "url": "https://johnnybrendas.com/event/cheri-the-whipped-cream/johnny-brendas/philadelphia-pennsylvania/"
- },
  "519294": {
   "checked": "2026-11-21",
   "source": "jsonld",
@@ -4133,14 +4073,8 @@
   "time": "19:30",
   "url": "https://silkcityphilly.com/events/uncle-strut/"
  },
- "520092": {
-  "checked": "2026-12-20",
-  "source": "no-time-found",
-  "time": null,
-  "url": "https://www.southjazzkitchen.com/event/nasir-dickerson-presents-a-kwanzaa-celebration-experience-bridging-the-black-diaspora-discipline-and-jazz-expression-dec-26-27-showtimes-vary-by-day/"
- },
  "520094": {
-  "checked": "2026-12-20",
+  "checked": "2026-12-27",
   "source": "no-time-found",
   "time": null,
   "url": "https://www.southjazzkitchen.com/event/nasir-dickerson-presents-a-kwanzaa-celebration-experience-bridging-the-black-diaspora-discipline-and-jazz-expression-dec-26-27-showtimes-vary-by-day/"
@@ -4192,18 +4126,6 @@
   "source": "venue-site:The Queen",
   "time": "20:00",
   "url": "https://www.ticketmaster.com/the-dead-milkmen-wilmington-delaware-04-10-2027/event/02006562A16357A5"
- },
- "520239": {
-  "checked": "2026-12-21",
-  "source": "no-time-found",
-  "time": null,
-  "url": "https://www.timerestaurant.net/copy-of-music-events"
- },
- "520241": {
-  "checked": "2026-12-21",
-  "source": "no-time-found",
-  "time": null,
-  "url": "https://www.timerestaurant.net/copy-of-music-events"
  },
  "520243": {
   "checked": "2026-12-21",
@@ -4595,12 +4517,6 @@
   "time": "20:00",
   "url": "https://www.thenewtowntheatre.com/events/2027/sam-grisman-project"
  },
- "521489": {
-  "checked": "2026-12-10",
-  "source": "venue-site:ardmoremusichall.com",
-  "time": "20:00",
-  "url": "https://www.tixr.com/groups/ardmoremusichall/events/the-felice-brothers-215153"
- },
  "521491": {
   "checked": "2026-12-10",
   "source": "blocked-site",
@@ -4684,12 +4600,6 @@
   "source": "no-time-found",
   "time": null,
   "url": "https://folkclub.org/ticket-sales/"
- },
- "521580": {
-  "checked": "2026-12-10",
-  "source": "jsonld",
-  "time": "19:00",
-  "url": "https://www.eventbrite.com/e/sage-holiday-show-with-john-beacher-tickets-2003837826882?aff=ebdssbdestsearch&amp;dsrp_sid=564d04cb-b7e7-4d92-aab7-0593cab87a6e&amp;dsrp_item_id=2003837826882"
  },
  "521975": {
   "checked": "2026-12-15",
@@ -5675,12 +5585,6 @@
   "time": "20:00",
   "url": "https://etix.prf.hn/click/camref:1101lGKCg/destination:https://www.etix.com/ticket/p/71359125/love-letter-philadelphia-philamoca?utm_source=jambase"
  },
- "522401": {
-  "checked": "2026-12-23",
-  "source": "http:403",
-  "time": null,
-  "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Ftranssiberian-orchestra-the-ghosts-of-christmas-newark-new-jersey-12-26-2026%2Fevent%2F02006519F7F4D054%3Futm_content%3Dhotevent&amp;utm_medium=affiliate&amp;utm_source=jambase"
- },
  "522402": {
   "checked": "2026-12-23",
   "source": "http:403",
@@ -6551,12 +6455,6 @@
   "time": null,
   "url": "https://www.ticketmaster.com/event/00006583241EF03D?utm_source=ig&amp;utm_medium=social&amp;utm_content=link_in_bio&amp;fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAafeN87nrBCbTJDq6X4qA2YgvVm9expqGu_X5hSqcmInqH4WJMw0Mrf4QMPeMw_aem_8TMoUFhuCsMsWcM6VczUzw"
  },
- "523236": {
-  "checked": "2026-12-22",
-  "source": "blocked-site",
-  "time": null,
-  "url": "https://www.ticketmaster.com/what-a-wonderful-year-music-festival-asbury-park-new-jersey-12-26-2026/event/0000655EC303C6D1"
- },
  "523238": {
   "checked": "2026-12-22",
   "source": "blocked-site",
@@ -6610,12 +6508,6 @@
   "source": "jsonld",
   "time": "20:00",
   "url": "https://mauchchunkoperahouse.thundertix.com/events/271632"
- },
- "523258": {
-  "checked": "2026-12-22",
-  "source": "jsonld",
-  "time": "19:30",
-  "url": "https://mauchchunkoperahouse.thundertix.com/events/274069"
  },
  "523260": {
   "checked": "2026-12-22",
@@ -7126,5 +7018,83 @@
   "source": "jsonld",
   "time": "19:30",
   "url": "https://events.humanitix.com/west-art-presents-snacktime"
+ },
+ "523956": {
+  "checked": "2026-12-27",
+  "source": "venue-site:The Queen",
+  "time": "20:00",
+  "url": "https://www.ticketmaster.com/boozewa-bad-eyesight-heavy-shrug-wilmington-delaware-01-29-2027/event/0200658E9A934E89"
+ },
+ "523958": {
+  "checked": "2026-12-27",
+  "source": "venue-site:The Queen",
+  "time": "20:00",
+  "url": "https://www.ticketmaster.com/the-zheroes-wilmington-delaware-02-13-2027/event/0200658ED1F19916"
+ },
+ "523961": {
+  "checked": "2026-12-27",
+  "source": "no-time-found",
+  "time": null,
+  "url": "https://www.timerestaurant.net/copy-of-music-events"
+ },
+ "523963": {
+  "checked": "2026-12-27",
+  "source": "no-time-found",
+  "time": null,
+  "url": "https://www.timerestaurant.net/copy-of-music-events"
+ },
+ "523965": {
+  "checked": "2026-12-27",
+  "source": "no-time-found",
+  "time": null,
+  "url": "https://www.timerestaurant.net/copy-of-music-events"
+ },
+ "523967": {
+  "checked": "2026-12-27",
+  "source": "no-time-found",
+  "time": null,
+  "url": "https://www.timerestaurant.net/copy-of-music-events"
+ },
+ "523969": {
+  "checked": "2026-12-27",
+  "source": "no-time-found",
+  "time": null,
+  "url": "https://www.timerestaurant.net/copy-of-music-events"
+ },
+ "523971": {
+  "checked": "2026-12-27",
+  "source": "no-time-found",
+  "time": null,
+  "url": "https://www.timerestaurant.net/copy-of-music-events"
+ },
+ "523973": {
+  "checked": "2026-12-27",
+  "source": "no-time-found",
+  "time": null,
+  "url": "https://www.timerestaurant.net/copy-of-music-events"
+ },
+ "523975": {
+  "checked": "2026-12-27",
+  "source": "no-time-found",
+  "time": null,
+  "url": "https://www.timerestaurant.net/copy-of-music-events"
+ },
+ "523977": {
+  "checked": "2026-12-27",
+  "source": "no-time-found",
+  "time": null,
+  "url": "https://www.timerestaurant.net/copy-of-music-events"
+ },
+ "523979": {
+  "checked": "2026-12-27",
+  "source": "no-time-found",
+  "time": null,
+  "url": "https://www.timerestaurant.net/copy-of-music-events"
+ },
+ "523981": {
+  "checked": "2026-12-27",
+  "source": "no-time-found",
+  "time": null,
+  "url": "https://www.timerestaurant.net/copy-of-music-events"
  }
 }
