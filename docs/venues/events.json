@@ -1,48 +1,6 @@
 [
  {
   "venue": "Dawson Street Pub",
-  "title": "Billy Penn Band with Cosmik Caravan and Ms. J and the Cresson St. Band",
-  "subtitle": null,
-  "date": "2026-12-26",
-  "show_time": null,
-  "doors_time": null,
-  "set_times": [],
-  "url": "http://beta.dawsonstreetpub.com/index.php",
-  "ticket_url": null,
-  "price": null,
-  "source": "html",
-  "needs_manual": true
- },
- {
-  "venue": "SOUTH Jazz Club",
-  "title": "Nasir Dickerson presents A Kwanzaa Celebration Experience: Bridging the Black Diaspora, Discipline, and Jazz Expression",
-  "subtitle": null,
-  "date": "2026-12-26",
-  "show_time": null,
-  "doors_time": null,
-  "set_times": [],
-  "url": "https://www.southjazzkitchen.com/event/nasir-dickerson-presents-a-kwanzaa-celebration-experience-bridging-the-black-diaspora-discipline-and-jazz-expression-dec-26-27-showtimes-vary-by-day/",
-  "ticket_url": null,
-  "price": null,
-  "source": "html",
-  "needs_manual": true
- },
- {
-  "venue": "SOUTH Jazz Club",
-  "title": "Nasir Dickerson presents A Kwanzaa Celebration Experience: Bridging the Black Diaspora, Discipline, and Jazz Expression",
-  "subtitle": null,
-  "date": "2026-12-27",
-  "show_time": null,
-  "doors_time": null,
-  "set_times": [],
-  "url": "https://www.southjazzkitchen.com/event/nasir-dickerson-presents-a-kwanzaa-celebration-experience-bridging-the-black-diaspora-discipline-and-jazz-expression-dec-26-27-showtimes-vary-by-day/",
-  "ticket_url": null,
-  "price": null,
-  "source": "html",
-  "needs_manual": true
- },
- {
-  "venue": "Dawson Street Pub",
   "title": "Sales/Ripley Duo",
   "subtitle": null,
   "date": "2026-12-27",
@@ -54,21 +12,6 @@
   "price": null,
   "source": "html",
   "needs_manual": false
- },
- {
-  "venue": "Sellersville Theater",
-  "title": "The Music of Carlos Santana celebrated by Edgardo Cintron & The Inca Band",
-  "subtitle": null,
-  "date": "2026-12-27",
-  "show_time": "19:30",
-  "doors_time": "19:00",
-  "set_times": [],
-  "url": "https://www.st94.com/events/edgardo-cintron-the-inca-band-a-celebration-of-the-music-of-carlos-santana/",
-  "ticket_url": "https://www.etix.com/ticket/p/88022476/the-music-of-carlos-santana-celebrated-by-edgardo-cintron-the-inca-band-sellersville-sellersville-theater-1894",
-  "price": "$29.5 to $52",
-  "source": "html",
-  "needs_manual": false,
-  "room": "Sellersville Theater 1894"
  },
  {
   "venue": "Sellersville Theater",
@@ -1285,6 +1228,23 @@
   "source": "json",
   "needs_manual": false,
   "room": "Liberty Bell Gastropub"
+ },
+ {
+  "venue": "SOUTH Jazz Club",
+  "title": "Phylicia Rae",
+  "subtitle": null,
+  "date": "2027-01-28",
+  "show_time": "18:30",
+  "doors_time": null,
+  "set_times": [
+   "18:30",
+   "21:00"
+  ],
+  "url": "https://www.southjazzkitchen.com/event/phylicia-rae-thurs-jan-28-630pm-900pm-presented-by-unscripted-jazz/",
+  "ticket_url": null,
+  "price": null,
+  "source": "html",
+  "needs_manual": false
  },
  {
   "venue": "Sellersville Theater",
