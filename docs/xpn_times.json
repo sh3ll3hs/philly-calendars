@@ -7054,5 +7054,11 @@
   "source": "no-time-found",
   "time": null,
   "url": "https://www.timerestaurant.net/copy-of-music-events"
+ },
+ "524024": {
+  "checked": "2026-12-28",
+  "source": "jsonld",
+  "time": "12:00",
+  "url": "https://www.eventbrite.com/e/wxpn-free-at-noon-with-candy-volcano-tickets-2001076269991?aff=oddtdtcreator"
  }
 }
