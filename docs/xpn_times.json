@@ -5993,23 +5993,11 @@
   "time": "20:00",
   "url": "https://www.tixr.com/groups/undergroundarts/events/underground-arts-dam-swindle-217723?utm_campaign=jambase&amp;utm_source=jambase"
  },
- "522483": {
-  "checked": "2026-12-16",
-  "source": "venue-site:undergroundarts.org",
-  "time": "19:30",
-  "url": "https://www.tixr.com/groups/undergroundarts/events/underground-arts-onslaught-216301?utm_campaign=jambase&amp;utm_source=jambase"
- },
  "522484": {
   "checked": "2026-12-16",
   "source": "venue-site:undergroundarts.org",
   "time": "20:00",
   "url": "https://www.tixr.com/groups/undergroundarts/events/underground-arts-victor-jones-216915?utm_campaign=jambase&amp;utm_source=jambase"
- },
- "522485": {
-  "checked": "2026-12-16",
-  "source": "jsonld",
-  "time": "21:30",
-  "url": "https://www.undergroundarts.org/?utm_source=jambase"
  },
  "522486": {
   "checked": "2026-12-16",
@@ -6899,12 +6887,6 @@
   "time": "20:00",
   "url": "https://www.tixr.com/groups/undergroundarts/events/underground-arts-high-june-218587?utm_campaign=jambase&amp;utm_source=jambase"
  },
- "523543": {
-  "checked": "2026-12-23",
-  "source": "venue-site:undergroundarts.org",
-  "time": "20:30",
-  "url": "https://www.tixr.com/groups/undergroundarts/events/underground-arts-york-street-hustle-plays-amy-winehouse-218614?utm_campaign=jambase&amp;utm_source=jambase"
- },
  "523544": {
   "checked": "2026-12-23",
   "source": "venue-site:undergroundarts.org",
@@ -6946,12 +6928,6 @@
   "source": "blocked-site",
   "time": null,
   "url": "https://www.tixr.com/groups/wowphilly/events/sanzu-x-7l-deathmatch-tour-rd-2-218791?utm_campaign=jambase&amp;utm_source=jambase"
- },
- "523551": {
-  "checked": "2026-12-23",
-  "source": "http:403",
-  "time": null,
-  "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fslayyyter-wort-man-in-the-world-philadelphia-pennsylvania-06-15-2027%2Fevent%2F30006555D1C10EFC&amp;utm_medium=affiliate&amp;utm_source=jambase"
  },
  "523766": {
   "checked": "2026-12-24",
@@ -7048,5 +7024,101 @@
   "source": "jsonld",
   "time": "12:00",
   "url": "https://www.eventbrite.com/e/wxpn-free-at-noon-with-candy-volcano-tickets-2001076269991?aff=oddtdtcreator"
+ },
+ "524065": {
+  "checked": "2026-12-29",
+  "source": "no-time-found",
+  "time": null,
+  "url": "https://www.timerestaurant.net/copy-of-music-events"
+ },
+ "524067": {
+  "checked": "2026-12-29",
+  "source": "no-time-found",
+  "time": null,
+  "url": "https://www.timerestaurant.net/copy-of-music-events"
+ },
+ "524069": {
+  "checked": "2026-12-29",
+  "source": "no-time-found",
+  "time": null,
+  "url": "https://www.timerestaurant.net/copy-of-music-events"
+ },
+ "524071": {
+  "checked": "2026-12-29",
+  "source": "no-time-found",
+  "time": null,
+  "url": "https://www.timerestaurant.net/copy-of-music-events"
+ },
+ "524073": {
+  "checked": "2026-12-29",
+  "source": "no-time-found",
+  "time": null,
+  "url": "https://www.timerestaurant.net/copy-of-music-events"
+ },
+ "524075": {
+  "checked": "2026-12-29",
+  "source": "no-time-found",
+  "time": null,
+  "url": "https://www.timerestaurant.net/copy-of-music-events"
+ },
+ "524077": {
+  "checked": "2026-12-29",
+  "source": "no-time-found",
+  "time": null,
+  "url": "https://www.timerestaurant.net/copy-of-music-events"
+ },
+ "524079": {
+  "checked": "2026-12-29",
+  "source": "no-time-found",
+  "time": null,
+  "url": "https://www.timerestaurant.net/copy-of-music-events"
+ },
+ "524099": {
+  "checked": "2026-12-29",
+  "source": "blocked-site",
+  "time": null,
+  "url": "https://www.ticketmaster.com/mmrbq-2027-alice-in-chains-heart-camden-new-jersey-05-22-2027/event/0200658AD123293F?preferredOfferProvider=LN&amp;_gl=1*1lh93dq*_ga*MTAyOTY2NTY4Ni4xNzg1NTE3MjIw*_ga_C1T806G4DF*czE3OTg1NTk2ODAkbzYkZzAkdDE3OTg1NTk3NDkkajU2JGwwJGgw"
+ },
+ "524101": {
+  "checked": "2026-12-29",
+  "source": "blocked-site",
+  "time": null,
+  "url": "https://www.ticketmaster.com/creed-the-one-tour-camden-new-jersey-07-30-2027/event/020065848AFC4D7D?preferredOfferProvider=LN&amp;_gl=1*186ft46*_ga*MTAyOTY2NTY4Ni4xNzg1NTE3MjIw*_ga_C1T806G4DF*czE3OTg1NTk2ODAkbzYkZzEkdDE3OTg1NjAwOTIkajYwJGwwJGgw"
+ },
+ "524107": {
+  "checked": "2026-12-29",
+  "source": "jsonld",
+  "time": "19:00",
+  "url": "https://amtshows.com/show/ricky-skaggs-kentucky-thunder-3/"
+ },
+ "524111": {
+  "checked": "2026-12-29",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://amtshows.com/show/josh-turner-2027/"
+ },
+ "524113": {
+  "checked": "2026-12-29",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://appellcenter.org/show/caplive-low-cut-connie-solo/"
+ },
+ "524116": {
+  "checked": "2026-12-29",
+  "source": "jsonld",
+  "time": "19:30",
+  "url": "https://appellcenter.org/show/caplive-paul-thorn-hayes-carll/"
+ },
+ "524118": {
+  "checked": "2026-12-29",
+  "source": "jsonld",
+  "time": "11:00",
+  "url": "https://appellcenter.org/show/dan-claudia-zanes/"
+ },
+ "524120": {
+  "checked": "2026-12-29",
+  "source": "jsonld",
+  "time": "19:00",
+  "url": "https://appellcenter.org/show/caplive-foy-vance/"
  }
 }
