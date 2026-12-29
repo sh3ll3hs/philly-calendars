@@ -851,12 +851,6 @@
   "time": "19:15",
   "url": "https://www.tixr.com/groups/ardmoremusichall/events/marcy-playground-wheatus-213244"
  },
- "517264": {
-  "checked": "2026-11-11",
-  "source": "jsonld",
-  "time": "19:30",
-  "url": "https://tickets.citywinery.com/event/the-adam-ezra-group-xq0kme?_gl=1*1bo9158*_gcl_au*NjkzMTYxMTQwLjE3OTAwNDAxODguLS4tLjE3OTAwNDAxODguMTUzNjY4MjEwOS4xNzk0NDE1NDUwLjE3OTQ0MTYzODE.*_ga*MTExNTcwNDMwOS4xNzgxOTIyMTQ4*_ga_4QGPZ6P9NP*czE3OTQ0MTUzMzUkbzE0JGcxJHQxNzk0NDE2MzgxJGo1OCRsMCRoNzY1OTk1Njcy"
- },
  "517267": {
   "checked": "2026-11-11",
   "source": "jsonld",
@@ -4422,7 +4416,7 @@
   "url": "https://pennlivearts.org/event/DanBlacksberg"
  },
  "521201": {
-  "checked": "2026-12-22",
+  "checked": "2026-12-29",
   "source": "no-time-found",
   "time": null,
   "url": "https://events.leapevents.com/tickets/NYEonthePier"
@@ -6210,64 +6204,58 @@
   "url": "https://www.tixr.com/groups/milkboy/events/the-speed-of-sound-219187"
  },
  "523092": {
-  "checked": "2026-12-22",
+  "checked": "2026-12-29",
   "source": "http:530",
   "time": null,
   "url": "https://www.ticketweb.com/event/false-tracks-secret-address-recorder-nikki-lopez-philly-tickets/15093663"
  },
  "523094": {
-  "checked": "2026-12-22",
+  "checked": "2026-12-29",
   "source": "http:530",
   "time": null,
   "url": "https://www.ticketweb.com/event/bleek-hot-manana-molasses-corpse-nikki-lopez-philly-tickets/15087363"
  },
  "523097": {
-  "checked": "2026-12-22",
+  "checked": "2026-12-29",
   "source": "http:530",
   "time": null,
   "url": "https://www.ticketweb.com/event/goings-lofting-cheer-up-nikki-lopez-philly-tickets/15092923"
  },
  "523110": {
-  "checked": "2026-12-22",
+  "checked": "2026-12-29",
   "source": "http:530",
   "time": null,
   "url": "https://www.ticketweb.com/event/clover-lynn-and-the-wild-nikki-lopez-philly-tickets/15116953"
  },
  "523112": {
-  "checked": "2026-12-22",
+  "checked": "2026-12-29",
   "source": "http:530",
   "time": null,
   "url": "https://www.ticketweb.com/event/drook-call-off-your-nikki-lopez-philly-tickets/15123433"
  },
  "523117": {
-  "checked": "2026-12-22",
+  "checked": "2026-12-29",
   "source": "http:530",
   "time": null,
   "url": "https://www.ticketweb.com/event/the-back-alley-moravian-nikki-lopez-philly-tickets/14413574"
  },
  "523120": {
-  "checked": "2026-12-22",
+  "checked": "2026-12-29",
   "source": "http:530",
   "time": null,
   "url": "https://www.ticketweb.com/event/morrissey-blvd-nikki-lopez-philly-tickets/15084563"
  },
  "523124": {
-  "checked": "2026-12-22",
+  "checked": "2026-12-29",
   "source": "http:530",
   "time": null,
   "url": "https://www.ticketweb.com/event/quail-nikki-lopez-philly-tickets/15084583"
  },
  "523126": {
-  "checked": "2026-12-22",
+  "checked": "2026-12-29",
   "source": "http:530",
   "time": null,
   "url": "https://www.ticketweb.com/event/shheri-nikki-lopez-philly-tickets/15113383"
- },
- "523129": {
-  "checked": "2026-12-22",
-  "source": "jsonld",
-  "time": "20:30",
-  "url": "https://dice.fm/event/g75k32-the-cusp-sweetbriar-prussian-kings-28th-dec-ortliebs-philadelphia-tickets?lng=en-US"
  },
  "523131": {
   "checked": "2026-12-22",
@@ -6546,19 +6534,19 @@
   "url": "https://www.southjazzkitchen.com/event/lawrence-weas-newton-thurs-jan-7-630pm-900pm/"
  },
  "523422": {
-  "checked": "2026-12-22",
+  "checked": "2026-12-29",
   "source": "no-time-found",
   "time": null,
   "url": "https://www.southjazzkitchen.com/event/emily-braden-soul-in-the-songbook-fri-sat-sun-jan-8-10-showtimes-vary-by-day/"
  },
  "523424": {
-  "checked": "2026-12-22",
+  "checked": "2026-12-29",
   "source": "no-time-found",
   "time": null,
   "url": "https://www.southjazzkitchen.com/event/emily-braden-soul-in-the-songbook-fri-sat-sun-jan-8-10-showtimes-vary-by-day/"
  },
  "523426": {
-  "checked": "2026-12-22",
+  "checked": "2026-12-29",
   "source": "no-time-found",
   "time": null,
   "url": "https://www.southjazzkitchen.com/event/emily-braden-soul-in-the-songbook-fri-sat-sun-jan-8-10-showtimes-vary-by-day/"
@@ -6570,19 +6558,19 @@
   "url": "https://www.southjazzkitchen.com/event/charlene-holloway-thurs-jan-14-630pm-900pm-presented-by-unscripted-jazz/"
  },
  "523430": {
-  "checked": "2026-12-22",
+  "checked": "2026-12-29",
   "source": "no-time-found",
   "time": null,
   "url": "https://www.southjazzkitchen.com/event/majid-khaliq-have-breath-will-string-featuring-saniyyah-fri-sat-sun-jan-15-17-showtimes-vary-by-day/"
  },
  "523432": {
-  "checked": "2026-12-22",
+  "checked": "2026-12-29",
   "source": "no-time-found",
   "time": null,
   "url": "https://www.southjazzkitchen.com/event/majid-khaliq-have-breath-will-string-featuring-saniyyah-fri-sat-sun-jan-15-17-showtimes-vary-by-day/"
  },
  "523434": {
-  "checked": "2026-12-22",
+  "checked": "2026-12-29",
   "source": "no-time-found",
   "time": null,
   "url": "https://www.southjazzkitchen.com/event/majid-khaliq-have-breath-will-string-featuring-saniyyah-fri-sat-sun-jan-15-17-showtimes-vary-by-day/"

@@ -391,6 +391,25 @@
   "url": "https://phillygaycalendar.com/events/club-papi-chulo/",
   "venue": "Bar X"
  },
+ "32685-2027-01-05": {
+  "address": "255 S Camac St, Philadelphia, PA 19107, USA",
+  "all_day": false,
+  "cats": [
+   "Dance Party",
+   "People of Color"
+  ],
+  "date": "2027-01-05",
+  "desc": "Latin night at Bar X1st and 3rd Tuesday of the MonthAya Papi Chulo contest at midnight plus hot Latin go go dancers.",
+  "end": "2027-01-05T23:55:00",
+  "id": 32685,
+  "performers": "",
+  "start": "2027-01-05T20:00:00",
+  "ticket": "",
+  "time": "3:00 PM \u2013 6:55 PM",
+  "title": "Club Papi Chulo",
+  "url": "https://phillygaycalendar.com/events/club-papi-chulo/",
+  "venue": "Bar X"
+ },
  "37804-2026-11-15": {
   "address": "243 S Camac St, Philadelphia, PA 19107, USA",
   "all_day": false,
@@ -1071,27 +1090,6 @@
   "url": "https://phillygaycalendar.com/events/lesbian-speed-dating-20s-and-30s-11/",
   "venue": "Stir Lounge"
  },
- "43941-2026-10-29": {
-  "address": "1108 Frankford Ave, Philadelphia, PA 19125, USA",
-  "all_day": false,
-  "cats": [
-   "Burlesque",
-   "Drag",
-   "Halloween",
-   "Performance"
-  ],
-  "date": "2026-10-29",
-  "desc": "Fabrika's immersive Rocky Horror returns for a third year, and this run is dedicated to Tim Curry. This is not a screening with a shadow cast. It is a full production: drag, burlesque, aerial work, fire performance, dancing, and a\u2026",
-  "end": "2026-10-29T21:00:00",
-  "id": 43941,
-  "performers": "",
-  "start": "2026-10-29T18:00:00",
-  "ticket": "https://fabrikaphilly.com",
-  "time": "2:00 PM \u2013 5:00 PM",
-  "title": "Rocky Horror Tribute Show",
-  "url": "https://phillygaycalendar.com/events/rocky-horror-tribute-show-2/",
-  "venue": "Fabrika"
- },
  "43941-2026-10-31": {
   "address": "1108 Frankford Ave, Philadelphia, PA 19125, USA",
   "all_day": false,
@@ -1226,26 +1224,6 @@
   "url": "https://phillygaycalendar.com/events/philly-leather-pride-2026-chosen-family/",
   "venue": "Rodeph Shalom"
  },
- "44361-2026-10-29": {
-  "address": "605 S 3rd St, Philadelphia, PA 19147",
-  "all_day": false,
-  "cats": [
-   "Drag",
-   "Halloween",
-   "Trans"
-  ],
-  "date": "2026-10-29",
-  "desc": "The TRANSylvanian Trio celebrates the Halloween season presenting Bram Stoker's Dracula with a Drag Show and Costume Contest \"See Me.\" The Sirens of Slayher are getting sapphic at Val's Lesbian Bar this Fall! Witness the Horror of Drag Shows ,\u2026",
-  "end": "2026-10-29T22:00:00",
-  "id": 44361,
-  "performers": "Lamia, Suli Skekli, Vudu Thee Dahl",
-  "start": "2026-10-29T19:00:00",
-  "ticket": "https://ghoulsnight.eventbrite.com",
-  "time": "3:00 PM \u2013 6:00 PM",
-  "title": "Ghoul\u2019s Night: Dracula \u2013 Horror Movie Night and Halloween Drag Show",
-  "url": "https://phillygaycalendar.com/events/ghouls-night-dracula-horror-movie-night-and-halloween-drag-show/",
-  "venue": "Val's Lesbian Bar"
- },
  "44364-2026-10-30": {
   "address": "1123 Walnut St, Philadelphia, PA 19107",
   "all_day": false,
@@ -1328,25 +1306,6 @@
   "title": "Trans Art Mart",
   "url": "https://phillygaycalendar.com/events/trans-art-mart/",
   "venue": "The Rotunda"
- },
- "44512-2026-10-29": {
-  "address": "216 S 11th St, Philadelphia, PA 19107, USA",
-  "all_day": false,
-  "cats": [
-   "Halloween",
-   "Trivia"
-  ],
-  "date": "2026-10-29",
-  "desc": "We\u2019ll play a clip from a horror movie, and you\u2019ll need to recognize the movie and/or character (depending on what\u2019s on your bingo card). If it\u2019s on your card, stamp it with one of our bingo stampers! Whether you\u2019re a\u2026",
-  "end": "2026-10-29T21:30:00",
-  "id": 44512,
-  "performers": "",
-  "start": "2026-10-29T19:30:00",
-  "ticket": "https://www.eventbrite.com/e/horror-video-bingo-tickets-2000536856591?aff=ebemoffollowpublishemail&ref=eemail&utm_campaign=following_published_event&utm_content=follow_notification&utm_medium=email&utm_source=eventbrite",
-  "time": "3:30 PM \u2013 5:30 PM",
-  "title": "Horror Video Bingo",
-  "url": "https://phillygaycalendar.com/events/horror-video-bingo/",
-  "venue": "Strangelove\u2019s"
  },
  "44514-2026-10-30": {
   "address": "1200 Callowhill St, Philadelphia, PA 19107",
@@ -2385,26 +2344,6 @@
   "title": "Yoga for Runners",
   "url": "https://phillygaycalendar.com/events/yoga-for-runners/",
   "venue": "Evolve Fitness"
- },
- "44989-2026-10-29": {
-  "address": "101 Asbury Avenue, Asbury Park, NJ, USA",
-  "all_day": false,
-  "cats": [
-   "Dance Party",
-   "Drag",
-   "Halloween"
-  ],
-  "date": "2026-10-29",
-  "desc": "Wepa night special edition: Noche de Brujas with DJ Nick Peters playing your favorite Latin Music, Pop Hits and More all night long! Drag show at 9pm hosted by Aurora Van Wales w/ special guests Franchesca LaRose, Madison Katar and\u2026",
-  "end": "2026-10-30T01:00:00",
-  "id": 44989,
-  "performers": "",
-  "start": "2026-10-29T20:00:00",
-  "ticket": "https://www.paradisenj.com",
-  "time": "4:00 PM \u2013 9:00 PM",
-  "title": "Wepa \u2013 Noche de Brujas",
-  "url": "https://phillygaycalendar.com/events/wepa-noche-de-brujas/",
-  "venue": "Paradise"
  },
  "44992-2026-11-07": {
   "address": "101 Asbury Avenue, Asbury Park, NJ, USA",
@@ -4444,8 +4383,7 @@
   "all_day": false,
   "cats": [
    "Celebrity",
-   "Performance",
-   "Sober"
+   "Performance"
   ],
   "date": "2027-01-02",
   "desc": "Rock icon Alanis Morissette plays Hard Rock Live at Etess Arena in Atlantic City, NJ, about an hour from Philadelphia. She is best known for her album Jagged Little Pill and hits like Ironic and Thank U.LGBT+ connection: Alanis Morissette\u2026",
@@ -7412,6 +7350,26 @@
   "title": "NYE 2027 at Val\u2019s Lesbian Bar",
   "url": "https://phillygaycalendar.com/events/nye-2027-at-vals-lesbian-bar/",
   "venue": "Val's Lesbian Bar"
+ },
+ "47711-2027-01-05": {
+  "address": "345 S 12th St, Philadelphia, PA 19107, USA",
+  "all_day": false,
+  "cats": [
+   "Celebrity",
+   "Sober",
+   "Talks & Workshops"
+  ],
+  "date": "2027-01-05",
+  "desc": "Giovanni's Room hosts Anthony Roth Costanzo, author of Countertenor, two days before Thursday's Book Club. Hear from Anthony himself and enrich your discussions.",
+  "end": "2027-01-05T21:00:00",
+  "id": 47711,
+  "performers": "Anthony Roth Costanzo",
+  "start": "2027-01-05T18:00:00",
+  "ticket": "https://www.instagram.com/p/Dgx9hlJqUQB/",
+  "time": "1:00 PM \u2013 4:00 PM",
+  "title": "Anthony Roth Costanzo: Countertenor",
+  "url": "https://phillygaycalendar.com/events/anthony-roth-costanzo-countertenor/",
+  "venue": "Philly AIDS Thrift at GIovanni's Room"
  },
  "47727-2026-12-16": {
   "address": "2101 E York St, Philadelphia PA 19125",

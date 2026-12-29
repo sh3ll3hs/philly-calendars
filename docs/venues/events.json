@@ -1,19 +1,5 @@
 [
  {
-  "venue": "Dawson Street Pub",
-  "title": "Sales/Ripley Duo",
-  "subtitle": null,
-  "date": "2026-12-27",
-  "show_time": "19:00",
-  "doors_time": null,
-  "set_times": [],
-  "url": "http://beta.dawsonstreetpub.com/index.php",
-  "ticket_url": null,
-  "price": null,
-  "source": "html",
-  "needs_manual": false
- },
- {
   "venue": "Sellersville Theater",
   "title": "Holiday Hangover Comedy Open Mic Night hosted by Jack Matthew",
   "subtitle": null,
