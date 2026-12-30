@@ -1,36 +1,6 @@
 [
  {
   "venue": "Sellersville Theater",
-  "title": "Holiday Hangover Comedy Open Mic Night hosted by Jack Matthew",
-  "subtitle": null,
-  "date": "2026-12-29",
-  "show_time": "19:30",
-  "doors_time": "19:00",
-  "set_times": [],
-  "url": "https://www.st94.com/events/holiday-hangover-comedy-open-mic-night-hosted-by-jack-matthew/",
-  "ticket_url": "https://www.etix.com/ticket/p/61277179/holiday-hangover-comedy-open-mic-night-hosted-by-jack-matthew-sellersville-sellersville-theater-1894",
-  "price": "$10 to $17",
-  "source": "html",
-  "needs_manual": false,
-  "room": "Sellersville Theater 1894"
- },
- {
-  "venue": "Parx Casino",
-  "title": "Sway Duo featuring Joanne Farrell",
-  "subtitle": null,
-  "date": "2026-12-30",
-  "show_time": "17:00",
-  "doors_time": null,
-  "set_times": [],
-  "url": "https://www.parxcasino.com/bensalem/calendar",
-  "ticket_url": null,
-  "price": null,
-  "source": "json",
-  "needs_manual": false,
-  "room": "Liberty Bell Gastropub"
- },
- {
-  "venue": "Sellersville Theater",
   "title": "Live Wire - The Ultimate AC/DC Experience (5 PM)",
   "subtitle": null,
   "date": "2026-12-30",
@@ -119,21 +89,6 @@
   "room": "Sellersville Theater 1894"
  },
  {
-  "venue": "Parx Casino",
-  "title": "Boot Scootin’ New Years Eve at 360!",
-  "subtitle": null,
-  "date": "2026-12-31",
-  "show_time": "19:00",
-  "doors_time": null,
-  "set_times": [],
-  "url": "https://www.parxcasino.com/bensalem/calendar",
-  "ticket_url": null,
-  "price": null,
-  "source": "json",
-  "needs_manual": false,
-  "room": "360"
- },
- {
   "venue": "Sellersville Theater",
   "title": "NYE Party ft. AM Radio - Disco, David & DANCE! (9 PM)",
   "subtitle": null,
@@ -161,21 +116,6 @@
   "price": null,
   "source": "html",
   "needs_manual": true
- },
- {
-  "venue": "Parx Casino",
-  "title": "Stone Zero",
-  "subtitle": null,
-  "date": "2027-01-01",
-  "show_time": "21:00",
-  "doors_time": null,
-  "set_times": [],
-  "url": "https://www.parxcasino.com/bensalem/calendar",
-  "ticket_url": null,
-  "price": null,
-  "source": "json",
-  "needs_manual": false,
-  "room": "360"
  },
  {
   "venue": "Dawson Street Pub",
@@ -224,21 +164,6 @@
   "room": "Sellersville Theater 1894"
  },
  {
-  "venue": "Parx Casino",
-  "title": "Fat Mezz",
-  "subtitle": null,
-  "date": "2027-01-02",
-  "show_time": "21:00",
-  "doors_time": null,
-  "set_times": [],
-  "url": "https://www.parxcasino.com/bensalem/calendar",
-  "ticket_url": null,
-  "price": null,
-  "source": "json",
-  "needs_manual": false,
-  "room": "360"
- },
- {
   "venue": "Sellersville Theater",
   "title": "A Band Called Honalee - A Folk Trio Celebrating Peter, Paul & Mary",
   "subtitle": null,
@@ -252,21 +177,6 @@
   "source": "html",
   "needs_manual": false,
   "room": "Sellersville Theater 1894"
- },
- {
-  "venue": "Parx Casino",
-  "title": "Sway Duo featuring Joanne Farrell",
-  "subtitle": null,
-  "date": "2027-01-06",
-  "show_time": "17:30",
-  "doors_time": null,
-  "set_times": [],
-  "url": "https://www.parxcasino.com/bensalem/calendar",
-  "ticket_url": null,
-  "price": null,
-  "source": "json",
-  "needs_manual": false,
-  "room": "Liberty Bell Gastropub"
  },
  {
   "venue": "Sellersville Theater",
@@ -284,21 +194,6 @@
   "room": "Sellersville Theater 1894"
  },
  {
-  "venue": "Parx Casino",
-  "title": "The Quixote Project Duo",
-  "subtitle": null,
-  "date": "2027-01-07",
-  "show_time": "17:30",
-  "doors_time": null,
-  "set_times": [],
-  "url": "https://www.parxcasino.com/bensalem/calendar",
-  "ticket_url": null,
-  "price": null,
-  "source": "json",
-  "needs_manual": false,
-  "room": "Liberty Bell Gastropub"
- },
- {
   "venue": "SOUTH Jazz Club",
   "title": "Lawrence \"Weas\" Newton",
   "subtitle": null,
@@ -314,21 +209,6 @@
   "price": null,
   "source": "html",
   "needs_manual": false
- },
- {
-  "venue": "Parx Casino",
-  "title": "360 Country Night!",
-  "subtitle": "Country Line Dancing Lessons with DJ Dave Kim & musical performance by Big Whiskey",
-  "date": "2027-01-07",
-  "show_time": "20:00",
-  "doors_time": null,
-  "set_times": [],
-  "url": "https://www.parxcasino.com/bensalem/calendar",
-  "ticket_url": null,
-  "price": null,
-  "source": "json",
-  "needs_manual": false,
-  "room": "360"
  },
  {
   "venue": "Sellersville Theater",
@@ -419,21 +299,6 @@
   "room": "The Crown"
  },
  {
-  "venue": "Parx Casino",
-  "title": "The Gab Cinque Band",
-  "subtitle": null,
-  "date": "2027-01-08",
-  "show_time": "21:00",
-  "doors_time": null,
-  "set_times": [],
-  "url": "https://www.parxcasino.com/bensalem/calendar",
-  "ticket_url": null,
-  "price": null,
-  "source": "json",
-  "needs_manual": false,
-  "room": "360"
- },
- {
   "venue": "SOUTH Jazz Club",
   "title": "Emily Braden: Soul in the Songbook",
   "subtitle": null,
@@ -490,21 +355,6 @@
   "source": "html",
   "needs_manual": false,
   "room": "Sellersville Theater 1894"
- },
- {
-  "venue": "Parx Casino",
-  "title": "Ear Candy",
-  "subtitle": null,
-  "date": "2027-01-09",
-  "show_time": "21:00",
-  "doors_time": null,
-  "set_times": [],
-  "url": "https://www.parxcasino.com/bensalem/calendar",
-  "ticket_url": null,
-  "price": null,
-  "source": "json",
-  "needs_manual": false,
-  "room": "360"
  },
  {
   "venue": "SOUTH Jazz Club",
@@ -1965,21 +1815,6 @@
  },
  {
   "venue": "The Queen",
-  "title": "Alaska Thunderf*ck: The Revolution Tour",
-  "subtitle": null,
-  "date": "2027-03-13",
-  "show_time": "20:00",
-  "doors_time": "19:00",
-  "set_times": [],
-  "url": "https://thequeenwilmington.com/events/alaska-thunderfck-the-revolution-tour/",
-  "ticket_url": "https://www.ticketmaster.com/alaska-thunderfck-the-revolution-tour-wilmington-delaware-03-13-2027/event/02006528FA3B49F7",
-  "price": null,
-  "source": "html",
-  "needs_manual": false,
-  "room": "The Main Hall"
- },
- {
-  "venue": "The Queen",
   "title": "Damn The Torpedoes: Tom Petty Concert Experience",
   "subtitle": null,
   "date": "2027-03-13",
@@ -1992,6 +1827,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "The Crown"
+ },
+ {
+  "venue": "The Queen",
+  "title": "Alaska Thunderf*ck: The Revolution Tour",
+  "subtitle": null,
+  "date": "2027-03-13",
+  "show_time": "20:00",
+  "doors_time": "19:00",
+  "set_times": [],
+  "url": "https://thequeenwilmington.com/events/alaska-thunderfck-the-revolution-tour/",
+  "ticket_url": "https://www.ticketmaster.com/alaska-thunderfck-the-revolution-tour-wilmington-delaware-03-13-2027/event/02006528FA3B49F7",
+  "price": null,
+  "source": "html",
+  "needs_manual": false,
+  "room": "The Main Hall"
  },
  {
   "venue": "Sellersville Theater",
