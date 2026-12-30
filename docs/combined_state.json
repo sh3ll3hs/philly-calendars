@@ -12,6 +12,14 @@
 ],
 "fetched": "2026-12-24"
 },
+"https://statesidelive.com/Events-and-Entertainment/Events/Birds-Away-Games": {
+"events": [],
+"fetched": "2026-12-30"
+},
+"https://statesidelive.com/Events-and-Entertainment/Events/Girls-Night-Out": {
+"events": [],
+"fetched": "2026-12-30"
+},
 "https://statesidelive.com/Events-and-Entertainment/Events/Holiday-music-12-26": {
 "events": [],
 "fetched": "2026-12-20"
@@ -30,11 +38,19 @@
 },
 "https://statesidelive.com/Events-and-Entertainment/Events/R_B-Block-Party-2027-01-17": {
 "events": [],
-"fetched": "2026-12-16"
+"fetched": "2026-12-30"
 },
 "https://statesidelive.com/Events-and-Entertainment/Events/Santas-Social-Holiday-Music-Trivia": {
 "events": [],
 "fetched": "2026-12-16"
+},
+"https://statesidelive.com/Events-and-Entertainment/Events/Winter-Haus-feat-Nic-Vans": {
+"events": [],
+"fetched": "2026-12-30"
+},
+"https://statesidelive.com/Events-and-Entertainment/Events/Winter-Haus-feat-Sam-Blacky": {
+"events": [],
+"fetched": "2026-12-30"
 },
 "https://statesidelive.com/events-and-entertainment/events/birds-away-games": {
 "events": [],
@@ -549,184 +565,32 @@
 "read": "2026-11-23"
 },
 "https://www.philamuseum.org/events/art-kids-classes-3-4": {
-"events": [
-{
-"all_day": false,
-"desc": "Activities",
-"end": "2026-11-14T12:00:00",
-"key": "https://www.philamuseum.org/events/art-kids-classes-3-4|2026-11-14T15:30:00.000Z",
-"loc": "Philadelphia Museum of Art (Main Building, Classroom 2), 2600 Benjamin Franklin Parkway, Philadelphia, PA 19130",
-"source": "Philadelphia Museum of Art",
-"src": "philamuseum",
-"start": "2026-11-14T10:30:00",
-"title": "Art Kids Classes: Ages 3-4",
-"url": "https://www.philamuseum.org/events/art-kids-classes-3-4?start=2026-11-14T15:30:00.000Z&end=2026-11-14T17:00:00.000Z"
-}
-],
+"events": [],
 "fetched": "2026-12-30",
 "lastmod": "2026-10-02T19:15:53Z",
-"occ": [
-[
-"2026-11-14T10:30:00",
-"2026-11-14T12:00:00"
-],
-[
-"2026-11-14T13:00:00",
-"2026-11-14T14:30:00"
-],
-[
-"2026-12-05T10:30:00",
-"2026-12-05T12:00:00"
-],
-[
-"2026-12-05T13:00:00",
-"2026-12-05T14:30:00"
-],
-[
-"2026-12-12T10:30:00",
-"2026-12-12T12:00:00"
-],
-[
-"2026-12-12T13:00:00",
-"2026-12-12T14:30:00"
-]
-],
-"read": "2026-11-15"
+"occ": [],
+"read": "2026-12-30"
 },
 "https://www.philamuseum.org/events/art-kids-classes-5-6": {
-"events": [
-{
-"all_day": false,
-"desc": "Activities",
-"end": "2026-11-14T12:00:00",
-"key": "https://www.philamuseum.org/events/art-kids-classes-5-6|2026-11-14T15:30:00.000Z",
-"loc": "Philadelphia Museum of Art (Main Building, Classroom 1), 2600 Benjamin Franklin Parkway, Philadelphia, PA 19130",
-"source": "Philadelphia Museum of Art",
-"src": "philamuseum",
-"start": "2026-11-14T10:30:00",
-"title": "Art Kids Classes: Ages 5-6",
-"url": "https://www.philamuseum.org/events/art-kids-classes-5-6?start=2026-11-14T15:30:00.000Z&end=2026-11-14T17:00:00.000Z"
-}
-],
+"events": [],
 "fetched": "2026-12-30",
 "lastmod": "2026-10-02T19:15:33Z",
-"occ": [
-[
-"2026-11-14T10:30:00",
-"2026-11-14T12:00:00"
-],
-[
-"2026-11-14T13:00:00",
-"2026-11-14T14:30:00"
-],
-[
-"2026-12-05T10:30:00",
-"2026-12-05T12:00:00"
-],
-[
-"2026-12-05T13:00:00",
-"2026-12-05T14:30:00"
-],
-[
-"2026-12-12T10:30:00",
-"2026-12-12T12:00:00"
-],
-[
-"2026-12-12T13:00:00",
-"2026-12-12T14:30:00"
-]
-],
-"read": "2026-11-15"
+"occ": [],
+"read": "2026-12-30"
 },
 "https://www.philamuseum.org/events/art-kids-classes-7-8": {
-"events": [
-{
-"all_day": false,
-"desc": "Activities",
-"end": "2026-11-14T12:00:00",
-"key": "https://www.philamuseum.org/events/art-kids-classes-7-8|2026-11-14T15:30:00.000Z",
-"loc": "Philadelphia Museum of Art (Main Building, Classroom 3), 2600 Benjamin Franklin Parkway, Philadelphia, PA 19130",
-"source": "Philadelphia Museum of Art",
-"src": "philamuseum",
-"start": "2026-11-14T10:30:00",
-"title": "Art Kids Classes: Ages 7-8",
-"url": "https://www.philamuseum.org/events/art-kids-classes-7-8?start=2026-11-14T15:30:00.000Z&end=2026-11-14T17:00:00.000Z"
-}
-],
+"events": [],
 "fetched": "2026-12-30",
 "lastmod": "2026-10-02T19:17:02Z",
-"occ": [
-[
-"2026-11-14T10:30:00",
-"2026-11-14T12:00:00"
-],
-[
-"2026-11-14T13:00:00",
-"2026-11-14T14:30:00"
-],
-[
-"2026-12-05T10:30:00",
-"2026-12-05T12:00:00"
-],
-[
-"2026-12-05T13:00:00",
-"2026-12-05T14:30:00"
-],
-[
-"2026-12-12T10:30:00",
-"2026-12-12T12:00:00"
-],
-[
-"2026-12-12T13:00:00",
-"2026-12-12T14:30:00"
-]
-],
-"read": "2026-11-15"
+"occ": [],
+"read": "2026-12-30"
 },
 "https://www.philamuseum.org/events/art-kids-classes-9-10": {
-"events": [
-{
-"all_day": false,
-"desc": "Activities",
-"end": "2026-11-14T12:00:00",
-"key": "https://www.philamuseum.org/events/art-kids-classes-9-10|2026-11-14T15:30:00.000Z",
-"loc": "Philadelphia Museum of Art (Main Building, Classroom 4), 2600 Benjamin Franklin Parkway, Philadelphia, PA 19130",
-"source": "Philadelphia Museum of Art",
-"src": "philamuseum",
-"start": "2026-11-14T10:30:00",
-"title": "Art Kids Classes: Ages 9-10",
-"url": "https://www.philamuseum.org/events/art-kids-classes-9-10?start=2026-11-14T15:30:00.000Z&end=2026-11-14T17:00:00.000Z"
-}
-],
+"events": [],
 "fetched": "2026-12-30",
 "lastmod": "2026-10-02T19:19:48Z",
-"occ": [
-[
-"2026-11-14T10:30:00",
-"2026-11-14T12:00:00"
-],
-[
-"2026-11-14T13:00:00",
-"2026-11-14T14:30:00"
-],
-[
-"2026-12-05T10:30:00",
-"2026-12-05T12:00:00"
-],
-[
-"2026-12-05T13:00:00",
-"2026-12-05T14:30:00"
-],
-[
-"2026-12-12T10:30:00",
-"2026-12-12T12:00:00"
-],
-[
-"2026-12-12T13:00:00",
-"2026-12-12T14:30:00"
-]
-],
-"read": "2026-11-15"
+"occ": [],
+"read": "2026-12-30"
 },
 "https://www.philamuseum.org/events/art-kids-studio": {
 "events": [
@@ -1266,7 +1130,7 @@
 "fetched": "2026-12-30",
 "lastmod": "2026-10-06T17:50:56Z",
 "occ": [],
-"read": "2026-11-15"
+"read": "2026-12-30"
 },
 "https://www.philamuseum.org/events/asian-art": {
 "events": [],
@@ -2577,7 +2441,7 @@
 "fetched": "2026-12-30",
 "lastmod": "2026-10-09T19:07:58Z",
 "occ": [],
-"read": "2026-11-15"
+"read": "2026-12-30"
 },
 "https://www.philamuseum.org/events/gallery-talk-gees-bend-quilt": {
 "events": [
@@ -2605,29 +2469,11 @@
 "read": "2026-12-09"
 },
 "https://www.philamuseum.org/events/gallery-talk-legendary-futures": {
-"events": [
-{
-"all_day": false,
-"desc": "Talks",
-"end": "2026-11-20T18:45:00",
-"key": "https://www.philamuseum.org/events/gallery-talk-legendary-futures|2026-11-20T23:30:00.000Z",
-"loc": "Philadelphia Museum of Art (Main Building, Great Stair Hall), 2600 Benjamin Franklin Parkway, Philadelphia, PA 19130",
-"source": "Philadelphia Museum of Art",
-"src": "philamuseum",
-"start": "2026-11-20T18:30:00",
-"title": "Gallery Talk: Legendary Futures in Asian Art",
-"url": "https://www.philamuseum.org/events/gallery-talk-legendary-futures?start=2026-11-20T23:30:00.000Z&end=2026-11-20T23:45:00.000Z"
-}
-],
+"events": [],
 "fetched": "2026-12-30",
 "lastmod": "2026-10-13T14:39:24Z",
-"occ": [
-[
-"2026-11-20T18:30:00",
-"2026-11-20T18:45:00"
-]
-],
-"read": "2026-11-15"
+"occ": [],
+"read": "2026-12-30"
 },
 "https://www.philamuseum.org/events/hacia-la-luz-performance": {
 "events": [],
@@ -3282,7 +3128,7 @@
 "fetched": "2026-12-30",
 "lastmod": "2026-10-06T14:28:11Z",
 "occ": [],
-"read": "2026-11-15"
+"read": "2026-12-30"
 },
 "https://www.philamuseum.org/events/hispanic-latinx-celebration-2025": {
 "events": [],
@@ -3668,7 +3514,7 @@
 "fetched": "2026-12-30",
 "lastmod": "2026-10-13T19:02:20Z",
 "occ": [],
-"read": "2026-11-15"
+"read": "2026-12-30"
 },
 "https://www.philamuseum.org/events/little-art-kids": {
 "events": [
@@ -4081,77 +3927,25 @@
 {
 "all_day": false,
 "desc": "Tours\n\nDelve deeper into a members' only experience by exploring a curated theme from \"A Nation of Artists\" with one of our Guides.",
-"end": "2026-11-14T12:30:00",
-"key": "https://www.philamuseum.org/events/nation-artists-members-closer-look|2026-11-14T16:30:00.000Z",
+"end": "2026-12-28T12:30:00",
+"key": "https://www.philamuseum.org/events/nation-artists-members-closer-look|2026-12-28T16:30:00.000Z",
 "loc": "Philadelphia Museum of Art (Main Building, Great Stair Hall), 2600 Benjamin Franklin Parkway, Philadelphia, PA 19130",
 "source": "Philadelphia Museum of Art",
 "src": "philamuseum",
-"start": "2026-11-14T11:30:00",
+"start": "2026-12-28T11:30:00",
 "title": "A Nation of Artists: Members\u2019 Closer Look",
-"url": "https://www.philamuseum.org/events/nation-artists-members-closer-look?start=2026-11-14T16:30:00.000Z&end=2026-11-14T17:30:00.000Z"
+"url": "https://www.philamuseum.org/events/nation-artists-members-closer-look?start=2026-12-28T16:30:00.000Z&end=2026-12-28T17:30:00.000Z"
 }
 ],
 "fetched": "2026-12-30",
 "lastmod": "2026-10-05T19:07:29Z",
 "occ": [
 [
-"2026-11-14T11:30:00",
-"2026-11-14T12:30:00"
-],
-[
-"2026-11-16T11:30:00",
-"2026-11-16T12:30:00"
-],
-[
-"2026-11-21T11:30:00",
-"2026-11-21T12:30:00"
-],
-[
-"2026-11-23T11:30:00",
-"2026-11-23T12:30:00"
-],
-[
-"2026-11-28T11:30:00",
-"2026-11-28T12:30:00"
-],
-[
-"2026-11-30T11:30:00",
-"2026-11-30T12:30:00"
-],
-[
-"2026-12-05T11:30:00",
-"2026-12-05T12:30:00"
-],
-[
-"2026-12-07T11:30:00",
-"2026-12-07T12:30:00"
-],
-[
-"2026-12-12T11:30:00",
-"2026-12-12T12:30:00"
-],
-[
-"2026-12-14T11:30:00",
-"2026-12-14T12:30:00"
-],
-[
-"2026-12-19T11:30:00",
-"2026-12-19T12:30:00"
-],
-[
-"2026-12-21T11:30:00",
-"2026-12-21T12:30:00"
-],
-[
-"2026-12-26T11:30:00",
-"2026-12-26T12:30:00"
-],
-[
 "2026-12-28T11:30:00",
 "2026-12-28T12:30:00"
 ]
 ],
-"read": "2026-11-15"
+"read": "2026-12-30"
 },
 "https://www.philamuseum.org/events/nation-of-artists-tour": {
 "events": [
@@ -5242,29 +5036,11 @@
 "read": "2026-11-20"
 },
 "https://www.philamuseum.org/events/yule-performance-trio-mediaeval": {
-"events": [
-{
-"all_day": false,
-"desc": "Social",
-"end": "2026-12-04T20:30:00",
-"key": "https://www.philamuseum.org/events/yule-performance-trio-mediaeval|2026-12-04T22:00:00.000Z",
-"loc": "Philadelphia Museum of Art (Main Building, Great Stair Hall), 2600 Benjamin Franklin Parkway, Philadelphia, PA 19130",
-"source": "Philadelphia Museum of Art",
-"src": "philamuseum",
-"start": "2026-12-04T17:00:00",
-"title": "Friday Nights: Yule Performance by Trio Mediaeval",
-"url": "https://www.philamuseum.org/events/yule-performance-trio-mediaeval?start=2026-12-04T22:00:00.000Z&end=2026-12-05T01:30:00.000Z"
-}
-],
+"events": [],
 "fetched": "2026-12-30",
 "lastmod": "2026-10-20T13:46:32Z",
-"occ": [
-[
-"2026-12-04T17:00:00",
-"2026-12-04T20:30:00"
-]
-],
-"read": "2026-11-15"
+"occ": [],
+"read": "2026-12-30"
 },
 "https://www.schuylkillbanks.org/events/community-events/artist-walk-and-talk-fairmount-water-works-schuylkill-today": {
 "events": [
@@ -5317,7 +5093,7 @@
 "fetched": "2026-12-18"
 }
 },
-"last_run": "2026-12-30T06:47:31.331993+00:00",
+"last_run": "2026-12-30T18:16:37.091501+00:00",
 "sources": {
 "2ndstfestival": {
 "checked": "2026-12-30",
@@ -5411,8 +5187,8 @@
 },
 "chconservancy": {
 "checked": "2026-12-30",
-"error": "error: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-"events": 0
+"error": "",
+"events": 18
 },
 "cherrystreetpier": {
 "checked": "2026-12-30",
@@ -5431,12 +5207,12 @@
 },
 "chinatownpcdc": {
 "checked": "2026-12-30",
-"error": "blocked: BlockedError: 403 from chinatown-pcdc.org",
+"error": "",
 "events": 0
 },
 "circularphiladelphia": {
 "checked": "2026-12-30",
-"error": "error: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+"error": "",
 "events": 0
 },
 "curtis": {
@@ -5447,7 +5223,7 @@
 "dahlak_paradise": {
 "checked": "2026-12-30",
 "error": "",
-"events": 67
+"events": 69
 },
 "designgym": {
 "checked": "2026-12-30",
@@ -5637,7 +5413,7 @@
 "evilgeniusbeer": {
 "checked": "2026-12-30",
 "error": "",
-"events": 63
+"events": 64
 },
 "famfrequencyproductions": {
 "checked": "2026-12-30",
@@ -5662,7 +5438,7 @@
 "freelibraryfdn": {
 "checked": "2026-12-30",
 "error": "",
-"events": 0
+"events": 15
 },
 "friendsofcolumbussq": {
 "checked": "2026-12-30",
@@ -5707,7 +5483,7 @@
 "icaphila": {
 "checked": "2026-12-30",
 "error": "",
-"events": 0
+"events": 6
 },
 "inliquidart": {
 "checked": "2026-12-30",
@@ -5752,7 +5528,7 @@
 "lovecitymanayunk": {
 "checked": "2026-12-30",
 "error": "",
-"events": 26
+"events": 31
 },
 "luma_clubsatucitysquare": {
 "checked": "2026-12-30",
@@ -5821,8 +5597,8 @@
 },
 "mtairycdc": {
 "checked": "2026-12-30",
-"error": "blocked: BlockedError: 403 from mtairycdc.org",
-"events": 0
+"error": "",
+"events": 2
 },
 "muralarts": {
 "checked": "2026-12-30",
@@ -5852,7 +5628,7 @@
 "nlna": {
 "checked": "2026-12-30",
 "error": "",
-"events": 13
+"events": 14
 },
 "nonamegalleryphilly": {
 "checked": "2026-12-30",
@@ -5866,7 +5642,7 @@
 },
 "olneyculturelab": {
 "checked": "2026-12-30",
-"error": "error: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+"error": "",
 "events": 0
 },
 "paflaxproject": {
@@ -5886,8 +5662,8 @@
 },
 "pennmuseum": {
 "checked": "2026-12-30",
-"error": "error: RetryError: HTTPSConnectionPool(host='www.penn.museum', port=443): Max retries exceeded with url: /calendar (Caused by ResponseError",
-"events": 0
+"error": "",
+"events": 12
 },
 "philaathenaeum": {
 "checked": "2026-12-30",
@@ -5922,7 +5698,7 @@
 "phillyjazzscene": {
 "checked": "2026-12-30",
 "error": "",
-"events": 103
+"events": 104
 },
 "phillyorchards": {
 "checked": "2026-12-30",
@@ -5931,7 +5707,7 @@
 },
 "phillyrollerderby": {
 "checked": "2026-12-30",
-"error": "error: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+"error": "",
 "events": 0
 },
 "pistolasdelsur": {
@@ -5941,8 +5717,8 @@
 },
 "pleasetouchmuseum": {
 "checked": "2026-12-30",
-"error": "error: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-"events": 0
+"error": "",
+"events": 300
 },
 "popupplay": {
 "checked": "2026-12-30",
@@ -6062,7 +5838,7 @@
 "therailpark": {
 "checked": "2026-12-30",
 "error": "",
-"events": 0
+"events": 2
 },
 "therotunda": {
 "checked": "2026-12-30",

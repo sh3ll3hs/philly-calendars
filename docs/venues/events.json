@@ -1,5 +1,20 @@
 [
  {
+  "venue": "Parx Casino",
+  "title": "Sway Duo featuring Joanne Farrell",
+  "subtitle": null,
+  "date": "2026-12-30",
+  "show_time": "17:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Liberty Bell Gastropub"
+ },
+ {
   "venue": "Sellersville Theater",
   "title": "Live Wire - The Ultimate AC/DC Experience (5 PM)",
   "subtitle": null,
@@ -89,6 +104,21 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "Parx Casino",
+  "title": "Boot Scootin’ New Years Eve at 360!",
+  "subtitle": null,
+  "date": "2026-12-31",
+  "show_time": "19:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "360"
+ },
+ {
   "venue": "Sellersville Theater",
   "title": "NYE Party ft. AM Radio - Disco, David & DANCE! (9 PM)",
   "subtitle": null,
@@ -116,6 +146,21 @@
   "price": null,
   "source": "html",
   "needs_manual": true
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Stone Zero",
+  "subtitle": null,
+  "date": "2027-01-01",
+  "show_time": "21:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "360"
  },
  {
   "venue": "Dawson Street Pub",
@@ -164,6 +209,21 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "Parx Casino",
+  "title": "Fat Mezz",
+  "subtitle": null,
+  "date": "2027-01-02",
+  "show_time": "21:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "360"
+ },
+ {
   "venue": "Sellersville Theater",
   "title": "A Band Called Honalee - A Folk Trio Celebrating Peter, Paul & Mary",
   "subtitle": null,
@@ -177,6 +237,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "Sellersville Theater 1894"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Sway Duo featuring Joanne Farrell",
+  "subtitle": null,
+  "date": "2027-01-06",
+  "show_time": "17:30",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Liberty Bell Gastropub"
  },
  {
   "venue": "Sellersville Theater",
@@ -194,6 +269,21 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "Parx Casino",
+  "title": "The Quixote Project Duo",
+  "subtitle": null,
+  "date": "2027-01-07",
+  "show_time": "17:30",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Liberty Bell Gastropub"
+ },
+ {
   "venue": "SOUTH Jazz Club",
   "title": "Lawrence \"Weas\" Newton",
   "subtitle": null,
@@ -209,6 +299,21 @@
   "price": null,
   "source": "html",
   "needs_manual": false
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "360 Country Night!",
+  "subtitle": "Country Line Dancing Lessons with DJ Dave Kim & musical performance by Big Whiskey",
+  "date": "2027-01-07",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "360"
  },
  {
   "venue": "Sellersville Theater",
@@ -299,6 +404,21 @@
   "room": "The Crown"
  },
  {
+  "venue": "Parx Casino",
+  "title": "The Gab Cinque Band",
+  "subtitle": null,
+  "date": "2027-01-08",
+  "show_time": "21:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "360"
+ },
+ {
   "venue": "SOUTH Jazz Club",
   "title": "Emily Braden: Soul in the Songbook",
   "subtitle": null,
@@ -357,6 +477,21 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "Parx Casino",
+  "title": "Ear Candy",
+  "subtitle": null,
+  "date": "2027-01-09",
+  "show_time": "21:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "360"
+ },
+ {
   "venue": "SOUTH Jazz Club",
   "title": "Emily Braden: Soul in the Songbook",
   "subtitle": null,
@@ -401,6 +536,21 @@
   "room": "The Washington House"
  },
  {
+  "venue": "Parx Casino",
+  "title": "Sway Duo featuring Joanne Farrell",
+  "subtitle": null,
+  "date": "2027-01-13",
+  "show_time": "17:30",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Liberty Bell Gastropub"
+ },
+ {
   "venue": "Sellersville Theater",
   "title": "Joe Pug",
   "subtitle": null,
@@ -414,6 +564,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "Sellersville Theater 1894"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "The Chris Stevens Duo",
+  "subtitle": null,
+  "date": "2027-01-14",
+  "show_time": "17:30",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Liberty Bell Gastropub"
  },
  {
   "venue": "SOUTH Jazz Club",
@@ -448,6 +613,21 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "Parx Casino",
+  "title": "Rumba 106.1 presents 360 Latin Night!",
+  "subtitle": "Latin Dance Lessons with Rogerson St. Jean \"Oneof Akind\" & musical performance by Jimmy Jorge & The Latin Express",
+  "date": "2027-01-14",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "360"
+ },
+ {
   "venue": "SOUTH Jazz Club",
   "title": "Majid Khaliq: Have Breath, Will String featuring Saniyyah",
   "subtitle": null,
@@ -460,6 +640,21 @@
   "price": null,
   "source": "html",
   "needs_manual": true
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "WMMR presents Pete Holmes",
+  "subtitle": "We’re Having Fun Tour!",
+  "date": "2027-01-15",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
  },
  {
   "venue": "Sellersville Theater",
@@ -475,6 +670,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "Sellersville Theater 1894"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Shot of Southern",
+  "subtitle": null,
+  "date": "2027-01-15",
+  "show_time": "21:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "360"
  },
  {
   "venue": "Dawson Street Pub",
@@ -505,6 +715,21 @@
   "needs_manual": true
  },
  {
+  "venue": "Parx Casino",
+  "title": "Bee Gees Gold",
+  "subtitle": null,
+  "date": "2027-01-16",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
+ },
+ {
   "venue": "Sellersville Theater",
   "title": "Earth, Wind & Fire Review",
   "subtitle": null,
@@ -533,6 +758,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "The Crown"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Anger Management",
+  "subtitle": null,
+  "date": "2027-01-16",
+  "show_time": "21:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "360"
  },
  {
   "venue": "SOUTH Jazz Club",
@@ -594,6 +834,21 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "Parx Casino",
+  "title": "Sway Duo featuring Joanne Farrell",
+  "subtitle": null,
+  "date": "2027-01-20",
+  "show_time": "17:30",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Liberty Bell Gastropub"
+ },
+ {
   "venue": "Sellersville Theater",
   "title": "The Youngers and Jack Murray & The Blue Tarp Wranglers",
   "subtitle": null,
@@ -607,6 +862,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "Sellersville Theater 1894"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "The Quixote Project Duo",
+  "subtitle": null,
+  "date": "2027-01-21",
+  "show_time": "17:30",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Liberty Bell Gastropub"
  },
  {
   "venue": "SOUTH Jazz Club",
@@ -624,6 +894,21 @@
   "price": null,
   "source": "html",
   "needs_manual": false
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "360 Comedy Night hosted by Joe Conklin",
+  "subtitle": "NJ 101.5 presents \"New Jersey Funny\" with Bill Spadea, Steve Trevalise & Jill Myra with comedians Fred Rubino & Gemini Lombardi",
+  "date": "2027-01-21",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "360"
  },
  {
   "venue": "Sellersville Theater",
@@ -687,6 +972,21 @@
   "needs_manual": false
  },
  {
+  "venue": "Parx Casino",
+  "title": "Ashanti",
+  "subtitle": null,
+  "date": "2027-01-22",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
+ },
+ {
   "venue": "Sellersville Theater",
   "title": "Eric Steckel",
   "subtitle": null,
@@ -700,6 +1000,36 @@
   "source": "html",
   "needs_manual": false,
   "room": "Sellersville Theater 1894"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Don't Tell Mom",
+  "subtitle": null,
+  "date": "2027-01-22",
+  "show_time": "21:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "360"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "DJ Pop",
+  "subtitle": null,
+  "date": "2027-01-22",
+  "show_time": "21:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xlounge"
  },
  {
   "venue": "SOUTH Jazz Club",
@@ -719,6 +1049,21 @@
   "needs_manual": false
  },
  {
+  "venue": "Parx Casino",
+  "title": "Almost Queen",
+  "subtitle": "A Tribute To Queen",
+  "date": "2027-01-23",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
+ },
+ {
   "venue": "Sellersville Theater",
   "title": "A Magical Evening with John Westford",
   "subtitle": null,
@@ -732,6 +1077,36 @@
   "source": "html",
   "needs_manual": false,
   "room": "Sellersville Theater 1894"
+ },
+ {
+  "venue": "The Queen",
+  "title": "The Body Rave (18+)",
+  "subtitle": null,
+  "date": "2027-01-23",
+  "show_time": "20:00",
+  "doors_time": "19:00",
+  "set_times": [],
+  "url": "https://thequeenwilmington.com/events/the-body-rave-18/",
+  "ticket_url": "https://www.ticketmaster.com/the-body-rave-18-wilmington-delaware-01-23-2027/event/0200659E8347370F",
+  "price": null,
+  "source": "html",
+  "needs_manual": false,
+  "room": "The Crown"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Split Decision",
+  "subtitle": null,
+  "date": "2027-01-23",
+  "show_time": "21:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "360"
  },
  {
   "venue": "Sellersville Theater",
@@ -781,6 +1156,21 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "Parx Casino",
+  "title": "Sway Duo featuring Joanne Farrell",
+  "subtitle": null,
+  "date": "2027-01-27",
+  "show_time": "17:30",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Liberty Bell Gastropub"
+ },
+ {
   "venue": "Sellersville Theater",
   "title": "Messer Chups",
   "subtitle": null,
@@ -809,6 +1199,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "Sellersville Theater 1894"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "The Chris Stevens Duo",
+  "subtitle": null,
+  "date": "2027-01-28",
+  "show_time": "17:30",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Liberty Bell Gastropub"
  },
  {
   "venue": "SOUTH Jazz Club",
@@ -843,6 +1248,21 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "Parx Casino",
+  "title": "Philly Jazz Night at Parx",
+  "subtitle": "Featuring up and coming jazz artists from Philly",
+  "date": "2027-01-28",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "360"
+ },
+ {
   "venue": "Dawson Street Pub",
   "title": "Glue, Somebody's Daughter (DC), Bel, and Comprador",
   "subtitle": null,
@@ -855,6 +1275,21 @@
   "price": null,
   "source": "html",
   "needs_manual": true
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "WXPN welcomes Grace Potter & The Trespassers",
+  "subtitle": "The Trespasser Tour",
+  "date": "2027-01-29",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
  },
  {
   "venue": "Sellersville Theater",
@@ -887,6 +1322,21 @@
   "room": "The Crown"
  },
  {
+  "venue": "Parx Casino",
+  "title": "Radio Royalty",
+  "subtitle": null,
+  "date": "2027-01-29",
+  "show_time": "21:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "360"
+ },
+ {
   "venue": "Dawson Street Pub",
   "title": "People On Other Planets - Jam and Funk",
   "subtitle": null,
@@ -899,6 +1349,21 @@
   "price": null,
   "source": "html",
   "needs_manual": true
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "David Spade",
+  "subtitle": null,
+  "date": "2027-01-30",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
  },
  {
   "venue": "Sellersville Theater",
@@ -931,6 +1396,36 @@
   "room": "The Main Hall"
  },
  {
+  "venue": "Parx Casino",
+  "title": "Bonehead",
+  "subtitle": null,
+  "date": "2027-01-30",
+  "show_time": "21:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "360"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Deen Anthony",
+  "subtitle": null,
+  "date": "2027-01-30",
+  "show_time": "21:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xlounge"
+ },
+ {
   "venue": "Sellersville Theater",
   "title": "The Lords of 52nd Street - Legends of the Billy Joel Band",
   "subtitle": null,
@@ -944,6 +1439,36 @@
   "source": "html",
   "needs_manual": false,
   "room": "Sellersville Theater 1894"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Sway Duo featuring Joanne Farrell",
+  "subtitle": null,
+  "date": "2027-02-03",
+  "show_time": "17:30",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Liberty Bell Gastropub"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "The Quixote Project Duo",
+  "subtitle": null,
+  "date": "2027-02-04",
+  "show_time": "17:30",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Liberty Bell Gastropub"
  },
  {
   "venue": "Sellersville Theater",
@@ -961,6 +1486,21 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "Parx Casino",
+  "title": "360 Country Night!",
+  "subtitle": "Country Line Dancing Lessons with DJ Dave Kim & musical performance by Karly C & The Rebel Y'all Band",
+  "date": "2027-02-04",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "360"
+ },
+ {
   "venue": "Sellersville Theater",
   "title": "Beer Tasting: Flying Fish Brewing",
   "subtitle": null,
@@ -974,6 +1514,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "The Washington House"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Behind The Apple",
+  "subtitle": "The Untold Stories of New York",
+  "date": "2027-02-05",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
  },
  {
   "venue": "Sellersville Theater",
@@ -1006,6 +1561,36 @@
   "room": "The Crown"
  },
  {
+  "venue": "Parx Casino",
+  "title": "Porch",
+  "subtitle": null,
+  "date": "2027-02-05",
+  "show_time": "21:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "360"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Matt Mathews",
+  "subtitle": "Not What I Ordered World Tour",
+  "date": "2027-02-06",
+  "show_time": "19:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
+ },
+ {
   "venue": "Sellersville Theater",
   "title": "Bruce In The USA: The World's #1 Tribute to Bruce Springsteen & The E Street Band",
   "subtitle": null,
@@ -1034,6 +1619,51 @@
   "source": "html",
   "needs_manual": false,
   "room": "The Crown"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Flip Like Wilson",
+  "subtitle": null,
+  "date": "2027-02-06",
+  "show_time": "21:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "360"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Santi",
+  "subtitle": null,
+  "date": "2027-02-06",
+  "show_time": "21:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xlounge"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Matt Mathews",
+  "subtitle": "Not What I Ordered World Tour",
+  "date": "2027-02-06",
+  "show_time": "22:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
  },
  {
   "venue": "Sellersville Theater",
@@ -1096,6 +1726,21 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "Parx Casino",
+  "title": "Sway Duo featuring Joanne Farrell",
+  "subtitle": null,
+  "date": "2027-02-10",
+  "show_time": "17:30",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Liberty Bell Gastropub"
+ },
+ {
   "venue": "Sellersville Theater",
   "title": "Craig Thatcher & Tim Farrell",
   "subtitle": null,
@@ -1109,6 +1754,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "Sellersville Theater 1894"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "The Chris Stevens Duo",
+  "subtitle": null,
+  "date": "2027-02-11",
+  "show_time": "17:30",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Liberty Bell Gastropub"
  },
  {
   "venue": "Sellersville Theater",
@@ -1141,6 +1801,21 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "Parx Casino",
+  "title": "Rumba 106.1 presents 360 Latin Night!",
+  "subtitle": "Latin Dance Lessons with Barbara Capaldi & musical performance by Panchito Bongo Y Su Orquestra",
+  "date": "2027-02-11",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "360"
+ },
+ {
   "venue": "The Queen",
   "title": "UMPHREY’S McGEE – Fresh Cut 2027",
   "subtitle": null,
@@ -1154,6 +1829,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "The Main Hall"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "The Magic of Manilow",
+  "subtitle": "Starring Terry Davies - A Celebration of Barry Manilow",
+  "date": "2027-02-12",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
  },
  {
   "venue": "Sellersville Theater",
@@ -1171,6 +1861,21 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "Parx Casino",
+  "title": "Turning The Tide",
+  "subtitle": null,
+  "date": "2027-02-12",
+  "show_time": "21:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "360"
+ },
+ {
   "venue": "The Queen",
   "title": "KIDZ BOP Daytime Dance Party",
   "subtitle": null,
@@ -1184,6 +1889,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "The Main Hall"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "WMMR presents Steve-O",
+  "subtitle": "The Crash and Burn! Tour",
+  "date": "2027-02-13",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
  },
  {
   "venue": "Sellersville Theater",
@@ -1214,6 +1934,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "The Crown"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Five Dollar Shakes",
+  "subtitle": null,
+  "date": "2027-02-13",
+  "show_time": "21:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "360"
  },
  {
   "venue": "Sellersville Theater",
@@ -1261,6 +1996,21 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "Parx Casino",
+  "title": "Sway Duo featuring Joanne Farrell",
+  "subtitle": null,
+  "date": "2027-02-17",
+  "show_time": "17:30",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Liberty Bell Gastropub"
+ },
+ {
   "venue": "Sellersville Theater",
   "title": "Selwyn Birchwood",
   "subtitle": null,
@@ -1276,6 +2026,21 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "Parx Casino",
+  "title": "The Quixote Project Duo",
+  "subtitle": null,
+  "date": "2027-02-18",
+  "show_time": "17:30",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Liberty Bell Gastropub"
+ },
+ {
   "venue": "Sellersville Theater",
   "title": "Black History Month Celebration by Dr. K's Motown Revue",
   "subtitle": null,
@@ -1289,6 +2054,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "Sellersville Theater 1894"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "360 Comedy Night hosted by Joe Conklin",
+  "subtitle": "Joey Vegas & special guests celebrating \"Sex, Love & Marriage\"",
+  "date": "2027-02-18",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "360"
  },
  {
   "venue": "Dawson Street Pub",
@@ -1320,6 +2100,21 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "Parx Casino",
+  "title": "Midnight Sun Rize",
+  "subtitle": null,
+  "date": "2027-02-19",
+  "show_time": "21:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "360"
+ },
+ {
   "venue": "Dawson Street Pub",
   "title": "Kenn Kweder and the Men from WAWA",
   "subtitle": null,
@@ -1347,6 +2142,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "Sellersville Theater 1894"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Jamison",
+  "subtitle": null,
+  "date": "2027-02-20",
+  "show_time": "21:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "360"
  },
  {
   "venue": "The Queen",
@@ -1454,6 +2264,21 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "Parx Casino",
+  "title": "Sway Duo featuring Joanne Farrell",
+  "subtitle": null,
+  "date": "2027-02-24",
+  "show_time": "17:30",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Liberty Bell Gastropub"
+ },
+ {
   "venue": "Sellersville Theater",
   "title": "Matt Nathanson - To The Point Solo Tour 2027",
   "subtitle": null,
@@ -1467,6 +2292,36 @@
   "source": "html",
   "needs_manual": false,
   "room": "Sellersville Theater 1894"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "The Chris Stevens Duo",
+  "subtitle": null,
+  "date": "2027-02-25",
+  "show_time": "17:30",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Liberty Bell Gastropub"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Philly Jazz Night at Parx",
+  "subtitle": "Featuring up and coming jazz artists from Philly",
+  "date": "2027-02-25",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "360"
  },
  {
   "venue": "Sellersville Theater",
@@ -1499,6 +2354,21 @@
   "room": "The Washington House"
  },
  {
+  "venue": "Parx Casino",
+  "title": "Scotty McCreery",
+  "subtitle": null,
+  "date": "2027-02-26",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
+ },
+ {
   "venue": "Sellersville Theater",
   "title": "WXPN Welcomes THAO - \"Show Me\" Tour",
   "subtitle": null,
@@ -1514,6 +2384,51 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "Parx Casino",
+  "title": "80's Revolution",
+  "subtitle": null,
+  "date": "2027-02-26",
+  "show_time": "21:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "360"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Deen Anthony",
+  "subtitle": null,
+  "date": "2027-02-26",
+  "show_time": "21:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xlounge"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "WMGK presents Bachman-Turner Overdrive",
+  "subtitle": "No Speed Limit Tour 2027",
+  "date": "2027-02-27",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
+ },
+ {
   "venue": "Sellersville Theater",
   "title": "Absolute Adele with Jennifer Cella",
   "subtitle": null,
@@ -1527,6 +2442,36 @@
   "source": "html",
   "needs_manual": false,
   "room": "Sellersville Theater 1894"
+ },
+ {
+  "venue": "The Queen",
+  "title": "Richard Raw Culture Restoration Fundraiser Concert",
+  "subtitle": null,
+  "date": "2027-02-27",
+  "show_time": "20:00",
+  "doors_time": "19:00",
+  "set_times": [],
+  "url": "https://thequeenwilmington.com/events/richard-raw-culture-restoration-fundraiser-concert/",
+  "ticket_url": "https://www.ticketmaster.com/richard-raw-culture-restoration-fundraiser-concert-wilmington-delaware-02-27-2027/event/0200659E85B93B9B",
+  "price": null,
+  "source": "html",
+  "needs_manual": false,
+  "room": "The Crown"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Bigg Romeo",
+  "subtitle": null,
+  "date": "2027-02-27",
+  "show_time": "21:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "360"
  },
  {
   "venue": "The Queen",
@@ -1589,6 +2534,51 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "Parx Casino",
+  "title": "Sway Duo featuring Joanne Farrell",
+  "subtitle": null,
+  "date": "2027-03-03",
+  "show_time": "17:30",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Liberty Bell Gastropub"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "The Quixote Project Duo",
+  "subtitle": null,
+  "date": "2027-03-04",
+  "show_time": "17:30",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Liberty Bell Gastropub"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "360 Country Night!",
+  "subtitle": "Country Line Dancing Lessons with DJ Dave Kim & musical performance by Whiskey & Roses",
+  "date": "2027-03-04",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "360"
+ },
+ {
   "venue": "Sellersville Theater",
   "title": "Vandenberg \"My Whitesnake Years\" with Marco Mendoza and Vinnie Moore",
   "subtitle": null,
@@ -1634,6 +2624,36 @@
   "room": "The Main Hall"
  },
  {
+  "venue": "Parx Casino",
+  "title": "The Chaotics",
+  "subtitle": null,
+  "date": "2027-03-05",
+  "show_time": "21:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "360"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Michael Blaustein",
+  "subtitle": "Bad Bad Boy Tour",
+  "date": "2027-03-06",
+  "show_time": "19:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
+ },
+ {
   "venue": "Sellersville Theater",
   "title": "Wishbone Ash \"Time Was\" Tour",
   "subtitle": null,
@@ -1662,6 +2682,36 @@
   "source": "html",
   "needs_manual": false,
   "room": "The Crown"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Split Decision",
+  "subtitle": null,
+  "date": "2027-03-06",
+  "show_time": "21:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "360"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Teso",
+  "subtitle": null,
+  "date": "2027-03-06",
+  "show_time": "21:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xlounge"
  },
  {
   "venue": "Sellersville Theater",
@@ -1724,6 +2774,51 @@
   "room": "The Main Hall"
  },
  {
+  "venue": "Parx Casino",
+  "title": "Sway Duo featuring Joanne Farrell",
+  "subtitle": null,
+  "date": "2027-03-10",
+  "show_time": "17:30",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Liberty Bell Gastropub"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Sway Duo",
+  "subtitle": null,
+  "date": "2027-03-11",
+  "show_time": "17:30",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Liberty Bell Gastropub"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Rumba 106.1 presents 360 Latin Night!",
+  "subtitle": "Latin Dance Lessons with Rogerson St. Jean \"Oneof Akind\" & musical performance by Grupo Hipnosis",
+  "date": "2027-03-11",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "360"
+ },
+ {
   "venue": "Sellersville Theater",
   "title": "Ana Popovic",
   "subtitle": null,
@@ -1737,6 +2832,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "Sellersville Theater 1894"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Blackberry Smoke",
+  "subtitle": "All Over The Road Tour 2027",
+  "date": "2027-03-12",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
  },
  {
   "venue": "Sellersville Theater",
@@ -1784,6 +2894,21 @@
   "room": "The Main Hall"
  },
  {
+  "venue": "Parx Casino",
+  "title": "DJ Tonka",
+  "subtitle": null,
+  "date": "2027-03-12",
+  "show_time": "21:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xlounge"
+ },
+ {
   "venue": "Sellersville Theater",
   "title": "The World Famous Glenn Miller Orchestra",
   "subtitle": null,
@@ -1797,6 +2922,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "Sellersville Theater 1894"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Anthony Rodia",
+  "subtitle": "Insanely Funny Tour",
+  "date": "2027-03-13",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
  },
  {
   "venue": "Sellersville Theater",
@@ -1815,6 +2955,21 @@
  },
  {
   "venue": "The Queen",
+  "title": "Alaska Thunderf*ck: The Revolution Tour",
+  "subtitle": null,
+  "date": "2027-03-13",
+  "show_time": "20:00",
+  "doors_time": "19:00",
+  "set_times": [],
+  "url": "https://thequeenwilmington.com/events/alaska-thunderfck-the-revolution-tour/",
+  "ticket_url": "https://www.ticketmaster.com/alaska-thunderfck-the-revolution-tour-wilmington-delaware-03-13-2027/event/02006528FA3B49F7",
+  "price": null,
+  "source": "html",
+  "needs_manual": false,
+  "room": "The Main Hall"
+ },
+ {
+  "venue": "The Queen",
   "title": "Damn The Torpedoes: Tom Petty Concert Experience",
   "subtitle": null,
   "date": "2027-03-13",
@@ -1829,19 +2984,19 @@
   "room": "The Crown"
  },
  {
-  "venue": "The Queen",
-  "title": "Alaska Thunderf*ck: The Revolution Tour",
+  "venue": "Parx Casino",
+  "title": "Radio Revolution",
   "subtitle": null,
   "date": "2027-03-13",
-  "show_time": "20:00",
-  "doors_time": "19:00",
+  "show_time": "21:00",
+  "doors_time": null,
   "set_times": [],
-  "url": "https://thequeenwilmington.com/events/alaska-thunderfck-the-revolution-tour/",
-  "ticket_url": "https://www.ticketmaster.com/alaska-thunderfck-the-revolution-tour-wilmington-delaware-03-13-2027/event/02006528FA3B49F7",
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
   "price": null,
-  "source": "html",
+  "source": "json",
   "needs_manual": false,
-  "room": "The Main Hall"
+  "room": "360"
  },
  {
   "venue": "Sellersville Theater",
@@ -1889,6 +3044,21 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "Parx Casino",
+  "title": "Sway Duo featuring Joanne Farrell",
+  "subtitle": null,
+  "date": "2027-03-17",
+  "show_time": "17:30",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Liberty Bell Gastropub"
+ },
+ {
   "venue": "Sellersville Theater",
   "title": "Annual St Paddy's Night Party with Barleyjuice",
   "subtitle": null,
@@ -1917,6 +3087,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "Sellersville Theater 1894"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "The Quixote Project Duo",
+  "subtitle": null,
+  "date": "2027-03-18",
+  "show_time": "17:30",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Liberty Bell Gastropub"
  },
  {
   "venue": "Sellersville Theater",
@@ -1949,6 +3134,21 @@
   "room": "The Main Hall"
  },
  {
+  "venue": "Parx Casino",
+  "title": "Kathleen Madigan",
+  "subtitle": "Flying Cats Tour",
+  "date": "2027-03-19",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
+ },
+ {
   "venue": "Sellersville Theater",
   "title": "Lotus Land - American Rush Tribute",
   "subtitle": null,
@@ -1962,6 +3162,36 @@
   "source": "html",
   "needs_manual": false,
   "room": "Sellersville Theater 1894"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Covered In Ash",
+  "subtitle": null,
+  "date": "2027-03-19",
+  "show_time": "21:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "360"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Kathleen Madigan",
+  "subtitle": "Flying Cats Tour",
+  "date": "2027-03-20",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
  },
  {
   "venue": "Sellersville Theater",
@@ -1979,6 +3209,21 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "Parx Casino",
+  "title": "Don't Tell Mom",
+  "subtitle": null,
+  "date": "2027-03-20",
+  "show_time": "21:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "360"
+ },
+ {
   "venue": "Sellersville Theater",
   "title": "The Iguanas",
   "subtitle": null,
@@ -1994,6 +3239,21 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "Parx Casino",
+  "title": "Sway Duo featuring Joanne Farrell",
+  "subtitle": null,
+  "date": "2027-03-24",
+  "show_time": "17:30",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Liberty Bell Gastropub"
+ },
+ {
   "venue": "Sellersville Theater",
   "title": "Jim Messina",
   "subtitle": null,
@@ -2007,6 +3267,36 @@
   "source": "html",
   "needs_manual": false,
   "room": "Sellersville Theater 1894"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Sway Duo",
+  "subtitle": null,
+  "date": "2027-03-25",
+  "show_time": "17:30",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Liberty Bell Gastropub"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Philly Jazz Night at Parx",
+  "subtitle": "Featuring up and coming jazz artists from Philly",
+  "date": "2027-03-25",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "360"
  },
  {
   "venue": "Sellersville Theater",
@@ -2039,6 +3329,51 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "Parx Casino",
+  "title": "Atsuko Okatsuka",
+  "subtitle": "The Big Bowl Tour",
+  "date": "2027-03-26",
+  "show_time": "19:30",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Shot of Southern",
+  "subtitle": null,
+  "date": "2027-03-26",
+  "show_time": "21:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "360"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "DJ Capps",
+  "subtitle": null,
+  "date": "2027-03-26",
+  "show_time": "21:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xlounge"
+ },
+ {
   "venue": "Sellersville Theater",
   "title": "The Land Of Ozz - The Ultimate Ozzy Osbourne Experience (9 PM)",
   "subtitle": null,
@@ -2052,6 +3387,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "Sellersville Theater 1894"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Todd Rundgren",
+  "subtitle": "Damned If I Do Tour",
+  "date": "2027-03-27",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
  },
  {
   "venue": "Sellersville Theater",
@@ -2084,6 +3434,21 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "Parx Casino",
+  "title": "Bonehead",
+  "subtitle": null,
+  "date": "2027-03-27",
+  "show_time": "21:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "360"
+ },
+ {
   "venue": "Sellersville Theater",
   "title": "Church Of Cash - World Class Johnny Cash Tribute",
   "subtitle": null,
@@ -2114,6 +3479,21 @@
   "room": "The Main Hall"
  },
  {
+  "venue": "Parx Casino",
+  "title": "The Amish Outlaws",
+  "subtitle": null,
+  "date": "2027-03-29",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "360"
+ },
+ {
   "venue": "Sellersville Theater",
   "title": "Avi Kaplan - Down The Divine Tour",
   "subtitle": null,
@@ -2129,6 +3509,21 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "Parx Casino",
+  "title": "Sway Duo featuring Joanne Farrell",
+  "subtitle": null,
+  "date": "2027-03-31",
+  "show_time": "17:30",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Liberty Bell Gastropub"
+ },
+ {
   "venue": "The Queen",
   "title": "The Music of Hey Arnold! Live Feat Jim Lang and The PS 118 AllStars",
   "subtitle": null,
@@ -2142,6 +3537,36 @@
   "source": "html",
   "needs_manual": false,
   "room": "The Main Hall"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Tracy Morgan",
+  "subtitle": null,
+  "date": "2027-04-02",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "WXTU presents Cooper Alan",
+  "subtitle": null,
+  "date": "2027-04-03",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
  },
  {
   "venue": "Sellersville Theater",
@@ -2204,6 +3629,21 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "Parx Casino",
+  "title": "Colbie Caillat",
+  "subtitle": "Coco 20th Anniversary Tour",
+  "date": "2027-04-09",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
+ },
+ {
   "venue": "Sellersville Theater",
   "title": "The Kody Norris Show",
   "subtitle": null,
@@ -2217,6 +3657,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "Sellersville Theater 1894"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Jimmy Jam & Terry Lewis",
+  "subtitle": "WDAS presents A Tribute to Gamble & Huff with special guests Morris Day, Ruben Studdard & Shanice Wilson - Benefitting the Universal Charter Schools",
+  "date": "2027-04-10",
+  "show_time": "19:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
  },
  {
   "venue": "Sellersville Theater",
@@ -2339,6 +3794,21 @@
   "room": "The Main Hall"
  },
  {
+  "venue": "Parx Casino",
+  "title": "An Evening with Jewel",
+  "subtitle": "with special guest Atz Lee Kilcher",
+  "date": "2027-04-16",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
+ },
+ {
   "venue": "Highmark Mann",
   "title": "HBCU Festival",
   "subtitle": null,
@@ -2352,6 +3822,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "TD Pavilion"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Flight Entertainment & Parx Casino presents Q102 Legends of Freestyle Reunion Tour",
+  "subtitle": "featuring Lisa Lisa, TKA/K7, Rockell, 69 Boyz, Coro, Pretty Poison, Planet Patrol, Larger Than Life - Hosted by Buster of Q102",
+  "date": "2027-04-17",
+  "show_time": "19:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
  },
  {
   "venue": "Sellersville Theater",
@@ -2429,6 +3914,21 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "Parx Casino",
+  "title": "December '63",
+  "subtitle": null,
+  "date": "2027-04-23",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
+ },
+ {
   "venue": "Sellersville Theater",
   "title": "Sons of Cream featuring Kofi Baker & Malcolm Bruce",
   "subtitle": null,
@@ -2472,6 +3972,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "Skyline Stage"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "The Wailers",
+  "subtitle": "Exodus 2027 World Tour: Album Of The Century with special guest Easy Star All-Stars",
+  "date": "2027-04-24",
+  "show_time": "19:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
  },
  {
   "venue": "Sellersville Theater",
@@ -2609,6 +4124,36 @@
   "room": "TD Pavilion"
  },
  {
+  "venue": "Parx Casino",
+  "title": "Have A Seat Live with Chris Hansen",
+  "subtitle": null,
+  "date": "2027-05-20",
+  "show_time": "19:30",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Andrew Dice Clay",
+  "subtitle": null,
+  "date": "2027-05-22",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
+ },
+ {
   "venue": "Sellersville Theater",
   "title": "High Noon - A Tribute To Lynyrd Skynyrd & Southern Rock",
   "subtitle": null,
@@ -2654,6 +4199,21 @@
   "room": "TD Pavilion"
  },
  {
+  "venue": "Parx Casino",
+  "title": "Ted Vigil",
+  "subtitle": "A Tribute to John Denver",
+  "date": "2027-06-04",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
+ },
+ {
   "venue": "The Queen",
   "title": "Electric Avenue – The 80’s MTV Experience",
   "subtitle": null,
@@ -2667,6 +4227,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "The Main Hall"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Gary Owen",
+  "subtitle": null,
+  "date": "2027-06-11",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
  },
  {
   "venue": "Sellersville Theater",
@@ -2684,6 +4259,51 @@
   "room": "Sellersville Theater 1894"
  },
  {
+  "venue": "Parx Casino",
+  "title": "Gary Owen",
+  "subtitle": null,
+  "date": "2027-06-12",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "The Man In Black",
+  "subtitle": "A Tribute To Johnny Cash",
+  "date": "2027-06-19",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Sarah Silverman LIVE",
+  "subtitle": null,
+  "date": "2027-06-26",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
+ },
+ {
   "venue": "Highmark Mann",
   "title": "Third Eye Blind & 311",
   "subtitle": "with Saves The Day",
@@ -2697,6 +4317,21 @@
   "source": "html",
   "needs_manual": false,
   "room": "TD Pavilion"
+ },
+ {
+  "venue": "Parx Casino",
+  "title": "Randy Houser",
+  "subtitle": null,
+  "date": "2027-07-10",
+  "show_time": "20:00",
+  "doors_time": null,
+  "set_times": [],
+  "url": "https://www.parxcasino.com/bensalem/calendar",
+  "ticket_url": null,
+  "price": null,
+  "source": "json",
+  "needs_manual": false,
+  "room": "Xcite Center"
  },
  {
   "venue": "Highmark Mann",
