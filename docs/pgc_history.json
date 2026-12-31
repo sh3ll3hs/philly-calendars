@@ -125,24 +125,23 @@
   "url": "https://phillygaycalendar.com/events/strip-thursdays-all-male-revue/",
   "venue": "Bar X"
  },
- "30290-2026-10-31": {
-  "address": "1 Boathouse Row, Philadelphia, PA 19130",
+ "29449-2027-01-07": {
+  "address": "255 S Camac St, Philadelphia, PA 19107, USA",
   "all_day": false,
   "cats": [
-   "Sports",
-   "Sober"
+   "Performance"
   ],
-  "date": "2026-10-31",
-  "desc": "Philadelphia Front Runners is a Philadelphia-based running/walking club for all LGBTQIA+ athletes & allies of all paces founded in 1983. Join us every Saturday Morning at 9:40 am at Lloyd Hall Recreation Center. This run/walk is on the Schuylkill River\u2026",
-  "end": "2026-10-31T10:40:00",
-  "id": 30290,
+  "date": "2027-01-07",
+  "desc": "Thursday nights at Bar X turn up the heat, and it starts early. 9:00 PM: All American Boys Real Men of Philly Male Revue presents a warm-up you don\u2019t want to miss, featuring your fav jocks. Get there early, grab\u2026",
+  "end": "2027-01-07T23:55:00",
+  "id": 29449,
   "performers": "",
-  "start": "2026-10-31T09:40:00",
-  "ticket": "https://www.strava.com/clubs/philadelphia-frontrunners-290917/",
-  "time": "5:40 AM \u2013 6:40 AM",
-  "title": "Philadelphia Front Runners",
-  "url": "https://phillygaycalendar.com/events/philadelphia-front-runners/",
-  "venue": "Lloyd Hall Recreation Center"
+  "start": "2027-01-07T21:00:00",
+  "ticket": "",
+  "time": "4:00 PM \u2013 6:55 PM",
+  "title": "Men of Philly Male Revue",
+  "url": "https://phillygaycalendar.com/events/strip-thursdays-all-male-revue/",
+  "venue": "Bar X"
  },
  "30290-2026-11-07": {
   "address": "1 Boathouse Row, Philadelphia, PA 19130",
@@ -762,6 +761,25 @@
   "url": "https://phillygaycalendar.com/events/the-peach-pit/",
   "venue": "Franky Bradley's"
  },
+ "40147-2027-01-07": {
+  "address": "1320 Chancellor St, Philadelphia, PA 19107, USA",
+  "all_day": false,
+  "cats": [
+   "Dance Party",
+   "Drag"
+  ],
+  "date": "2027-01-07",
+  "desc": "Every 1st Thursday of the Month The Peach PitThe Peach Pit is a monthly drag competition Hosted By: Mz. Peaches every first Thursday where 10 contestants compete for a cash prize of $200! The top 2 of the night will\u2026",
+  "end": "2027-01-07T23:00:00",
+  "id": 40147,
+  "performers": "Mz. Peaches",
+  "start": "2027-01-07T21:00:00",
+  "ticket": "https://www.eventbrite.com/e/the-peach-pit-tickets-1987575968225",
+  "time": "4:00 PM",
+  "title": "The Peach Pit",
+  "url": "https://phillygaycalendar.com/events/the-peach-pit/",
+  "venue": "Franky Bradley's"
+ },
  "41383-2026-11-04": {
   "address": "3601 S Broad Street, Philadelphia, PA 19148",
   "all_day": false,
@@ -951,26 +969,6 @@
   "url": "https://phillygaycalendar.com/events/takin-it-back-tuesdays/",
   "venue": "Bar X"
  },
- "43257-2026-10-31": {
-  "address": "",
-  "all_day": false,
-  "cats": [
-   "Dance Party",
-   "Halloween",
-   "Lesbian"
-  ],
-  "date": "2026-10-31",
-  "desc": "A members-only tasting lounge for women who love women - where you sample the bottle before you commit to it. Quiet, curated, not for everyone.",
-  "end": "2026-11-01T00:00:00",
-  "id": 43257,
-  "performers": "",
-  "start": "2026-10-31T21:00:00",
-  "ticket": "https://www.eventbrite.com/e/2000505117659?aff=oddtdtcreator",
-  "time": "5:00 PM \u2013 8:00 PM",
-  "title": "MASQUERADE TASTING",
-  "url": "https://phillygaycalendar.com/events/masquerade-tasting/",
-  "venue": ""
- },
  "43631-2026-11-21": {
   "address": "250 S Broad St, Philadelphia, PA 19102, USA",
   "all_day": false,
@@ -1089,27 +1087,6 @@
   "title": "Lesbian Speed Dating 20\u2019s and 30\u2019s!",
   "url": "https://phillygaycalendar.com/events/lesbian-speed-dating-20s-and-30s-11/",
   "venue": "Stir Lounge"
- },
- "43941-2026-10-31": {
-  "address": "1108 Frankford Ave, Philadelphia, PA 19125, USA",
-  "all_day": false,
-  "cats": [
-   "Burlesque",
-   "Drag",
-   "Halloween",
-   "Performance"
-  ],
-  "date": "2026-10-31",
-  "desc": "Fabrika's immersive Rocky Horror returns for a third year, and this run is dedicated to Tim Curry. This is not a screening with a shadow cast. It is a full production: drag, burlesque, aerial work, fire performance, dancing, and a\u2026",
-  "end": "2026-10-31T15:00:00",
-  "id": 43941,
-  "performers": "",
-  "start": "2026-10-31T12:00:00",
-  "ticket": "https://fabrikaphilly.com",
-  "time": "8:00 AM \u2013 11:00 AM",
-  "title": "Rocky Horror Tribute Show",
-  "url": "https://phillygaycalendar.com/events/rocky-horror-tribute-show-2/",
-  "venue": "Fabrika"
  },
  "43947-2026-11-07": {
   "address": "1705 Chancellor Street, Philadelphia, PA 19103, USA",
@@ -1267,26 +1244,6 @@
   "url": "https://phillygaycalendar.com/events/trans-art-mart/",
   "venue": "The Rotunda"
  },
- "44516-2026-10-31": {
-  "address": "1100 Chestnut St, Philadelphia, PA 19107, USA",
-  "all_day": false,
-  "cats": [
-   "Dance Party",
-   "Halloween",
-   "Lesbian"
-  ],
-  "date": "2026-10-31",
-  "desc": "DJ\u2019s Riot Meg and Jawn Cena spinning 80\u2019s + 90\u2019s p with Halloween tunes mixed in! Costume contest with prizes! Free themed photo-booth until 9:30pm! Themed decor, drink specials and visuals!",
-  "end": "2026-11-01T01:30:00",
-  "id": 44516,
-  "performers": "",
-  "start": "2026-10-31T21:00:00",
-  "ticket": "https://www.tixr.com/groups/milkboy/events/the-5th-annual-80-s-90-s-halloween-dance-party-204051",
-  "time": "5:00 PM \u2013 9:30 PM",
-  "title": "The 5th Annual 80\u2019s + 90\u2019s Halloween Dance Party",
-  "url": "https://phillygaycalendar.com/events/the-5th-annual-80s-90s-halloween-dance-party/",
-  "venue": "MilkBoy"
- },
  "44539-2026-11-07": {
   "address": "1221 St James St, Philadelphia, PA 19107, USA",
   "all_day": false,
@@ -1386,26 +1343,6 @@
   "url": "https://phillygaycalendar.com/events/philly-roller-derby-2/",
   "venue": "Hockey Dek"
  },
- "44589-2026-10-31": {
-  "address": "614 Fairview Road, Swarthmore, PA",
-  "all_day": false,
-  "cats": [
-   "Arts & Theater",
-   "Comedy",
-   "Sober"
-  ],
-  "date": "2026-10-31",
-  "desc": "Family reunions are complicated enough without a fading movie star, her much younger boyfriend, and a housekeeper who deals in prophecy. PCS Theater opens a limited Main Stage engagement of Christopher Durang's Tony Award-winning comedy in Swarthmore, running October 30\u2026",
-  "end": "2026-10-31T21:30:00",
-  "id": 44589,
-  "performers": "",
-  "start": "2026-10-31T19:30:00",
-  "ticket": "https://ci.ovationtix.com/117/production/1273307",
-  "time": "3:30 PM \u2013 5:30 PM",
-  "title": "Vanya and Sonia and Masha and Spike",
-  "url": "https://phillygaycalendar.com/events/vanya-and-sonia-and-masha-and-spike/",
-  "venue": "Players Club of Swarthmore"
- },
  "44589-2026-11-01": {
   "address": "614 Fairview Road, Swarthmore, PA",
   "all_day": false,
@@ -1485,68 +1422,6 @@
   "title": "Vanya and Sonia and Masha and Spike",
   "url": "https://phillygaycalendar.com/events/vanya-and-sonia-and-masha-and-spike/",
   "venue": "Players Club of Swarthmore"
- },
- "44609-2026-10-31": {
-  "address": "624 S 6th St, Philadelphia, PA 19147",
-  "all_day": false,
-  "cats": [
-   "Dance Party",
-   "Halloween",
-   "Lesbian"
-  ],
-  "date": "2026-10-31",
-  "desc": "Sip City takes over Rosy's East for a sapphic Halloween party across two floors.Dancing all night, drink specials, a photo booth and door prizes. Costumes are the point. Open to sapphics and friends.Doors at 9 PM, running until 2 AM.",
-  "end": "2026-11-01T02:00:00",
-  "id": 44609,
-  "performers": "",
-  "start": "2026-10-31T21:00:00",
-  "ticket": "https://www.sickening.events/e/sipcitysapphicuhauloween",
-  "time": "5:00 PM \u2013 10:00 PM",
-  "title": "Sip City Sapphic UHaul-o-ween",
-  "url": "https://phillygaycalendar.com/events/sip-city-sapphic-uhaul-o-ween/",
-  "venue": "Rosy's East//Segundo Piso"
- },
- "44610-2026-10-31": {
-  "address": "990 Filbert St, Philadelphia, PA 19107, USA",
-  "all_day": false,
-  "cats": [
-   "Brunch",
-   "Drag",
-   "Halloween",
-   "Performance"
-  ],
-  "date": "2026-10-31",
-  "desc": "SADBrunch brings a Halloween drag brunch to the Loft at City Winery, with a cast of Philadelphia drag performers and a costume contest.Doors open at 11 AM, show at noon. Come in costume.",
-  "end": "2026-10-31T15:00:00",
-  "id": 44610,
-  "performers": "",
-  "start": "2026-10-31T12:00:00",
-  "ticket": "https://eventvesta.com/events/164694/t/tickets",
-  "time": "8:00 AM \u2013 11:00 AM",
-  "title": "SADBrunch Presents: HallowQueen Drag Brunch",
-  "url": "https://phillygaycalendar.com/events/sadbrunch-presents-hallowqueen-drag-brunch/",
-  "venue": "City Winery Philadelphia"
- },
- "44612-2026-10-31": {
-  "address": "33 West Laurel Street, Philadelphia, PA, USA",
-  "all_day": false,
-  "cats": [
-   "Brunch",
-   "Drag",
-   "Halloween",
-   "Performance"
-  ],
-  "date": "2026-10-31",
-  "desc": "The Halloween edition of Big Wig Brunch at Punch Line Philly, with performances from local queens over brunch.Doors and seating before the noon show. 18+. This is the Halloween-day date; the series also runs October 24.",
-  "end": "2026-10-31T14:00:00",
-  "id": 44612,
-  "performers": "",
-  "start": "2026-10-31T12:00:00",
-  "ticket": "",
-  "time": "8:00 AM \u2013 10:00 AM",
-  "title": "Big Wig Halloween Brunch: The Ultimate Drag Experience",
-  "url": "https://phillygaycalendar.com/events/big-wig-halloween-brunch-the-ultimate-drag-experience-2/",
-  "venue": "Punch Line Philadelphia"
  },
  "44647-2026-11-01": {
   "address": "1108 Frankford Ave, Philadelphia, PA 19125, USA",
@@ -1928,27 +1803,6 @@
   "url": "https://phillygaycalendar.com/events/porkroll-phl/",
   "venue": "Warehouse on Watts"
  },
- "44732-2026-10-31": {
-  "address": "3025 Walnut St, Philadelphia, PA 19104",
-  "all_day": false,
-  "cats": [
-   "Dance Party",
-   "Halloween",
-   "Lesbian",
-   "People of Color"
-  ],
-  "date": "2026-10-31",
-  "desc": "Sway Philly's Halloween party is back and bigger than ever, moving up to the World Stage at World Cafe Live. Sway is a party by and for Black and brown LGBT+ folks, and last year's Halloween bash sold out. Come\u2026",
-  "end": "2026-11-01T02:00:00",
-  "id": 44732,
-  "performers": "",
-  "start": "2026-10-31T21:00:00",
-  "ticket": "https://www.eventbrite.com/e/nightmare-on-sway-street-the-sway-halloween-bash-tickets-2003177615171",
-  "time": "5:00 PM \u2013 10:00 PM",
-  "title": "Nightmare on Sway Street: The Sway Halloween Bash",
-  "url": "https://phillygaycalendar.com/events/nightmare-on-sway-street-the-sway-halloween-bash/",
-  "venue": "World Cafe Live"
- },
  "44780-2026-11-11": {
   "address": "Above Rosie's Tacos, 624 S 6th Street",
   "all_day": false,
@@ -2029,44 +1883,6 @@
   "url": "https://phillygaycalendar.com/events/get-stretched/",
   "venue": "Val's Lesbian Bar"
  },
- "44852-2026-10-31": {
-  "address": "4014 Walnut Street, Philadelphia, PA",
-  "all_day": false,
-  "cats": [
-   "Drag",
-   "Halloween"
-  ],
-  "date": "2026-10-31",
-  "desc": "Join the Spooktacular Festivities! Calling all ghouls, goblins, and lovers of all things fabulous! The Kiki Ball is back with its second installment, and it\u2019s time to unleash your inner creature of the night at the Let\u2019s Get SPOOKY! Kiki\u2026",
-  "end": "2026-10-31T22:00:00",
-  "id": 44852,
-  "performers": "DJ Delish, Legendary Godfather Wally Versace X, Legendary Jahad Versace, Legendary Rylee 007",
-  "start": "2026-10-31T18:00:00",
-  "ticket": "https://www.instagram.com/p/Der6Tz7RkqD/",
-  "time": "2:00 PM \u2013 6:00 PM",
-  "title": "Let\u2019s Get SPOOKY! Kiki Ball Part 2",
-  "url": "https://phillygaycalendar.com/events/lets-get-spooky-kiki-ball-part-2/",
-  "venue": "The Rotunda"
- },
- "44854-2026-10-31": {
-  "address": "254, South 12th Street, Philadelphia, PA",
-  "all_day": false,
-  "cats": [
-   "Drag",
-   "Halloween"
-  ],
-  "date": "2026-10-31",
-  "desc": "Spooktacular Dance Party AwaitsYour Halloween plans have been taken care of with the most extra special dance party this October! Get ready for THE WITCHING HOUR at 254, brought to you by the fabulous Goddesses. This isn't just any night;\u2026",
-  "end": "2026-10-31T23:00:00",
-  "id": 44854,
-  "performers": "Athena Chanteuse, Calliope",
-  "start": "2026-10-31T21:00:00",
-  "ticket": "https://www.instagram.com/p/DesDihTPK6P/",
-  "time": "5:00 PM",
-  "title": "THE WITCHING HOUR",
-  "url": "https://phillygaycalendar.com/events/the-witching-hour/",
-  "venue": "254"
- },
  "44899-2026-12-05": {
   "address": "1009 Canal St, Philadelphia, PA, USA",
   "all_day": false,
@@ -2107,25 +1923,6 @@
   "title": "Transgender Day of Remembrance Walk: Honoring Trans Women of Color In Philadelphia",
   "url": "https://phillygaycalendar.com/events/transgender-day-of-remembrance-walk-honoring-trans-women-of-color-in-philadelphia/",
   "venue": "Kingsessing Recreation Center"
- },
- "44969-2026-10-31": {
-  "address": "225 S 12th St, Philadelphia, PA 19107, USA",
-  "all_day": false,
-  "cats": [
-   "Drag",
-   "Halloween"
-  ],
-  "date": "2026-10-31",
-  "desc": "\ud83c\udf83 **Halloween Costume Contest at Knock!** Join us Saturday, October 31, for a spooktacular Halloween celebration at Knock Restaurant & Bar in Philadelphia's Gayborhood! Hosted by the fabulous **Iris Spectre**, our Halloween Costume Contest begins at **11 PM**, with contestants\u2026",
-  "end": "2026-11-01T00:00:00",
-  "id": 44969,
-  "performers": "Iris Spectre",
-  "start": "2026-10-31T22:00:00",
-  "ticket": "",
-  "time": "6:00 PM",
-  "title": "Knock\u2019s Halloween Costume Contest \ud83c\udf83",
-  "url": "https://phillygaycalendar.com/events/knocks-halloween-costume-contest-%f0%9f%8e%83/",
-  "venue": "Knock Restaurant and Bar"
  },
  "44979-2026-11-11": {
   "address": "858 N Broad St, Philadelphia, PA 19130",
@@ -2199,25 +1996,6 @@
   "time": "5:00 PM \u2013 9:00 PM",
   "title": "DJ Jon Ali",
   "url": "https://phillygaycalendar.com/events/dj-jon-ali/",
-  "venue": "Paradise"
- },
- "44997-2026-10-31": {
-  "address": "101 Asbury Avenue, Asbury Park, NJ, USA",
-  "all_day": false,
-  "cats": [
-   "Dance Party",
-   "Halloween"
-  ],
-  "date": "2026-10-31",
-  "desc": "Get ready for the ULTIMATE Halloween party at Paradise on Saturday, October 31st, from 9PM til close! Dance the night away with beats by DJ Mikey Mo and DJ Hound Circus across two dance floors, and plenty of Halloween madness\u2026",
-  "end": "2026-11-01T02:30:00",
-  "id": 44997,
-  "performers": "Freeda Kulo, Vanity LaVain",
-  "start": "2026-10-31T21:00:00",
-  "ticket": "https://www.paradisenj.com",
-  "time": "5:00 PM \u2013 10:30 PM",
-  "title": "Hell In Paradise",
-  "url": "https://phillygaycalendar.com/events/hell-in-paradise/",
   "venue": "Paradise"
  },
  "45030-2026-11-18": {
@@ -6871,6 +6649,26 @@
   "url": "https://phillygaycalendar.com/events/joy-2-da-culture-holiday-kick-back/",
   "venue": "Bebashi - Transition to Hope"
  },
+ "47585-2027-01-07": {
+  "address": "12th and Locust St, Philadelphia, PA 19107",
+  "all_day": false,
+  "cats": [
+   "Community",
+   "Identity",
+   "Sober"
+  ],
+  "date": "2027-01-07",
+  "desc": "Join the Office of LGBT+ Affairs and the Philly Pride Visitor Center for a community forum aimed at listening to LGBT+ community concerns, sharing exciting initiatives, and community building and networking. Meet the OLGBT+ staff members, hear what OLGBT+ has\u2026",
+  "end": "2027-01-07T20:00:00",
+  "id": 47585,
+  "performers": "",
+  "start": "2027-01-07T17:00:00",
+  "ticket": "https://www.instagram.com/p/DgsvpanqFDK/",
+  "time": "12:00 PM \u2013 3:00 PM",
+  "title": "LGBT+ Community Forum",
+  "url": "https://phillygaycalendar.com/events/lgbt-community-forum/",
+  "venue": "Philly Pride Visitor Center"
+ },
  "47602-2026-12-10": {
   "address": "339 N 11th St, Philadelphia, PA 19107",
   "all_day": false,
@@ -7775,6 +7573,46 @@
   "url": "https://phillygaycalendar.com/events/lets-have-a-ball/",
   "venue": "Little Big Planet"
  },
+ "47956-2027-01-07": {
+  "address": "605 S 3rd St, Philadelphia, PA 19147",
+  "all_day": false,
+  "cats": [
+   "Drag",
+   "Lesbian",
+   "Sports"
+  ],
+  "date": "2027-01-07",
+  "desc": "The Sapphic Struggle, a sapphic arm wrestling competition, celebrates its one year anniversary with a birthday bash, drag show and arm wrestling. Theme: The Dykes, Divas and T-dudes of Pro Wrestling. Hosted by Mx. Mossteria, with special guest performances by\u2026",
+  "end": "2027-01-07T23:00:00",
+  "id": 47956,
+  "performers": "Alana Beonyou, Buck 2th, Dinah Loneliiness, Mx Media, Mx. Mossteria, SmexyMarz, St. Ro King",
+  "start": "2027-01-07T20:00:00",
+  "ticket": "https://www.instagram.com/p/DhBmDl7E5ut/",
+  "time": "3:00 PM \u2013 6:00 PM",
+  "title": "The Sapphic Struggle: One Year Anniversary Birthday Bash",
+  "url": "https://phillygaycalendar.com/events/the-sapphic-struggle-one-year-anniversary-birthday-bash/",
+  "venue": "Val's Lesbian Bar"
+ },
+ "47970-2027-01-07": {
+  "address": "",
+  "all_day": false,
+  "cats": [
+   "Health & Wellness",
+   "Sober",
+   "Trans"
+  ],
+  "date": "2027-01-07",
+  "desc": "A confidential, judgment-free recovery group for gay, bi and trans men who want to change their use of meth, GHB or other drugs during sex. Over 16 weeks we work on cravings and triggers, shame, dating and intimacy without substances,\u2026",
+  "end": "2027-01-07T21:00:00",
+  "id": 47970,
+  "performers": "",
+  "start": "2027-01-07T19:30:00",
+  "ticket": "https://www.metamorphosispa.com/chemsex-recovery-group",
+  "time": "2:30 PM \u2013 4:00 PM",
+  "title": "ChemSex Recovery Group",
+  "url": "https://phillygaycalendar.com/events/chemsex-recovery-group/",
+  "venue": ""
+ },
  "48007-2026-12-21": {
   "address": "254, South 12th Street, Philadelphia, PA",
   "all_day": false,
@@ -7912,6 +7750,25 @@
   "title": "A Very Special $5 Friday: Holey Night",
   "url": "https://phillygaycalendar.com/events/a-very-special-5-friday-holey-night/",
   "venue": "Val's Lesbian Bar"
+ },
+ "48096-2027-01-07": {
+  "address": "248 Mulberry St, Newark, NJ",
+  "all_day": false,
+  "cats": [
+   "Drag",
+   "Performance"
+  ],
+  "date": "2027-01-07",
+  "desc": "QXT's kicks off 2027 with a drag show hosted by Summer Eve Slayer and Noa Peele, starring Tiffany Uma Mascara, Lady Keyante, Indie Lusion and Sabrina Slayer. Beats by Symbiotikat.Doors at 8, show at 9. $15 cover. 21+.",
+  "end": "2027-01-08T02:00:00",
+  "id": 48096,
+  "performers": "Noa Peele, Sabrina Slayer, Summer Eve Slayer, Symbiotikat, Tiffany Uma Mascara",
+  "start": "2027-01-07T20:00:00",
+  "ticket": "https://www.instagram.com/p/DhI6WudhlRF/",
+  "time": "3:00 PM \u2013 9:00 PM",
+  "title": "QUEENXTs Drag Show",
+  "url": "https://phillygaycalendar.com/events/queenxts-drag-show/",
+  "venue": "QXT's"
  },
  "48116-2026-12-28": {
   "address": "1123 S Broad St, Philadelphia, PA 19147, USA",
