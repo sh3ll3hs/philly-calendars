@@ -4517,12 +4517,6 @@
   "time": "20:00",
   "url": "https://www.utphilly.com/events/detail/?event_id=1732878"
  },
- "521977": {
-  "checked": "2026-12-15",
-  "source": "blocked-site",
-  "time": null,
-  "url": "https://www.ticketmaster.com/driveby-truckers-harrisburg-pennsylvania-02-23-2027/event/02006549CA2EC684"
- },
  "521979": {
   "checked": "2026-12-15",
   "source": "blocked-site",
@@ -7108,5 +7102,65 @@
   "source": "jsonld",
   "time": "15:00",
   "url": "https://www.tellus360.com/events/lilly-moss-the-cosmic-honky-tonk/?occurrence=2027-01-21"
+ },
+ "524175": {
+  "checked": "2026-12-31",
+  "source": "jsonld",
+  "time": "15:00",
+  "url": "https://www.tellus360.com/events/thank-you-scientist-2/?occurrence=2027-02-26"
+ },
+ "524177": {
+  "checked": "2026-12-31",
+  "source": "jsonld",
+  "time": "14:00",
+  "url": "https://www.tellus360.com/events/the-warped-band-3/?occurrence=2027-03-12"
+ },
+ "524179": {
+  "checked": "2026-12-31",
+  "source": "evening-time-near-date",
+  "time": "19:30",
+  "url": "https://www.bucknell.edu/life-bucknell/arts-performances/weis-center-performing-arts/2026-27-season-performances/brandee-younger-trio"
+ },
+ "524181": {
+  "checked": "2026-12-31",
+  "source": "evening-time-near-date",
+  "time": "19:30",
+  "url": "https://www.bucknell.edu/life-bucknell/arts-performances/weis-center-performing-arts/2026-27-season-performances/martin-hayes-and-kyle-sanna"
+ },
+ "524183": {
+  "checked": "2026-12-31",
+  "source": "evening-time-near-date",
+  "time": "19:30",
+  "url": "https://www.bucknell.edu/life-bucknell/arts-performances/weis-center-performing-arts/2026-27-season-performances/cellogayageum"
+ },
+ "524196": {
+  "checked": "2026-12-31",
+  "source": "no-time-found",
+  "time": null,
+  "url": "https://www.xlhbg.com"
+ },
+ "524202": {
+  "checked": "2026-12-31",
+  "source": "no-time-found",
+  "time": null,
+  "url": "https://www.westartlanc.com/concert/steel-wheels?date=2027-02-03"
+ },
+ "524204": {
+  "checked": "2026-12-31",
+  "source": "no-time-found",
+  "time": null,
+  "url": "https://www.westartlanc.com/concert/trauma-ray?date=2027-02-04"
+ },
+ "524206": {
+  "checked": "2026-12-31",
+  "source": "no-time-found",
+  "time": null,
+  "url": "https://www.westartlanc.com/concert/eliza-edens?date=2027-02-10"
+ },
+ "524208": {
+  "checked": "2026-12-31",
+  "source": "no-time-found",
+  "time": null,
+  "url": "https://www.westartlanc.com/concert/superchunk?date=2027-03-13"
  }
 }
