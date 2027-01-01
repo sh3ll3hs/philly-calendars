@@ -1163,7 +1163,7 @@
 "fetched": "2027-01-01",
 "lastmod": "2026-07-29T15:52:51Z",
 "occ": [],
-"read": "2026-11-17"
+"read": "2027-01-01"
 },
 "https://www.philamuseum.org/events/balletx-pop-up": {
 "events": [],
@@ -1292,7 +1292,7 @@
 "fetched": "2027-01-01",
 "lastmod": "2026-08-27T13:12:13Z",
 "occ": [],
-"read": "2026-11-17"
+"read": "2027-01-01"
 },
 "https://www.philamuseum.org/events/communities-arts-crafts-artists": {
 "events": [],
@@ -1334,7 +1334,7 @@
 "fetched": "2027-01-01",
 "lastmod": "2026-08-12T18:06:59Z",
 "occ": [],
-"read": "2026-11-17"
+"read": "2027-01-01"
 },
 "https://www.philamuseum.org/events/curator-talk-a-nation-of-artists": {
 "events": [],
@@ -2076,7 +2076,7 @@
 "fetched": "2027-01-01",
 "lastmod": "2026-08-27T13:14:17Z",
 "occ": [],
-"read": "2026-11-17"
+"read": "2027-01-01"
 },
 "https://www.philamuseum.org/events/friday-holiday-jazz-market-edition": {
 "events": [
@@ -3381,7 +3381,7 @@
 "fetched": "2027-01-01",
 "lastmod": "2026-08-27T13:12:47Z",
 "occ": [],
-"read": "2026-11-17"
+"read": "2027-01-01"
 },
 "https://www.philamuseum.org/events/in-conversation-enough-already": {
 "events": [],
@@ -3533,7 +3533,7 @@
 "fetched": "2027-01-01",
 "lastmod": "2026-08-11T20:20:07Z",
 "occ": [],
-"read": "2026-11-17"
+"read": "2027-01-01"
 },
 "https://www.philamuseum.org/events/medieval-art-tour": {
 "events": [],
@@ -3624,7 +3624,7 @@
 "fetched": "2027-01-01",
 "lastmod": "2026-08-31T12:44:21Z",
 "occ": [],
-"read": "2026-11-17"
+"read": "2027-01-01"
 },
 "https://www.philamuseum.org/events/members-preview-nation-artists": {
 "events": [],
@@ -4589,7 +4589,7 @@
 "fetched": "2027-01-01",
 "lastmod": "2026-08-27T13:10:49Z",
 "occ": [],
-"read": "2026-11-17"
+"read": "2027-01-01"
 },
 "https://www.philamuseum.org/events/standing-on-her-shoulders-family-festival": {
 "events": [],
@@ -4631,7 +4631,7 @@
 "fetched": "2027-01-01",
 "lastmod": "2026-08-14T12:24:25Z",
 "occ": [],
-"read": "2026-11-17"
+"read": "2027-01-01"
 },
 "https://www.philamuseum.org/events/teaching-artistry": {
 "events": [
@@ -5041,7 +5041,7 @@
 "fetched": "2026-12-18"
 }
 },
-"last_run": "2027-01-01T07:11:33.401394+00:00",
+"last_run": "2027-01-01T18:46:28.438527+00:00",
 "sources": {
 "2ndstfestival": {
 "checked": "2027-01-01",
@@ -5181,7 +5181,7 @@
 "dice_theavelive": {
 "checked": "2027-01-01",
 "error": "",
-"events": 23
+"events": 22
 },
 "discoverypathways": {
 "checked": "2027-01-01",
@@ -5615,8 +5615,8 @@
 },
 "philaathenaeum": {
 "checked": "2027-01-01",
-"error": "",
-"events": 60
+"error": "blocked: BlockedError: 403 from philaathenaeum.org",
+"events": 0
 },
 "philaholidays": {
 "checked": "2027-01-01",
@@ -5646,7 +5646,7 @@
 "phillyjazzscene": {
 "checked": "2027-01-01",
 "error": "",
-"events": 103
+"events": 281
 },
 "phillyorchards": {
 "checked": "2027-01-01",
@@ -5795,8 +5795,8 @@
 },
 "timerestaurant": {
 "checked": "2027-01-01",
-"error": "",
-"events": 22
+"error": "blocked: BlockedError: 403 from theheartofjazz.org",
+"events": 0
 },
 "triplebottombrewing": {
 "checked": "2027-01-01",
