@@ -14,21 +14,6 @@
   "needs_manual": true
  },
  {
-  "venue": "Parx Casino",
-  "title": "Stone Zero",
-  "subtitle": null,
-  "date": "2027-01-01",
-  "show_time": "21:00",
-  "doors_time": null,
-  "set_times": [],
-  "url": "https://www.parxcasino.com/bensalem/calendar",
-  "ticket_url": null,
-  "price": null,
-  "source": "json",
-  "needs_manual": false,
-  "room": "360"
- },
- {
   "venue": "Dawson Street Pub",
   "title": "Reverend Chris and Les Garçons Crasseux",
   "subtitle": null,
@@ -4294,19 +4279,5 @@
   "source": "html",
   "needs_manual": false,
   "room": "TD Pavilion"
- },
- {
-  "venue": "Dawson Street Pub",
-  "title": "New Year's Eve Record Party No Cover! Chimay Toast @ Midnaught",
-  "subtitle": null,
-  "date": "2027-12-31",
-  "show_time": null,
-  "doors_time": null,
-  "set_times": [],
-  "url": "http://beta.dawsonstreetpub.com/index.php",
-  "ticket_url": null,
-  "price": null,
-  "source": "html",
-  "needs_manual": true
  }
 ]

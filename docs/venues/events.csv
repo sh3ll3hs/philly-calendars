@@ -1,6 +1,5 @@
 venue,title,subtitle,date,show_time,doors_time,set_times,url,ticket_url,price,source,needs_manual,room
 Dawson Street Pub,CLOSED - NEW YEARS DAY,,2027-01-01,,,,http://beta.dawsonstreetpub.com/index.php,,,html,True,
-Parx Casino,Stone Zero,,2027-01-01,21:00,,,https://www.parxcasino.com/bensalem/calendar,,,json,False,360
 Dawson Street Pub,Reverend Chris and Les Garçons Crasseux,,2027-01-02,,,,http://beta.dawsonstreetpub.com/index.php,,,html,True,
 SOUTH Jazz Club,The Arpeggio Jazz Ensemble featuring Sherry Butler & Roy Richardson,,2027-01-02,19:00,,19:00 21:30,https://www.southjazzkitchen.com/event/late-dinner-jazz-show-new-years-eve-thurs-dec-31-2026-the-arpeggio-jazz-ensemble-featuring-sherry-butler-warren-cooper-seatings-at-930-1000pm-copy/,,,html-detail,False,
 Sellersville Theater,The Gathering Gloom - The Cure Tribute,,2027-01-02,20:00,19:30,,https://www.st94.com/events/the-gathering-gloom-the-cure-tribute-2/,https://www.etix.com/ticket/p/46902354/the-gathering-gloom-the-cure-tribute-sellersville-sellersville-theater-1894,$35 to $62,html,False,Sellersville Theater 1894
@@ -285,4 +284,3 @@ Parx Casino,Randy Houser,,2027-07-10,20:00,,,https://www.parxcasino.com/bensalem
 Highmark Mann,Matchbox Twenty,,2027-07-17,19:30,18:00,,https://highmarkmann.org/events/2027-07-17/matchbox-twenty,https://www.ticketmaster.com/event/02006541CDABDF32,,html,False,TD Pavilion
 Highmark Mann,Leon Bridges,,2027-07-28,19:30,18:00,,https://highmarkmann.org/events/2027-07-28/leon-bridges,https://www.ticketmaster.com/event/0200653EAA31A9CF,,html,False,TD Pavilion
 Highmark Mann,All Time Low,,2027-08-13,18:30,17:30,,https://highmarkmann.org/events/2027-08-13/all-time-low,https://www.ticketmaster.com/event/0200657DD50279CD,,html,False,TD Pavilion
-Dawson Street Pub,New Year's Eve Record Party No Cover! Chimay Toast @ Midnaught,,2027-12-31,,,,http://beta.dawsonstreetpub.com/index.php,,,html,True,
